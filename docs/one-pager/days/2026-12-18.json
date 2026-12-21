@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-18",
+ "paper": "The Hindu, Delhi edition",
+ "takeaway": "Big day for IR: India–EU FTA signed, the Ganga Water Treaty has lapsed, and the UN can't pick its next Secretary-General. In Polity, the SC is testing an anti-defection loophole.",
+ "items": [
+  {
+   "sec": "IR",
+   "pri": "High",
+   "title": "Ganga Water Treaty lapsed (Dec 12)",
+   "news": "India–Bangladesh 30-year treaty on sharing Ganga water at Farakka expired; renewal talks on; PM Tarique Rahman may visit India.",
+   "static": "Signed 12 Dec 1996 (Deve Gowda–Sheikh Hasina). Shares the lean-season flow (Jan 1–May 31) at Farakka Barrage. Farakka diverts water into the Bhagirathi–Hooghly to keep Kolkata port navigable.",
+   "hook": "Farakka = 'far-acre' of water for Kolkata port."
+  },
+  {
+   "sec": "IR",
+   "pri": "High",
+   "title": "India–EU FTA signed in Brussels",
+   "news": "20 chapters, tariff relief on >96% of EU exports, to take effect by mid-2027. An investment protection agreement is in the 'final stages'. Business visas and spouse rights for intra-corporate transferees.",
+   "static": "CBAM = EU carbon border levy on steel, aluminium, cement, fertiliser, electricity and hydrogen. India ended most of its old BITs around 2017. The interim India–US deal puts a 17% tariff on India (Bangladesh 18%, China 20%, Pakistan 10%).",
+   "hook": "UPSC asks the concept (CBAM, BIT), not the deal headline."
+  },
+  {
+   "sec": "IR",
+   "pri": "High",
+   "title": "UN Secretary-General: 11th straw poll fails",
+   "news": "The Security Council can't agree on a successor to Guterres (term ends Dec 31); a caretaker is likely. The leading candidates are Grynspan (Costa Rica), Nusseibeh (UAE) and Grossi (Argentina).",
+   "static": "UN Charter Art. 97: the General Assembly appoints the SG on the Security Council's recommendation, so the P5 veto applies. By convention the post rotates by region (Latin America's turn now). No woman has held it in the UN's 81 years.",
+   "hook": "SC proposes, GA disposes."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "SC to test 'resign-and-return' defection route",
+   "news": "6 ex-AIADMK MLAs cross-voted for TVK, resigned and won bypolls on a TVK ticket. The Madras HC held their resignations 'voluntary'. The SC will now check the Speaker's duty to inquire.",
+   "static": "Tenth Schedule: added by the 52nd Amendment (1985). The 91st Amendment (2003) deleted the 'split' exception, leaving only a 2/3 merger. Kihoto Hollohan (1992): the Speaker's decision is subject to judicial review. Art. 190(3)(b) covers resignation of State MLAs. Shrimanth Patil (2019): a resignation must be voluntary and genuine.",
+   "hook": "52 brought it, 91 cut the split."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "J&K: L-G nominates 5 MLAs (90 → 95)",
+   "news": "2 women, 2 Kashmiri migrants and 1 PoJK-displaced person; all have voting rights. The majority mark rises from 45 to 48. A PIL is in the J&K HC (hearing Dec 30). The CM calls it a distortion of the verdict.",
+   "static": "J&K Reorganisation Act, 2019, Secs 15, 15A, 15B (as amended). After delimitation, Jammu has 43 seats and Kashmir 47. Parallel: Puducherry has up to 3 Centre-nominated MLAs (Govt of UTs Act 1963, upheld by the SC in 2018).",
+   "hook": "2 + 2 + 1 = 5 new seats."
+  },
+  {
+   "sec": "Polity",
+   "pri": "Med",
+   "title": "Explainer: how extradition works",
+   "news": "Mechanics of extraditing fugitives to and from India.",
+   "static": "Extradition Act, 1962: an offence counts if it is in the treaty, or punishable by at least 1 year in both countries. India has 48 treaties and 12 arrangements; Sec 3(4) lets a convention stand in. Principle of specialty: the person is tried only for the agreed offences. A Red Notice is NOT an arrest warrant; the CBI is India's NCB.",
+   "hook": "Red Notice = 'please find', not 'must arrest'."
+  },
+  {
+   "sec": "Environment",
+   "pri": "High",
+   "title": "SC bans construction on Ganga's 100-year floodplain",
+   "news": "No construction in the active, 1-in-25-year or 1-in-100-year zones of the Ganga and its tributaries. Real-time satellite monitoring by ISRO's SAC, NRSC and RSAC-UP. The 11 basin States must demarcate the zones.",
+   "static": "A 100-year flood has a 1% chance of happening in any year. The River Ganga Authorities Order, 2016 (under the EP Act, 1986) had made the floodplain 'construction-free'. Its Aug 2026 amendment dropped that line, but the SC says it does not permit construction.",
+   "hook": "100-year flood = 1% a year, not once a century."
+  },
+  {
+   "sec": "Environment",
+   "pri": "Med",
+   "title": "Palar river 'completely dead': SC shuts ~200 tanneries",
+   "news": "The SC called Pollution Control Boards 'thoroughly useless'. The CPCB had dropped the Palar from its polluted-stretches list in 2025 using BOD, which misses tannery salts.",
+   "static": "Vellore Citizens' Welfare Forum (1996) brought the polluter-pays and precautionary principles into Indian law. The Water Act, 1974 also covers seasonally dry watercourses. CPCB and SPCBs were set up under the Water Act.",
+   "hook": "Vellore '96 = PP + PP (polluter pays + precautionary)."
+  },
+  {
+   "sec": "S&T",
+   "pri": "High",
+   "title": "Stubble burning undercounted by satellites",
+   "news": "iForest: 47–69% of Punjab's paddy area (15,434–22,781 km²) was burnt. Official 'active fire counts' miss the evening burning.",
+   "static": "Terra (morning) and Aqua (afternoon) carry MODIS; Suomi-NPP carries VIIRS. All are polar, sun-synchronous, so they pass over India at fixed times and miss evening fires. Burnt-area mapping beats fire counts.",
+   "hook": "Polar satellites keep office hours."
+  },
+  {
+   "sec": "Society",
+   "pri": "High",
+   "title": "Chhattisgarh: tribal protesters storm Assembly",
+   "news": "Sarv Adivasi Samaj (43 groups) has a 15-point charter: restore 32% ST quota, no UCC in tribal areas, local jobs (NMDC, Bastar), Fifth Schedule safeguards.",
+   "static": "12% SC + 32% ST + 14% OBC = 58%, above the 50% cap (Indra Sawhney, 1992); the HC struck it down in 2022. Related: PESA 1996, FRA 2006, Fifth Schedule. Janjatiya Gaurav Divas is Nov 15; Indigenous Peoples' Day is Aug 9.",
+   "hook": "Jal–Jangal–Zameen; 58 > 50."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "After MGNREGA: VB-G-RAM-G jobs fall in drought areas",
+   "news": "LibTech study: work fell in 70% of drought-hit Maharashtra panchayats (−26.8% person-days). Andhra Pradesh (+3.32 crore) and Telangana gained. It asks for 50 extra days, which would make 175.",
+   "static": "The Viksit Bharat–Guarantee for Rozgar and Ajeevika Mission (Gramin) Act replaced MGNREGA. The base entitlement is 125 days. States may pause work for 60 days in peak farm season. Sec 7 allows relaxations in calamities.",
+   "hook": "125 + 50 = 175; 60-day pause."
+  }
+ ],
+ "quick": [
+  "RTI Sec 8(1)(h): information that would impede prosecution can be withheld even after the chargesheet (SC).",
+  "Medical visa: 9 categories, 1-year multiple entry. Odd codes (M-1, M-3 AYUSH) = patient; even = attendant.",
+  "Windfall tax (SAED, since July 2022) cut: diesel ₹0.5/litre, ATF zero. Liquidity deficit at 2-year high: ₹2.85 lakh crore.",
+  "Migrants Day (Dec 18): IOM's WMR 2026 says India is the largest origin country (18.5 mn) and top remittance receiver ($150.7 bn).",
+  "Javokhir Sindarov (Uzbekistan) beat D. Gukesh to become World chess champion.",
+  "EU fined TikTok a record €1.9 bn for addictive design (infinite scroll, autoplay).",
+  "G20 Miami's 'Doral Declaration' did not name the Ukraine war.",
+  "Mahanadi tribunal (Odisha vs Chhattisgarh) is set up under Art. 262 and the ISRWD Act, 1956.",
+  "Kotla Firoz Shah = Firozabad (Delhi's 5th city), with the Delhi–Topra Ashokan pillar. Sadgati: Premchand (1931); Ray's 1981 film was Doordarshan's first colour production."
+ ],
+ "recall": [
+  {
+   "q": "Under the UN Charter, who appoints the Secretary-General, and on whose recommendation?",
+   "a": "The General Assembly, on the Security Council's recommendation (Art. 97)."
+  },
+  {
+   "q": "Which amendment removed the 'split' exception from the anti-defection law?",
+   "a": "The 91st Amendment (2003)."
+  },
+  {
+   "q": "Name the satellites and sensors behind India's farm-fire counts, and why they miss evening fires.",
+   "a": "Terra and Aqua (MODIS) and Suomi-NPP (VIIRS): polar orbits with fixed overpass times."
+  },
+  {
+   "q": "Over which months does the Ganga Water Treaty share water, and at which barrage?",
+   "a": "January 1 to May 31 (the lean season), at Farakka."
+  },
+  {
+   "q": "Is an Interpol Red Notice an international arrest warrant? Which body is India's nodal agency?",
+   "a": "No, it is a request to locate and provisionally arrest. The CBI is India's NCB."
+  }
+ ]
+}

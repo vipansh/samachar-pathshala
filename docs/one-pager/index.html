@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UPSC daily one-pager</title>
+<meta name="claude:search" content="A daily one-page revision sheet of UPSC-relevant news from the day's newspaper. Pick a date to read that day's page: items grouped by subject, each with the news, the static concept behind it and a memory hook, plus quick facts and recall questions with hidden answers. It works like a newspaper digest or current-affairs revision notes, and prints on one A4 page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mute:light-dark(#5b5f6b,#a4a8b8);--acc:light-dark(#1d2bd8,#8c95ff);--line:light-dark(#dfe1e7,#2a2d40);--soft:light-dark(#f3f4fb,#161829)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;line-height:1.1;margin:0}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{border-bottom:3px solid var(--acc);padding:14px 16px 10px;max-width:1240px;margin:auto}
+.top{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between}
+header h1{font-size:30px}
+#days{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px}
+#days button{flex:none;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:20px;background:var(--bg);cursor:pointer;font-size:13px}
+#days button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+#days button.due{border-color:var(--acc);border-width:2px}
+#due{font-size:13px;color:var(--mute)}
+#due b{color:var(--acc)}
+</style>
+<header>
+  <div class="top"><h1>UPSC daily one-pager</h1><span id="due"></span></div>
+  <nav id="days" aria-label="Days"></nav>
+</header>
+
+<style>
+main{max-width:1240px;margin:auto;padding:12px 16px 40px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute)}
+.meta b{color:var(--ink)}
+.take{font-family:Spectral,Georgia,serif;font-size:21px;line-height:1.3;margin:6px 0 14px}
+.grid{columns:2 340px;column-gap:22px}
+.it{break-inside:avoid;border-top:1px solid var(--line);padding:8px 0 10px}
+.it h3{font-size:17px;display:flex;gap:8px;align-items:baseline}
+.tag{font:600 11px/1 Inter,sans-serif;padding:3px 6px;border-radius:4px;background:var(--soft);color:var(--acc);flex:none}
+.hi{background:var(--acc);color:#fff}
+.it p{margin:3px 0}
+.st{font-size:14px}
+.st::before{content:"Static: ";font-weight:700;color:var(--acc)}
+.hk{font-size:13px;font-style:italic;color:var(--mute)}
+.hk::before{content:"Hook: ";font-style:normal;font-weight:700}
+.box{break-inside:avoid;background:var(--soft);border-radius:8px;padding:10px 12px;margin:12px 0}
+.box h2{font-size:18px;margin-bottom:4px}
+.box ul{margin:0;padding-left:18px;font-size:14px}
+.box li{margin:2px 0}
+details{border-top:1px solid var(--line);padding:6px 0;font-size:14px}
+summary{cursor:pointer;min-height:32px}
+details p{margin:2px 0 4px;color:var(--acc);font-weight:600}
+.note{font-size:12px;color:var(--mute);margin-top:14px}
+.key{display:none}
+@media print{
+  @page{size:A4;margin:7mm}
+  #days,#due,.note{display:none!important}
+  header{padding:0 0 4px;border-bottom-width:2px}
+  header h1{font-size:16pt}
+  body{font-size:7.4pt;line-height:1.28;background:#fff;color:#000}
+  main{padding:4px 0 0}
+  .take{font-size:10.5pt;margin:2px 0 5px}
+  .grid{columns:3;column-gap:9px}
+  .it{padding:3px 0 4px}
+  .it h3{font-size:8.6pt}.tag{font-size:6.5pt;padding:2px 4px}
+  .st{font-size:7.4pt}.hk{font-size:7pt}
+  .box{padding:4px 7px;margin:5px 0}
+  .box h2{font-size:9.5pt;margin-bottom:1px}
+  .box ul{font-size:7.1pt;padding-left:12px}
+  details{display:none}.key{display:block!important;font-size:6.9pt;margin:0;padding-left:12px}
+}
+</style>
+<main id="page"><p>Loading…</p></main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const local=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const plus=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return local(d)};
+const nice=s=>parse(s).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+const short=s=>parse(s).toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+let list=[],cur=null;
+const today=local(new Date());
+
+function render(day){
+  const items=day.items.map(i=>`<article class="it"><h3><span class="tag ${i.pri==='High'?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3><p>${esc(i.news)}</p><p class="st">${esc(i.static)}</p><p class="hk">${esc(i.hook)}</p></article>`).join('');
+  $('#page').innerHTML=`
+  <div class="meta"><span><b>${esc(nice(day.date))}</b></span><span>${esc(day.paper)}</span><span>Revise on: <b>${esc(nice(plus(day.date,3)))}</b> (day 4)</span></div>
+  <p class="take">${esc(day.takeaway)}</p>
+  <section class="grid">${items}
+    <div class="box"><h2>Quick facts</h2><ul>${day.quick.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div>
+    <div class="box"><h2>Day-4 recall test${day.recall_from?`: news of ${esc(new Date(day.recall_from+'T00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}))}`:''}</h2>${day.recall.map(r=>`<details><summary>${esc(r.q)}</summary><p>${esc(r.a)}</p></details>`).join('')}<ol class="key">${day.recall.map(r=>`<li>${esc(r.q)} <i>Ans: ${esc(r.a)}</i></li>`).join('')}</ol></div>
+  </section>
+  <p class="note">Items are ranked by how UPSC Prelims has used similar news from 2012 to 2026. "High" means the type of item UPSC asks about most: IR, science, environment, schemes and reports. Use your browser's print to get one A4 page.</p>`;
+  document.title=`UPSC one-pager · ${short(day.date)}`;
+}
+
+async function show(date){
+  cur=date;
+  document.querySelectorAll('#days button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===date));
+  if(location.hash.slice(1)!=='d'+date.replaceAll('-',''))history.replaceState(null,'','#d'+date.replaceAll('-',''));
+  try{const r=await fetch(`days/${date}.json`);render(await r.json())}
+  catch(e){$('#page').innerHTML='<p>Could not load this day.</p>'}
+}
+
+async function start(){
+  try{list=await (await fetch('days/index.json')).json()}catch(e){list=[]}
+  list.sort((a,b)=>b.date.localeCompare(a.date));
+  const due=list.filter(d=>plus(d.date,3)===today).map(d=>d.date);
+  $('#days').innerHTML=list.map(d=>`<button data-d="${esc(d.date)}" class="${due.includes(d.date)?'due':''}" aria-pressed="false">${esc(short(d.date))}${due.includes(d.date)?' · revise':''}</button>`).join('');
+  $('#days').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.d)});
+  $('#due').innerHTML=due.length?`Due for day-4 revision today: <b>${esc(short(due[0]))}</b>`:`${list.length} day${list.length===1?'':'s'} saved`;
+  const h=location.hash.match(/^#d(\d{4})(\d{2})(\d{2})$/);
+  const want=h?`${h[1]}-${h[2]}-${h[3]}`:null;
+  const pick=list.find(d=>d.date===want)?.date||due[0]||list[0]?.date;
+  if(pick)show(pick);else $('#page').innerHTML='<p>No days yet.</p>';
+  addEventListener('hashchange',()=>{const m=location.hash.match(/^#d(\d{4})(\d{2})(\d{2})$/);const d=m&&`${m[1]}-${m[2]}-${m[3]}`;if(d&&d!==cur&&list.some(x=>x.date===d))show(d)});
+}
+start();
+}
+</script>
+</body>
+</html>
