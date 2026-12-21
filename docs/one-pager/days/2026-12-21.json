@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-21",
+ "paper": "The Hindu, Mumbai edition",
+ "takeaway": "Polity and Society day: the SC turns against the two-child norm, the law behind the J&K nominations, PLFS data on young women outside work and study, and Chennai's early water rationing.",
+ "recall_from": "2026-12-18",
+ "items": [
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "SC steps back from the two-child norm",
+   "news": "In Mangala Bhimrao Ingle v. Additional Commissioner, Amravati (Nov 2026), the SC declined to uphold the two-child norm for local body polls, citing below-replacement fertility.",
+   "static": "Javed v. State of Haryana (2003) had upheld the norm. India began the world's first national family planning programme in 1952. The 1994 ICPD (Cairo) shifted the aim from population control to reproductive rights. Replacement fertility is 2.1; China's one-child policy ran from 1979-80 to 2015.",
+   "hook": "Javed 2003 yes, Ingle 2026 no."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "J&K nominations: where the power comes from",
+   "news": "The L-G nominated 5 MLAs under Secs 15, 15A and 15B of the J&K Reorganisation Act, 2019. The NC called it a 'disturbing precedent' at the all-party meeting; the matter is in court.",
+   "static": "The Delimitation Commission recommended seats for Kashmiri migrants (one a woman) and for those displaced from Pakistan-controlled J&K in 1947. Precedents: 12 Rajya Sabha nominees (Art. 80); 2 Anglo-Indian seats until the 104th Amendment (2020). The 1951 Refugee Convention needs a person to be outside their own country, so the 1947 displaced are not refugees.",
+   "hook": "Nominated, not elected: 5 in J&K, 12 in RS."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "Chinakuri explainer: what makes a mine 'gassy'",
+   "news": "Toll 42, with 7 bodies still inside; flooding and power loss slow the rescue. Workers say the main fan was down for about 7 hours before the Dec 13 blast.",
+   "static": "The Coal Mines Regulations, 2017 (enforced by DGMS) grade seams by methane per tonne: Degree I up to 1 cubic metre, II up to 10, III above 10. Methane explodes at 5 to 15% of air; limits are 19% oxygen and 1.25% methane. The 1958 blast (about 175 dead) led to the first National Conference on Safety in Mines.",
+   "hook": "Degree I-II-III = 1-10-more cubic metres."
+  },
+  {
+   "sec": "Society",
+   "pri": "High",
+   "title": "PLFS 2025: 42% of young women are 'NEET'",
+   "news": "The first NEET estimates in the PLFS show 42% of women aged 15-29 are not in employment, education or training, against 8% of men. Bihar is highest (32.2%); only 1.29% of NEET youth are preparing for competitive exams.",
+   "static": "The Periodic Labour Force Survey is run by the National Statistics Office (MoSPI) since 2017-18. By ILO estimates India ranks 31st of 148 on youth NEET share but 5th on the gender gap. The rate is U-shaped: highest for the unschooled and for graduates.",
+   "hook": "42 vs 8: the NEET gender gap."
+  },
+  {
+   "sec": "Geography",
+   "pri": "High",
+   "title": "Chennai starts alternate-day water supply",
+   "news": "Metrowater cut supply from 1,250 to 905 MLD from Dec 10 after a 44% deficit in the Northeast monsoon. Reservoirs are at 33% and should last till March.",
+   "static": "Chennai gets about 1,400 mm of rain a year, 70% from the Northeast monsoon (Oct-Dec). It has three non-perennial rivers (Kosasthalaiyar, Cooum, Adyar), the Buckingham Canal, five reservoirs and three desalination plants (Nemmeli, 150 MLD). Waterbodies shrank from 12.6 sq km (1893) to 3.2 sq km (2017). Rainwater harvesting has been mandatory since 2003.",
+   "hook": "Three rivers, five lakes, two monsoons, still thirsty."
+  },
+  {
+   "sec": "Geography",
+   "pri": "High",
+   "title": "Weakest monsoon since 2015 hits Andhra farmers",
+   "news": "The 2026 monsoon ended 13% below normal (24% in the South) under a strong El Niño; Cyclones Arnab and Murasu then hit coastal paddy. 412 mandals in Andhra Pradesh are drought-declared.",
+   "static": "RBI norms exempt crop loans up to ₹2 lakh from collateral. Rayalaseema's shift from groundnut to mango orchards deepened its dependence on groundwater. The World Bank expects El Niño to cut India's rice output by 4.6% in 2026-27.",
+   "hook": "13% short, 412 mandals dry."
+  },
+  {
+   "sec": "S&T",
+   "pri": "High",
+   "title": "Brain-reading AI and the law",
+   "news": "Meta's Universal Brain Model, trained on 1,13,000 hours of recordings, detected 75% of seizures in unseen patients, but Meta rules out clinical use. The writers want a right to challenge automated readings of mental states.",
+   "static": "A brain signal does not prove a mental state ('reverse inference'). A Pune court convicted a woman on a BEOS brain test in 2008; the SC held in 2010 (Selvi v. Karnataka) that such tests cannot be forced or stand as proof alone. The DPDP Act, 2023 gives no right to contest a purely automated decision; the AI Governance Guidelines (Nov 2025) rely on existing laws.",
+   "hook": "Measure the brain, don't judge the mind."
+  },
+  {
+   "sec": "IR",
+   "pri": "Med",
+   "title": "India and Pakistan trade demarches over a border killing",
+   "news": "The MEA protested an intrusion 180 m inside Indian territory at Ferozepur on Dec 17; the BSF says the man carried a pistol and 4 kg of heroin. Pakistan calls him a farmer.",
+   "static": "The International Border (Gujarat to Jammu) is guarded by the BSF, the Line of Control by the Army, and the AGPL runs along Siachen. A demarche is a formal diplomatic protest.",
+   "hook": "IB = BSF, LoC = Army."
+  },
+  {
+   "sec": "S&T",
+   "pri": "Med",
+   "title": "Alpha and beta decay in one step?",
+   "news": "A Physical Review Letters paper proposes that some iodine, xenon and caesium nuclei undergo alpha and beta decay as one process, explaining odd alpha energies seen since the 1970s.",
+   "static": "Alpha decay sheds 2 protons and 2 neutrons (strong and electromagnetic forces). Beta decay turns a proton into a neutron or vice versa (weak force). Both change the element.",
+   "hook": "Alpha = strong, beta = weak."
+  },
+  {
+   "sec": "Economy",
+   "pri": "Med",
+   "title": "FAO op-ed: India's farm tech as a model",
+   "news": "A former EU Agriculture Commissioner, running for FAO Director-General, says South Asia is copying India's use of AI, drones and satellite mapping in farming.",
+   "static": "India is the largest producer and exporter of rice, first in pulses, third in wheat. The FAO (1945, Rome) has 194 members. Green Revolution: dwarf wheat raised grain output from 12.3 MT (1965) to 20.1 MT (1970); cereal self-sufficiency came by 1974.",
+   "hook": "Rice 1st, pulses 1st, wheat 3rd."
+  },
+  {
+   "sec": "Polity",
+   "pri": "Med",
+   "title": "All-party meeting before the Winter Session",
+   "news": "The Opposition wants debates on the SIR, tribal unrest and the mine blast in the 7-day session; the Business Advisory Committees will decide.",
+   "static": "The all-party meeting is a convention. Each House's Business Advisory Committee (15 members in the Lok Sabha, chaired by the Speaker) allots time. Question Hour is the first hour; Zero Hour, an Indian innovation, is not in the rules.",
+   "hook": "BAC allots time, Speaker chairs."
+  }
+ ],
+ "quick": [
+  "Chillai Kalan, Kashmir's 40-day harshest winter, begins on Dec 21.",
+  "World Meditation Day (Dec 21) came from a 2024 UN resolution co-sponsored by India; Liechtenstein introduced the draft.",
+  "Bank of Maharashtra lost ₹92 crore to a cyberattack that tampered with its maker-checker controls and OTPs.",
+  "Used cars: under the CMVR, 1989 (amended Dec 2026), Form 29C passes liability to the authorised dealer; ownership auto-transfers after 6 months.",
+  "UAPA, 1967: the SC noted in May 2026 that conviction rates were only 1.5-4% in 2019-23.",
+  "Gold: LTCG tax is 12.5% after 24 months for physical gold and 12 months for gold ETFs.",
+  "Bangladesh: 8 killed in clashes between security forces and the banned Awami League. Jordan hanged 9 for terrorism.",
+  "Akshay Venkatesh (Fields Medal, 2018, number theory) is lecturing at IIT Madras."
+ ],
+ "recall": [
+  {
+   "q": "The Ganga Water Treaty (1996) shares the flow at which barrage, and during which months?",
+   "a": "Farakka; the lean season, Jan 1 to May 31."
+  },
+  {
+   "q": "Under which Article of the UN Charter does the General Assembly appoint the Secretary-General?",
+   "a": "Art. 97, on the Security Council's recommendation."
+  },
+  {
+   "q": "Which amendments added the Tenth Schedule and removed its 'split' exception?",
+   "a": "52nd (1985) added it; 91st (2003) removed the split, leaving only a 2/3 merger."
+  },
+  {
+   "q": "Which satellites and sensors are used to count stubble fires, and why do they miss evening fires?",
+   "a": "Terra and Aqua (MODIS) and Suomi-NPP (VIIRS); they are sun-synchronous and pass at fixed times."
+  },
+  {
+   "q": "What does CBAM cover?",
+   "a": "The EU's carbon border levy on steel, aluminium, cement, fertiliser, electricity and hydrogen."
+  }
+ ]
+}
