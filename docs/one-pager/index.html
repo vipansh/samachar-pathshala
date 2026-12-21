@@ -11,7 +11,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mute:light-dark(#5b5f6b,#a4a8b8);--acc:light-dark(#1d2bd8,#8c95ff);--line:light-dark(#dfe1e7,#2a2d40);--soft:light-dark(#f3f4fb,#161829)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Spectral,Georgia,serif;line-height:1.1;margin:0}
 button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -35,39 +35,68 @@ header h1{font-size:30px}
 </header>
 
 <style>
-main{max-width:1240px;margin:auto;padding:12px 16px 40px}
+main{max-width:760px;margin:auto;padding:12px 16px 40px}
+.plan{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.plan a{flex:1 1 200px;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--soft)}
+.plan a b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.plan a.on{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.plan a span{font-family:Spectral,Georgia,serif;font-size:19px}
 .meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute)}
 .meta b{color:var(--ink)}
-.take{font-family:Spectral,Georgia,serif;font-size:21px;line-height:1.3;margin:6px 0 14px}
-.grid{columns:2 340px;column-gap:22px}
-.it{break-inside:avoid;border-top:1px solid var(--line);padding:8px 0 10px}
-.it h3{font-size:17px;display:flex;gap:8px;align-items:baseline}
-.tag{font:600 11px/1 Inter,sans-serif;padding:3px 6px;border-radius:4px;background:var(--soft);color:var(--acc);flex:none}
-.hi{background:var(--acc);color:#fff}
-.it p{margin:3px 0}
-.st{font-size:14px}
-.st::before{content:"Static: ";font-weight:700;color:var(--acc)}
-.hk{font-size:13px;font-style:italic;color:var(--mute)}
-.hk::before{content:"Hook: ";font-style:normal;font-weight:700}
-.box{break-inside:avoid;background:var(--soft);border-radius:8px;padding:10px 12px;margin:12px 0}
-.box h2{font-size:18px;margin-bottom:4px}
-.box ul{margin:0;padding-left:18px;font-size:14px}
-.box li{margin:2px 0}
+.take{font-family:Spectral,Georgia,serif;font-size:22px;line-height:1.35;margin:6px 0 18px}
+.grid{display:block}
+.it{break-inside:avoid;border-left:5px solid var(--c,var(--acc));padding:10px 0 12px 14px;margin:0 0 14px}
+.it h3{font-size:19px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.tag{font:600 11px/1 Inter,sans-serif;padding:4px 7px;border-radius:4px;background:var(--c,var(--acc));color:#fff;flex:none;text-transform:uppercase;letter-spacing:.04em}
+.hi{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--c,var(--acc))}
+.it p{margin:6px 0}
+.st{font-size:15px;background:var(--soft);border-radius:8px;padding:9px 12px 9px 12px}
+.st::before{content:"What UPSC asks";display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c,var(--acc));margin-bottom:3px}
+.hk{font-family:Spectral,Georgia,serif;font-size:18px;font-weight:700;color:var(--ink);margin:8px 0 0;padding-left:10px;border-left:3px solid var(--c,var(--acc))}
+.hk::before{content:"";}
+/* subject colours */
+.it[data-sec="Polity"]{--c:light-dark(#1d2bd8,#8c95ff)}
+.it[data-sec="Economy"]{--c:light-dark(#0e7a4f,#4fd1a0)}
+.it[data-sec="IR"]{--c:light-dark(#b4310f,#ff8a5c)}
+.it[data-sec="Environment"]{--c:light-dark(#4f7a0e,#a5d64a)}
+.it[data-sec="S&T"]{--c:light-dark(#6a1fa8,#c79bff)}
+.it[data-sec="Society"]{--c:light-dark(#a8157a,#ff7ad1)}
+.it[data-sec="Geography"]{--c:light-dark(#0c6f8a,#5ad0ef)}
+.it[data-sec="Culture"]{--c:light-dark(#8a5a0c,#f0b85a)}
+.box{break-inside:avoid;background:var(--soft);border-radius:10px;padding:14px 16px;margin:16px 0}
+.box h2{font-size:20px;margin-bottom:6px}
+.box ul{margin:0;padding-left:18px;font-size:15px}
+.box li{margin:4px 0}
+/* flashcards */
+.fc{border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:14px 16px;margin-top:8px}
+.fc .q{font-size:17px;font-weight:600;margin:0 0 8px}
+.fc .a{color:var(--acc);font-weight:600;font-size:16px;margin:0 0 10px;min-height:1.4em}
+.fc .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fc button{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:20px;background:var(--bg);cursor:pointer;font-size:14px}
+.fc button.go{background:var(--acc);border-color:var(--acc);color:#fff}
+.fc button.ok{border-color:#0e7a4f;color:#0e7a4f}.fc button.no{border-color:#b4310f;color:#b4310f}
+.fc .n{margin-left:auto;font-size:13px;color:var(--mute)}
+.fc .done{font-size:16px}
+.missed{font-size:13px;color:var(--mute);margin-top:6px}
 details{border-top:1px solid var(--line);padding:6px 0;font-size:14px}
 summary{cursor:pointer;min-height:32px}
 details p{margin:2px 0 4px;color:var(--acc);font-weight:600}
 .note{font-size:12px;color:var(--mute);margin-top:14px}
-.key{display:none}
+.key,.alt{display:none}
 @media print{
   @page{size:A4;margin:7mm}
-  #days,#due,.note{display:none!important}
+  #days,#due,.note,.plan,.fc,.missed{display:none!important}
+  .grid{display:block}.it{border-left:0;margin:0;border-top:1px solid #ddd}
+  .st{background:none;padding:0;border-radius:0}.st::before{content:"Static: ";display:inline;font-size:inherit;text-transform:none;letter-spacing:0;margin:0}
+  .hk{font-family:Inter,sans-serif;font-weight:400;font-style:italic;color:#444;border:0;padding:0;margin:0}.hk::before{content:"Hook: ";font-style:normal;font-weight:700}
+  .tag{background:#eef;color:#1d2bd8;text-transform:none;letter-spacing:0}.hi{background:#1d2bd8;color:#fff;box-shadow:none}
   header{padding:0 0 4px;border-bottom-width:2px}
   header h1{font-size:16pt}
   body{font-size:7.4pt;line-height:1.28;background:#fff;color:#000}
   main{padding:4px 0 0}
   .take{font-size:10.5pt;margin:2px 0 5px}
   .grid{columns:3;column-gap:9px}
-  .it{padding:3px 0 4px}
+  .it{padding:3px 0 4px}.it p{margin:2px 0}.box li{margin:1px 0}.it h3{gap:6px}.hk{font-size:7pt}
   .it h3{font-size:8.6pt}.tag{font-size:6.5pt;padding:2px 4px}
   .st{font-size:7.4pt}.hk{font-size:7pt}
   .box{padding:4px 7px;margin:5px 0}
@@ -92,16 +121,33 @@ let list=[],cur=null;
 const today=local(new Date());
 
 function render(day){
-  const items=day.items.map(i=>`<article class="it"><h3><span class="tag ${i.pri==='High'?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3><p>${esc(i.news)}</p><p class="st">${esc(i.static)}</p><p class="hk">${esc(i.hook)}</p></article>`).join('');
-  $('#page').innerHTML=`
+  const items=day.items.map(i=>`<article class="it" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.pri==='High'?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3><p>${esc(i.news)}</p><p class="st">${esc(i.static)}</p><p class="hk">${esc(i.hook)}</p></article>`).join('');
+  const latest=list[0]?.date, dueDay=list.find(d=>plus(d.date,3)===today)?.date;
+  const plan=`<nav class="plan" aria-label="Today's plan">${latest?`<a href="#d${latest.replaceAll('-','')}" class="${cur===latest?'on':''}"><b>Read today</b><span>${esc(short(latest))}</span></a>`:''}${dueDay?`<a href="#d${dueDay.replaceAll('-','')}" class="${cur===dueDay?'on':''}"><b>Revise (day 4)</b><span>${esc(short(dueDay))}</span></a>`:`<a><b>Revise (day 4)</b><span>Nothing due today</span></a>`}</nav>`;
+  $('#page').innerHTML=plan+`
   <div class="meta"><span><b>${esc(nice(day.date))}</b></span><span>${esc(day.paper)}</span><span>Revise on: <b>${esc(nice(plus(day.date,3)))}</b> (day 4)</span></div>
   <p class="take">${esc(day.takeaway)}</p>
   <section class="grid">${items}
     <div class="box"><h2>Quick facts</h2><ul>${day.quick.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div>
-    <div class="box"><h2>Day-4 recall test${day.recall_from?`: news of ${esc(new Date(day.recall_from+'T00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}))}`:''}</h2>${day.recall.map(r=>`<details><summary>${esc(r.q)}</summary><p>${esc(r.a)}</p></details>`).join('')}<ol class="key">${day.recall.map(r=>`<li>${esc(r.q)} <i>Ans: ${esc(r.a)}</i></li>`).join('')}</ol></div>
+    <div class="box"><h2>Day-4 recall test${day.recall_from?`: news of ${esc(new Date(day.recall_from+'T00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}))}`:''}</h2><div class="fc" id="fc"></div><div class="alt">${day.recall.map(r=>`<details><summary>${esc(r.q)}</summary><p>${esc(r.a)}</p></details>`).join('')}</div><ol class="key">${day.recall.map(r=>`<li>${esc(r.q)} <i>Ans: ${esc(r.a)}</i></li>`).join('')}</ol></div>
   </section>
   <p class="note">Items are ranked by how UPSC Prelims has used similar news from 2012 to 2026. "High" means the type of item UPSC asks about most: IR, science, environment, schemes and reports. Use your browser's print to get one A4 page.</p>`;
   document.title=`UPSC one-pager · ${short(day.date)}`;
+  flashcards(day);
+}
+
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function flashcards(day){
+  const el=$('#fc'),qs=day.recall,key='missed:'+day.date;let i=0,ok=0,shown=false,missed=[];
+  const draw=()=>{
+    if(i>=qs.length){const prev=store(key)||[];el.innerHTML=`<p class="done"><b>${ok}/${qs.length}</b> right.${missed.length?` Missed: ${missed.map(m=>esc(qs[m].q)).join(' · ')}`:' All clear.'}</p><div class="row"><button class="go" data-act="again">Try again</button></div>`;store(key,missed);return}
+    el.innerHTML=`<p class="q">${i+1}. ${esc(qs[i].q)}</p><p class="a">${shown?esc(qs[i].a):''}</p><div class="row">${shown?`<button class="ok" data-act="ok">Got it</button><button class="no" data-act="no">Missed</button>`:`<button class="go" data-act="show">Show answer</button>`}<span class="n">${i+1} / ${qs.length}</span></div>`;
+  };
+  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.act;
+    if(a==='show')shown=true;else if(a==='ok'){ok++;i++;shown=false}else if(a==='no'){missed.push(i);i++;shown=false}else if(a==='again'){i=0;ok=0;shown=false;missed=[]}
+    draw()};
+  draw();
+  const prev=store(key);if(prev&&prev.length)el.insertAdjacentHTML('afterend',`<p class="missed">Last time you missed ${prev.length} of these.</p>`);
 }
 
 async function show(date){
