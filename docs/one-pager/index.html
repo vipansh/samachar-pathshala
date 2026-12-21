@@ -28,8 +28,21 @@ header h1{font-size:24px}
 #due{font-size:13px;color:var(--mute)}
 #due b{color:var(--acc)}
 </style>
+<style>
+.tabs{display:flex;gap:4px;margin-top:8px}
+.tabs button{min-height:36px;padding:4px 14px;border:0;border-bottom:2px solid transparent;background:none;cursor:pointer;font-size:14px;color:var(--mute)}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink);font-weight:600}
+#exam{font-size:13px;color:var(--mute);text-align:right}
+#exam b{color:var(--ink);font-size:15px}
+.nl{border-top:1px solid var(--line);padding:12px 0}
+.nl b{font-size:17px;font-family:Spectral,Georgia,serif}
+.nl small{color:var(--mute)}
+.nl a{color:var(--acc)}
+.ntag{display:inline-block;font:600 10px/1 Inter,sans-serif;padding:3px 5px;border-radius:3px;background:var(--soft);color:var(--mute);margin-left:4px;text-transform:uppercase}
+</style>
 <header>
-  <div class="top"><h1>UPSC daily one-pager</h1><span id="due"></span></div>
+  <div class="top"><h1>Samachar Pathshala</h1><span id="exam"></span></div>
+  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="daily">Daily one-pager</button><button role="tab" aria-selected="false" data-t="notes">Topic notes</button></div>
   <nav id="days" aria-label="Days"></nav>
 </header>
 
@@ -61,7 +74,7 @@ details p{margin:3px 0 4px;color:var(--acc);font-weight:600}
 .key,.plan,.fc,.missed{display:none}
 @media print{
   @page{size:A4;margin:7mm}
-  #days,#due,.note{display:none!important}
+  #days,#exam,.tabs,#notes,.note{display:none!important}
   .st{background:none;padding:0;border-radius:0}
   .tag{background:#eef;color:#1d2bd8;text-transform:none;letter-spacing:0}.hi{background:#1d2bd8;color:#fff}
   header{padding:0 0 4px;border-bottom-width:2px}
@@ -80,6 +93,7 @@ details p{margin:3px 0 4px;color:var(--acc);font-weight:600}
 }
 </style>
 <main id="page"><p>Loading…</p></main>
+<main id="notes" hidden></main>
 
 <script>
 {
@@ -93,6 +107,8 @@ const nice=s=>parse(s).toLocaleDateString('en-IN',{weekday:'short',day:'numeric'
 const short=s=>parse(s).toLocaleDateString('en-IN',{day:'numeric',month:'short'});
 let list=[],cur=null;
 const today=local(new Date());
+// Exam dates (UPSC calendar). Update each year.
+const EXAMS=[{name:'Prelims 2027',date:'2027-05-23'},{name:'Mains 2027',date:'2027-08-20'}];
 
 function render(day){
   const items=day.items.map(i=>`<article class="it" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.pri==='High'?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3><p>${esc(i.news)}</p><p class="st">${esc(i.static)}</p><p class="hk">${esc(i.hook)}</p></article>`).join('');
@@ -116,16 +132,30 @@ async function show(date){
   catch(e){$('#page').innerHTML='<p>Could not load this day.</p>'}
 }
 
+let notesLoaded=false;
+async function loadNotes(){
+  if(notesLoaded)return;notesLoaded=true;
+  try{const n=await (await fetch('../notes/index.json')).json();n.sort((a,b)=>b.date.localeCompare(a.date));
+    $('#notes').innerHTML=`<p class="take">Deeper notes on stories that keep coming back: facts, numbers, quotable lines and Mains points.</p>`+n.map(x=>`<div class="nl"><b>${esc(x.title)}</b>${(x.tags||[]).map(t=>`<span class="ntag">${esc(t)}</span>`).join('')}<br><small>${esc(nice(x.date))}</small> · <a href="../notes/${esc(x.pdf)}">PDF</a>${x.html?` · <a href="../notes/${esc(x.html)}">read online</a>`:''}</div>`).join('')}
+  catch(e){$('#notes').innerHTML='<p>No notes yet.</p>'}
+}
 async function start(){
   try{list=await (await fetch('days/index.json')).json()}catch(e){list=[]}
   list.sort((a,b)=>b.date.localeCompare(a.date));
   const due=list.filter(d=>plus(d.date,3)===today).map(d=>d.date);
   $('#days').innerHTML=list.map(d=>`<button data-d="${esc(d.date)}" class="${due.includes(d.date)?'due':''}" aria-pressed="false">${esc(short(d.date))}${due.includes(d.date)?' · revise':''}</button>`).join('');
   $('#days').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.d)});
-  $('#due').innerHTML=due.length?`Due for day-4 revision today: <b>${esc(short(due[0]))}</b>`:`${list.length} day${list.length===1?'':'s'} saved`;
+  const ex=EXAMS.find(e=>e.date>=today);
+  if(ex){const left=Math.round((parse(ex.date)-parse(today))/864e5);$('#exam').innerHTML=`${esc(ex.name)}: ${esc(nice(ex.date))}<br><b>${left} day${left===1?'':'s'} left</b>`}
+  document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=b.dataset.t;
+    document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+    $('#page').hidden=t!=='daily';$('#days').hidden=t!=='daily';$('#notes').hidden=t!=='notes';
+    if(t==='notes')loadNotes();else if(cur)history.replaceState(null,'','#d'+cur.replaceAll('-',''));else history.replaceState(null,'','#');
+    if(t==='notes')history.replaceState(null,'','#notes')});
+  if(location.hash==='#notes')document.querySelector('.tabs button[data-t=notes]').click();
   const h=location.hash.match(/^#d(\d{4})(\d{2})(\d{2})$/);
   const want=h?`${h[1]}-${h[2]}-${h[3]}`:null;
-  const pick=list.find(d=>d.date===want)?.date||due[0]||list[0]?.date;
+  const pick=list.find(d=>d.date===want)?.date||list[0]?.date;
   if(pick)show(pick);else $('#page').innerHTML='<p>No days yet.</p>';
   addEventListener('hashchange',()=>{const m=location.hash.match(/^#d(\d{4})(\d{2})(\d{2})$/);const d=m&&`${m[1]}-${m[2]}-${m[3]}`;if(d&&d!==cur&&list.some(x=>x.date===d))show(d)});
 }
