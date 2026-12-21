@@ -56,7 +56,10 @@ main{max-width:720px;margin:auto;padding:10px 16px 48px}
 .it{border-top:1px solid var(--line);padding:14px 0 12px}
 .it h3{font-size:18px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:4px}
 .tag{font:600 11px/1 Inter,sans-serif;padding:3px 6px;border-radius:3px;color:#fff;background:var(--c,#555);flex:none;text-transform:uppercase;letter-spacing:.04em}
-.hi{}
+.it.imp{background:#fffbe6;border-top:0;border-radius:8px;padding:12px 14px;margin:6px 0}
+.it.imp+.it{border-top:0}
+mark{background:#fff08a;color:inherit;padding:0 2px;border-radius:2px}
+.st mark{background:#ffe866}
 .it p{margin:5px 0}
 .st{background:var(--soft);border-radius:6px;padding:8px 11px;font-size:15px}
 .st::before{content:"Static: ";font-weight:700}
@@ -76,7 +79,7 @@ details p{margin:3px 0 4px;color:var(--acc);font-weight:600}
 @media print{
   @page{size:A4;margin:7mm}
   #days,#exam,.tabs,#notes,.note{display:none!important}
-  .st{background:none;padding:0;border-radius:0}
+  .st{background:none;padding:0;border-radius:0}.it.imp{background:none;padding:3px 0 4px;margin:0;border-top:1px solid #ddd;border-radius:0}mark{background:#fff3a0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .tag{background:#eef;color:#1d2bd8;text-transform:none;letter-spacing:0}.hi{background:#1d2bd8;color:#fff}
   header{padding:0 0 4px;border-bottom-width:2px}
   header h1{font-size:16pt}
@@ -101,6 +104,8 @@ details p{margin:3px 0 4px;color:var(--acc);font-weight:600}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
+const FACT=/(Art(?:icle)?s?\.? ?\d+[A-Z]{0,2}(?:\([^)]*\))*(?:(?:,| and| to) ?\d+[A-Z]{0,2})*|Sec(?:tion)?s?\.? ?\d+[A-Z]{0,2}(?:\([^)]*\))*|\d+(?:st|nd|rd|th)\b|(?:First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth|\d+(?:st|nd|rd|th)) (?:Schedule|Amendment|Finance Commission|summit|Conference)|(?:(?!The )[A-Z][A-Za-z()&'’-]+ ){0,6}(?:Act|Rules|Convention|Treaty|Protocol|Agreement|Committee|Commission|Scheme|Yojana|Mission|Authority|Tribunal|Forum|Declaration)(?:,? ?(?:19|20)\d{2})?|(?:[A-Z][A-Za-z’'.]+ ){1,4}v\.? [A-Z][A-Za-z’'. ]+? \((?:19|20)\d{2}\)|(?:[$₹€]|Rs\.? ?)?\d[\d,.]*(?: ?(?:%|bn|billion|mn|million|crore|lakh|km|sq km|MT|tonnes|BCM|bps|basis points|pg\/ml|ppm|units|days|months|years|seats|members|chapters|MPs|MLAs|countries|States))?(?:[–-]\d[\d,.]*(?: ?(?:%|bn|crore|lakh|km))?)?|(?:19|20)\d{2}(?:[–-](?:\d{2}|\d{4}))?)/g;
+const hl=t=>String(t??'').split(FACT).map((seg,i)=>i%2?`<mark>${esc(seg)}</mark>`:esc(seg)).join('');
 const local=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const plus=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return local(d)};
@@ -112,7 +117,7 @@ const today=local(new Date());
 const EXAMS=[{name:'Prelims 2027',date:'2027-05-23'},{name:'Mains 2027',date:'2027-08-20'}];
 
 function render(day){
-  const items=day.items.map(i=>`<article class="it" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.pri==='High'?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3><p>${esc(i.news)}</p><p class="st">${esc(i.static)}</p><p class="hk">${esc(i.hook)}</p></article>`).join('');
+  const items=day.items.map(i=>`<article class="it ${i.pri==='High'?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.pri==='High'?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3><p>${esc(i.news)}</p><p class="st">${hl(i.static)}</p><p class="hk">${esc(i.hook)}</p></article>`).join('');
   $('#page').innerHTML=`
   <div class="meta"><span><b>${esc(nice(day.date))}</b></span><span>${esc(day.paper)}</span><span>Revise on: <b>${esc(nice(plus(day.date,3)))}</b> (day 4)</span></div>
   <p class="take">${esc(day.takeaway)}</p>
