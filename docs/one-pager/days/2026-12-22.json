@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-22",
+ "paper": "The Hindu, Cuttack edition",
+ "takeaway": "Environment and Economy day: rights of Nature reach India's mountains, the Aravalli '100-metre' definition is thrown out, GST Bills drop arrest powers, and the UN gets an interim Secretary-General.",
+ "recall_from": "2026-12-19",
+ "items": [
+  {
+   "sec": "Environment",
+   "pri": "High",
+   "title": "Rights of Nature: the Wayanad Declaration",
+   "news": "The first Mountain Ecology Congress (Kalpetta, Dec 10-12) proposed that mountain ranges be legal entities, with local self-governments as guardians.",
+   "static": "Ecuador put rights of Nature in its Constitution in 2008 (Pachamama); Bolivia followed in 2010. New Zealand made Te Urewera a legal entity (2014) and the Whanganui river (2017); Colombia's Atrato river (2016), Bangladesh's rivers (2019) and Spain's Mar Menor (2022) followed. The Uttarakhand HC called the Ganga and Yamuna living entities in 2017; the SC stayed it. Art. 48A and Art. 51A(g) cover the environment.",
+   "hook": "Ecuador 2008 first; Ganga 2017, stayed."
+  },
+  {
+   "sec": "Environment",
+   "pri": "High",
+   "title": "Aravalli: 94% of hills fail the '100-metre' test",
+   "news": "An SC-appointed committee mapped 14,992 landforms in five States and a UT; 94.4% failed the rule that a hill must rise 100 m from its base. It wants a permanent statutory body for the Aravalli and an integrated plan by ICFRE.",
+   "static": "The Aravalli, about 2 billion years old, is among the oldest fold mountains, running from Gujarat through Rajasthan and Haryana to Delhi. ICFRE (Dehradun) is an autonomous body under the Environment Ministry.",
+   "hook": "Old mountains are still mountains."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "Three GST Bills: no arrest powers, ₹5 crore prosecution floor",
+   "news": "The CGST, IGST and UTGST (Amendment) Bills, 2026, introduced as money Bills, carry out the 57th GST Council's decisions: no arrest powers for GST officers, prosecution only above ₹5 crore, no notices below ₹10,000.",
+   "static": "The GST Council sits under Art. 279A (101st Amendment, 2016): the Union has one-third of the votes, States two-thirds. A money Bill (Art. 110) is certified by the Speaker; the Rajya Sabha can only recommend changes within 14 days. States must amend their SGST Acts too.",
+   "hook": "Council decides, Parliament and States enact."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "Core sector growth at a 6-month low of 4.55%",
+   "news": "The Index of Core Industries slowed in November from 11.6% in October as the base effect faded. Natural gas has contracted for 29 months; fertilisers fell 20.4% on high gas prices; cement shrank for the first time since August 2024.",
+   "static": "The ICI is released monthly by the Commerce Ministry and covers coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity. Core industries carry about 40% of the weight of the IIP, which the NSO publishes.",
+   "hook": "Core = 40% of IIP."
+  },
+  {
+   "sec": "Economy",
+   "pri": "Med",
+   "title": "First Supplementary Demands: ₹1.1 lakh crore extra",
+   "news": "Subsidies (fertiliser and food) need ₹41,746 crore more because of gas prices and the weak monsoon; PM Surya Ghar rooftop-solar grants are the largest single item at ₹24,898 crore.",
+   "static": "Supplementary grants come under Art. 115 when Budget sums fall short; Art. 116 covers votes on account. Fertiliser subsidy covers urea (fixed price) and Nutrient Based Subsidy for P and K fertilisers.",
+   "hook": "Art. 115 = top-up money."
+  },
+  {
+   "sec": "Environment",
+   "pri": "High",
+   "title": "Green Credit Programme: 1% of land taken up",
+   "news": "Of 8,555 hectares of degraded forest land offered by seven States, only 110 ha have been chosen by companies, the Environment Ministry told the Lok Sabha.",
+   "static": "The GCP (October 2023, under the Environment (Protection) Act, 1986) gives tradeable 'green credits' for tree plantation and other restoration; ICFRE administers it. Critics fear monocultures and a back door for diverting forest land. It is separate from the carbon market (CCTS).",
+   "hook": "Green credit is not carbon credit."
+  },
+  {
+   "sec": "IR",
+   "pri": "High",
+   "title": "UN names an interim Secretary-General",
+   "news": "After 11 failed straw polls, the Security Council recommended Catherine Pollard as interim SG for two months from Jan 1, 2027. The US and Russia reportedly 'discouraged' Costa Rica's Rebeca Grynspan.",
+   "static": "A candidate needs at least 9 'encourage' votes and no 'discourage' from a P5 member. Art. 97: the General Assembly appoints on the Council's recommendation. India will seek a two-year non-permanent seat (2028-29) in the June 2027 election.",
+   "hook": "Nine yeses and no P5 no."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "Should agriculture move to the Concurrent List?",
+   "news": "An op-ed argues that climate change, FTAs and food security need Union involvement, as the Swaminathan-led National Commission on Farmers recommended.",
+   "static": "Agriculture is Entry 14 of the State List. Forests and education moved to the Concurrent List by the 42nd Amendment (1976). Under Art. 254 a Union law prevails on a Concurrent subject. Sugarcane shows a shared model: the Union fixes the FRP, States may add a State Advised Price.",
+   "hook": "Entry 14, State List; forests moved in 1976."
+  },
+  {
+   "sec": "S&T",
+   "pri": "High",
+   "title": "A pit viper antivenom for the Northeast",
+   "news": "Guwahati's IASST made an equine antivenom against two green pit vipers of Mizoram and Meghalaya that beat the standard polyvalent antivenom in mice.",
+   "static": "India has about 58,000 snakebite deaths a year and 63 venomous species. Polyvalent antivenom targets the 'Big Four': Russell's viper, common krait, Indian cobra and saw-scaled viper, with venom mostly from Tamil Nadu (the Irula cooperative). The WHO aims to halve snakebite deaths by 2030.",
+   "hook": "Big Four antivenom misses the pit vipers."
+  },
+  {
+   "sec": "Culture",
+   "pri": "Med",
+   "title": "India's strategic culture: Kautilya to Colachel",
+   "news": "Shashi Tharoor argues that India's conquests came from fragmentation and weak cavalry, not a missing military tradition.",
+   "static": "Arthashastra: Matsya Nyaya, the Mandala theory of allies and rivals, the Shadgunya six-fold policy, and the treasury (Kosha) as the base of power. The Cholas challenged Srivijaya by sea; Marthanda Varma of Travancore beat the Dutch at Colachel (1741).",
+   "hook": "Mandala, Shadgunya, Colachel 1741."
+  },
+  {
+   "sec": "Polity",
+   "pri": "Med",
+   "title": "Karnataka gives its flag and song legal status",
+   "news": "The State Symbols Bill, 2026 recognises the yellow-and-red flag with the Gandaberunda emblem and Kuvempu's 'Jaya Bharata Jananiya Tanujate' as the State song, with fines up to ₹25,000.",
+   "static": "The State flag must fly below the National Flag, governed by the Flag Code of India, 2002 and the Prevention of Insults to National Honour Act, 1971. The Gandaberunda is a two-headed bird, emblem of the Mysore Wodeyars.",
+   "hook": "Two-headed bird, one State flag."
+  }
+ ],
+ "quick": [
+  "Dec 22 is National Mathematics Day (Ramanujan's birthday, declared 2011); India is 3rd in maths papers after China and the US.",
+  "The President appointed Justice A.K. Mishra and ASG K.M. Nataraj to the SC (Art. 124); both are in line to be CJI in 2033-34.",
+  "Gauhati HC ordered ₹1 lakh compensation for a mother and son held 33 days without production before a magistrate in 24 hours (Art. 22).",
+  "US Senate passed the CHIP Security, AI Overwatch and MATCH Acts to keep advanced chips from China; the EU and Netherlands (ASML) object.",
+  "ISRO tested Gaganyaan's Crew Module Uprighting System; the Coast Guard commissioned ICGS Aparajit (Goa Shipyard).",
+  "China reported its first MERS-CoV cases since 2015; the virus comes from camels.",
+  "Lebanon arrested its ex-army chief over the 2020 Beirut port blast (ammonium nitrate; 220 dead).",
+  "Only 14% of India's used lithium-ion batteries are formally recycled; AIS-227 proposes a 'Battery Aadhaar' QR code for packs above 2 kWh."
+ ],
+ "recall": [
+  {
+   "q": "What are the two baskets in India's Climate Finance Taxonomy?",
+   "a": "'Climate supportive' (Tier 1 and Tier 2) and 'transition supportive'."
+  },
+  {
+   "q": "What did the SC say about welfare for voters deleted in the SIR?",
+   "a": "Social security is part of Art. 21; welfare cannot be denied, and the SIR is not a citizenship inquiry."
+  },
+  {
+   "q": "Which date does the Places of Worship Act, 1991 freeze a site's religious character to?",
+   "a": "15 August 1947."
+  },
+  {
+   "q": "What is the minimum offence value under the Fugitive Economic Offenders Act, 2018?",
+   "a": "₹100 crore."
+  },
+  {
+   "q": "PM Surya Ghar: how much free power, and what is the household target?",
+   "a": "Up to 300 units a month; 1 crore households by FY2027."
+  }
+ ]
+}
