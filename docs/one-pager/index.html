@@ -142,7 +142,7 @@ let notesLoaded=false;
 async function loadNotes(){
   if(notesLoaded)return;notesLoaded=true;
   try{const n=await (await fetch('../notes/index.json')).json();n.sort((a,b)=>b.date.localeCompare(a.date));
-    $('#notes').innerHTML=`<p class="take">Deeper notes on stories that keep coming back: facts, numbers, quotable lines and Mains points.</p>`+n.map(x=>`<div class="nl"><b>${esc(x.title)}</b>${(x.tags||[]).map(t=>`<span class="ntag">${esc(t)}</span>`).join('')}<br><small>${esc(nice(x.date))}</small> · <a href="../notes/${esc(x.pdf)}">PDF</a>${x.html?` · <a href="../notes/${esc(x.html)}">read online</a>`:''}</div>`).join('')}
+    $('#notes').innerHTML=`<p class="take">Deeper notes on stories that keep coming back: facts, numbers, quotable lines and Mains points.</p>`+n.map(x=>`<div class="nl"><b>${esc(x.title)}</b>${(x.tags||[]).map(t=>`<span class="ntag">${esc(t)}</span>`).join('')}<br><small>${esc(nice(x.date))}</small> · <a href="../notes/${esc(x.pdf)}">PDF</a>${x.html?` · <a href="../notes/${esc(x.html)}">read online</a>`:''}${x.md?` · <a href="../notes/${esc(x.md)}">md</a>`:''}</div>`).join('')}
   catch(e){$('#notes').innerHTML='<p>No notes yet.</p>'}
 }
 async function start(){

@@ -1,5 +1,73 @@
 [
- {"date": "2026-12-20", "title": "G20 Miami Summit 2026: the Doral Declaration", "pdf": "G20_Doral_Declaration_2026.pdf", "html": "G20_Doral_Declaration_2026.html", "tags": ["IR", "G20", "summits"]},
- {"date": "2026-12-20", "title": "India–Canada CEPA (2026)", "pdf": "India_Canada_CEPA_2026.pdf", "html": "India_Canada_CEPA_2026.html", "tags": ["IR", "Economy", "trade deals"]},
- {"date": "2026-12-20", "title": "India–EU Free Trade Agreement: the 'Mother of All Deals'", "pdf": "India_EU_FTA_2026.pdf", "html": "India_EU_FTA_2026.html", "tags": ["IR", "Economy", "trade deals", "CBAM"]}
+ {
+  "date": "2026-12-22",
+  "title": "Chinakuri mine explosion and coal-mine safety",
+  "pdf": "Chinakuri_Mine_Disaster_2026.pdf",
+  "html": "Chinakuri_Mine_Disaster_2026.html",
+  "md": "Chinakuri_Mine_Disaster_2026.md",
+  "tags": [
+   "Economy",
+   "S&T",
+   "disaster management"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Delimitation and women's reservation: the 2026 package",
+  "pdf": "Delimitation_and_Womens_Reservation_2026.pdf",
+  "html": "Delimitation_and_Womens_Reservation_2026.html",
+  "md": "Delimitation_and_Womens_Reservation_2026.md",
+  "tags": [
+   "Polity",
+   "Constitution"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Jammu and Kashmir: the five nominated MLAs",
+  "pdf": "JK_Assembly_Nominations_2026.pdf",
+  "html": "JK_Assembly_Nominations_2026.html",
+  "md": "JK_Assembly_Nominations_2026.md",
+  "tags": [
+   "Polity",
+   "federalism"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "title": "G20 Miami Summit 2026: the Doral Declaration",
+  "pdf": "G20_Doral_Declaration_2026.pdf",
+  "html": "G20_Doral_Declaration_2026.html",
+  "tags": [
+   "IR",
+   "G20",
+   "summits"
+  ],
+  "md": "G20_Doral_Declaration_2026.md"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "India–Canada CEPA (2026)",
+  "pdf": "India_Canada_CEPA_2026.pdf",
+  "html": "India_Canada_CEPA_2026.html",
+  "tags": [
+   "IR",
+   "Economy",
+   "trade deals"
+  ],
+  "md": "India_Canada_CEPA_2026.md"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "India–EU Free Trade Agreement: the 'Mother of All Deals'",
+  "pdf": "India_EU_FTA_2026.pdf",
+  "html": "India_EU_FTA_2026.html",
+  "tags": [
+   "IR",
+   "Economy",
+   "trade deals",
+   "CBAM"
+  ],
+  "md": "India_EU_FTA_2026.md"
+ }
 ]

@@ -17,7 +17,8 @@ You are continuing a UPSC preparation project for one user. Read this file first
 | One file per day | `docs/one-pager/days/YYYY-MM-DD.json` (schema in the skill) |
 | Day list, newest first | `docs/one-pager/days/index.json` |
 | Day PDFs | `docs/one-pager/UPSC_one-pager_YYYY-MM-DD.pdf` |
-| Topic notes | `docs/notes/*.pdf`, `*.html`, listed in `docs/notes/index.json` |
+| Topic notes | `docs/notes/*.md` (source of truth), with generated `*.html` and `*.pdf`; listed in `docs/notes/index.json`; rebuild with `tools/build_note.py` |
+| Topic tracker | `docs/notes/topics.json`: which stories appeared on which days, and which have a note |
 | The procedure | `skills/upsc-daily-one-pager/SKILL.md` |
 | PYQ evidence | `pyq-analysis/` (spreadsheet, JSON, scripts) |
 | A Claude artifact copy of the site | https://claude.ai/artifact/YNaZSthBRsEe8uaULR7Xn8 (same files as `docs/one-pager/`; keep both in sync if you have access) |
@@ -30,7 +31,8 @@ You are continuing a UPSC preparation project for one user. Read this file first
 4. **Never delete old days.** Add, never remove.
 5. **Day-4 recall:** `recall_from` is the date 3 days before the page's date. Read that file and write questions from it.
 6. **Copyright:** do not store the newspaper PDFs here, and keep quotations short.
-7. **Push after every change:** commit as `Day: DD Mon YYYY` or `Note: <title>`.
+7. **Keep topic notes alive.** After each day's page, log today's topics in `docs/notes/topics.json`. Append new facts to an existing note's `## Updates (newest first)` block and rebuild it. A story that has run 4 or more days in about a week gets its own note (Markdown is fine).
+8. **Push after every change:** commit as `Day: DD Mon YYYY` or `Note: <title>`.
 
 ## How the PYQ analysis was made (so you can trust or redo it)
 
@@ -41,5 +43,4 @@ You are continuing a UPSC preparation project for one user. Read this file first
 
 ## Open items
 
-- GitHub Pages must be enabled for `main` / `docs/` once (repository Settings → Pages).
 - A duplicate "Question text" tab remains in the Claude Sheets copy of the analysis; the user has not said whether to delete it.
