@@ -1,19 +1,139 @@
 {
  "_how": "One entry per recurring story. 'days' lists the paper dates it appeared in the one-pager (item or quick fact). When a topic reaches 4 days within about a week and has no note, create one. When a topic with a note appears again with new facts, append them to that note's '## Updates' section and rebuild.",
  "topics": [
-  {"topic": "India-EU FTA", "days": ["2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22"], "note": "India_EU_FTA_2026.md"},
-  {"topic": "India-Canada CEPA", "days": ["2026-12-19","2026-12-20","2026-12-22"], "note": "India_Canada_CEPA_2026.md"},
-  {"topic": "G20 Doral Declaration", "days": ["2026-12-18","2026-12-20","2026-12-22"], "note": "G20_Doral_Declaration_2026.md"},
-  {"topic": "Chinakuri mine explosion", "days": ["2026-12-19","2026-12-20","2026-12-21","2026-12-22"], "note": "Chinakuri_Mine_Disaster_2026.md"},
-  {"topic": "Delimitation and women's reservation", "days": ["2026-12-19","2026-12-20","2026-12-21","2026-12-22"], "note": "Delimitation_and_Womens_Reservation_2026.md"},
-  {"topic": "J&K nominated MLAs", "days": ["2026-12-18","2026-12-21","2026-12-22"], "note": "JK_Assembly_Nominations_2026.md"},
-  {"topic": "SIR of electoral rolls", "days": ["2026-12-19","2026-12-21","2026-12-22"], "note": null},
-  {"topic": "Mekedatu project", "days": ["2026-12-20","2026-12-21","2026-12-22"], "note": null},
-  {"topic": "Winter Session 2026", "days": ["2026-12-19","2026-12-21","2026-12-22"], "note": null},
-  {"topic": "UN Secretary-General selection", "days": ["2026-12-18","2026-12-22"], "note": null},
-  {"topic": "El Nino, weak monsoon and Rabi", "days": ["2026-12-19","2026-12-21"], "note": null},
-  {"topic": "AI 171 crash report", "days": ["2026-12-19","2026-12-22"], "note": null},
-  {"topic": "Bank of Maharashtra cyber fraud", "days": ["2026-12-21","2026-12-22"], "note": null},
-  {"topic": "Chhattisgarh Adivasi protest / tribal rights", "days": ["2026-12-18","2026-12-21","2026-12-22"], "note": null}
+  {
+   "topic": "India-EU FTA",
+   "days": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "note": "India_EU_FTA_2026.md"
+  },
+  {
+   "topic": "India-Canada CEPA",
+   "days": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-22"
+   ],
+   "note": "India_Canada_CEPA_2026.md"
+  },
+  {
+   "topic": "G20 Doral Declaration",
+   "days": [
+    "2026-12-18",
+    "2026-12-20",
+    "2026-12-22"
+   ],
+   "note": "G20_Doral_Declaration_2026.md"
+  },
+  {
+   "topic": "Chinakuri mine explosion",
+   "days": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "note": "Chinakuri_Mine_Disaster_2026.md"
+  },
+  {
+   "topic": "Delimitation and women's reservation",
+   "days": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "note": "Delimitation_and_Womens_Reservation_2026.md"
+  },
+  {
+   "topic": "J&K nominated MLAs",
+   "days": [
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "note": "JK_Assembly_Nominations_2026.md"
+  },
+  {
+   "topic": "SIR of electoral rolls",
+   "days": [
+    "2026-12-19",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Mekedatu project",
+   "days": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Winter Session 2026",
+   "days": [
+    "2026-12-19",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "note": null
+  },
+  {
+   "topic": "UN Secretary-General selection",
+   "days": [
+    "2026-12-18",
+    "2026-12-22"
+   ],
+   "note": null
+  },
+  {
+   "topic": "El Nino, weak monsoon and Rabi",
+   "days": [
+    "2026-12-19",
+    "2026-12-21"
+   ],
+   "note": null
+  },
+  {
+   "topic": "AI 171 crash report",
+   "days": [
+    "2026-12-19",
+    "2026-12-22"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Bank of Maharashtra cyber fraud",
+   "days": [
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Chhattisgarh Adivasi protest / tribal rights",
+   "days": [
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "note": null
+  },
+  {
+   "topic": "SC Collegium appointments",
+   "days": [
+    "2026-12-19",
+    "2026-12-22"
+   ],
+   "note": null
+  }
  ]
 }
