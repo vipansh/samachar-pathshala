@@ -101,6 +101,8 @@ Chinakuri Colliery No. 3, Asansol (Paschim Bardhaman), West Bengal · blast on 1
 
 <div class="upd">
 
+**23 Dec 2026.** Coal Minister's suo motu statement in the RS: 42 confirmed dead, 36 of 58 missing recovered, 17 identified by DNA; lookout circulars against IMPPL's absconding director Alok Agarwal and GM Soumen Chatterjee; 8 arrested; high-level committee under former Coal Secretary Shailesh Kumar Singh; DGMS and West Bengal inquiries; 83 rescue teams reached 3,220 m inside; ECL promises a job per family and ₹99 lakh compensation; TMC walkout calling the statement "heartless and shameless".
+
 **22 Dec 2026.** 36 bodies recovered; DNA matching of 6; unions claim 90–105 were inside and that register pages were torn out; IMPPL officials seek anticipatory bail (Calcutta HC allowed the plea but refused an urgent hearing).
 
 </div>

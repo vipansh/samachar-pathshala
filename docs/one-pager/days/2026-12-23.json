@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-23",
+ "paper": "The Hindu, Delhi edition",
+ "takeaway": "Security and Economy day: the India-Myanmar drug trade explained, why police reform stalls, reservoirs 22% below normal with El Niño peaking, bank write-offs at a five-year low, and the RBI's cyber-security rules after the Bank of Maharashtra fraud.",
+ "recall_from": "2026-12-20",
+ "items": [
+  {
+   "sec": "IR",
+   "pri": "High",
+   "title": "India-Myanmar drug trade: a two-way flow",
+   "news": "Text & Context explainer: Myanmar's meth labs use precursors (pseudoephedrine, acetic anhydride) diverted from India; heroin and meth return via Mizoram's Zokhawthar crossing and Manipur. Mizoram seized ₹1,047 crore of drugs in 2025-26; UNODC says poppy area rose from 30,200 ha (2021) to 53,100 ha (2025).",
+   "static": "Border 1,643 km. The Free Movement Regime (16 km visa-free) was scrapped in February 2024 for a 10-km border pass; fencing approved at about ₹31,000 crore. NCB and CDSCO have monitored acetic anhydride within 100 km of the border since 1986. The Kaladan project links Sittwe port to Mizoram.",
+   "hook": "Precursors go east, meth comes west."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "Why police reform stalls",
+   "news": "At the 61st DGP conference (IISER Tirupati) the PM sought a 10-year policing roadmap. Maja Daruwala: 155 police per lakh against 197 sanctioned, a 28% officer shortfall, and 1.34% of police spending on training (India Justice Report 2025).",
+   "static": "Police is a State subject (Entry 2, State List). Prakash Singh (2006) gave seven directives: State Security Commissions, fixed tenure for DGPs and SPs, separating investigation from law and order, a Police Establishment Board and Police Complaints Authorities. The National Police Commission (1977-81) wanted the 'orderly' system abolished.",
+   "hook": "Prakash Singh 2006: seven directives, still pending."
+  },
+  {
+   "sec": "Geography",
+   "pri": "High",
+   "title": "Reservoirs 22% below normal as El Niño peaks",
+   "news": "The CWC's 178 reservoirs held 105.7 BCM on Dec 10 against a normal 135.6 BCM; 124 are below 75% full and southern States are about 50% below normal. The WMO says the strongest El Niño since 1950 will peak in January.",
+   "static": "The Central Water Commission (Jal Shakti Ministry) issues weekly bulletins; its 178 reservoirs hold 257.81 BCM, about 72% of India's live storage. El Niño is the warm phase of ENSO; the WMO (Geneva, 1950) is the UN weather agency.",
+   "hook": "178 reservoirs, 22% short, south worst."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "Bank write-offs at a 5-year low",
+   "news": "Banks wrote off ₹1.36 lakh crore in 2025-26 (peak ₹2.10 lakh crore in 2022-23) and recovered ₹54,200 crore from written-off loans, about 40% of the year's write-offs (19.5% in 2021-22). PSBs lead.",
+   "static": "A write-off is an accounting entry under RBI norms: the loan leaves the balance sheet but recovery continues; a waiver cancels the liability. NPAs are loans overdue 90 days. Recovery tools: IBC (2016), SARFAESI Act (2002), Debt Recovery Tribunals (1993).",
+   "hook": "Write-off is not waiver."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "Bank of Maharashtra fraud: what the rules require",
+   "news": "Editorial: the ₹92.54 crore theft breached the RBI's Digital Payment Security Controls Directions as attackers bypassed maker-checker approvals; CERT-In's advisory CIAD-2026-0046 had warned of this. RBI rules let banks restrict debits proactively from July 1, 2027.",
+   "static": "Maker-checker needs two people to initiate and approve a transaction. Banks must run vulnerability assessments every six months and penetration tests yearly. CERT-In (2004, MeitY) works under Sec 70B of the IT Act, 2000.",
+   "hook": "Maker-checker: two hands on every payment."
+  },
+  {
+   "sec": "Society",
+   "pri": "High",
+   "title": "Coaching: NSS data and the case for regulation",
+   "news": "NSS 80th round (April-June 2025): 27% of students take coaching, 44.6% at urban higher secondary. NCRB: 13,044 student suicides in 2022, 2,248 after exam failure. The CCPA has fined 28 institutes ₹1.1 crore.",
+   "static": "The Education Ministry's January 2024 guidelines bar coaching under 16 and rank promises, but there is no national law. The Central Consumer Protection Authority sits under the Consumer Protection Act, 2019; NSS surveys are run by the NSO (MoSPI).",
+   "hook": "27% coached, 16 is the floor."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "CBFC muting 'Ambedkar': what the law allows",
+   "news": "The CBFC muted the Scheduled Caste hero's name 'Ambethkar' in the Tamil film Makkal Kaavalan; the editorial says no provision allows it, and a second review cleared the name.",
+   "static": "Art. 19(1)(a) guarantees free speech; Art. 19(2) lists the restrictions and Sec 5B of the Cinematograph Act, 1952 applies them to film. None covers a person's 'dignity'. Ambedkar (1948): constitutional morality 'has to be cultivated'. The CBFC is a statutory body under the Act.",
+   "hook": "19(2) and 5B: the only grounds to cut."
+  },
+  {
+   "sec": "Environment",
+   "pri": "High",
+   "title": "Siang dam: 'pre-feasibility is not a decision'",
+   "news": "A Central team told Adi groups in Arunachal that the Siang Upper Multipurpose Project's Pre-Feasibility Report is only an assessment, after consultations at Geku, Komkar, Riga and Riew.",
+   "static": "The Siang is the Brahmaputra's main stem in Arunachal (Tsangpo in Tibet). The storage dam is meant to counter China's dam at the Great Bend (Medog). India and China have only hydrological-data MoUs, no water treaty. Gram Sabha consent is needed under the Forest Rights Act, 2006.",
+   "hook": "Tsangpo, Siang, Brahmaputra: one river, three names."
+  },
+  {
+   "sec": "Economy",
+   "pri": "Med",
+   "title": "SEBI eases FPI disclosures, reworks SME IPOs",
+   "news": "SEBI scrapped the extra disclosure framework for FPIs after two years of outflows. SME IPOs now go by post-issue market cap (up to ₹1,000 crore lists on the SME platform), with a ₹3 crore operating-profit test and 500 allottees.",
+   "static": "SEBI is statutory under the SEBI Act, 1992; FPIs register under the FPI Regulations, 2019. SME platforms: BSE SME and NSE Emerge.",
+   "hook": "Smaller than ₹1,000 crore means SME board."
+  },
+  {
+   "sec": "Polity",
+   "pri": "Med",
+   "title": "Kopardi: death commuted to 30 years without remission",
+   "news": "The Bombay HC commuted the death sentences in the 2016 Kopardi rape-murder to 30 years without remission, saying sentencing cannot be guided by public outrage.",
+   "static": "This middle sentence, beyond 14 years without remission, comes from Swamy Shraddananda (2008), endorsed in V. Sriharan (2015). Bachan Singh (1980) set the 'rarest of rare' test. Remission powers: Art. 161 (Governor) and the BNSS.",
+   "hook": "Between life and death: Shraddananda."
+  }
+ ],
+ "quick": [
+  "Mekedatu: Karnataka CM says the balancing reservoir also helps Tamil Nadu and promises its 177 tmcft share; TN all-party meeting on Dec 28.",
+  "IAF inducted the HAL-built HTT-40 'Ankur' basic trainer (60% indigenous, 70 ordered) at Tambaram, replacing the PC-7.",
+  "Singur: JSW proposes a ₹45,000 crore EV plant on land the SC returned to farmers in 2016 (997 acres taken for the Tata Nano, 2006).",
+  "Rajya Sabha passed the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, protecting unauthorised colonies for four years from Jan 1, 2027.",
+  "Rupee ₹92.40 a dollar (₹86.58 in Jan 2025); urea held at ₹266 a bag; LS passed ₹1.1 lakh crore supplementary grants.",
+  "JPC on the Foreign Contribution (Regulation) Amendment Bill, 2026 (31 members, chair Sanjay Jaiswal) gets time till the Budget Session.",
+  "Azim Premji wins the Indira Gandhi Prize for Peace, Disarmament and Development 2026; 153 KCP cadres surrendered in Manipur.",
+  "Israel's new PM Gadi Eisenkot met Trump on Dec 22 and set up a State Commission of Inquiry into October 7; Ukraine claims the first strike with its own FP-7 ballistic missile.",
+  "Petroleum excise ₹3.33 lakh crore in 2025-26; Andhra Pradesh's final SIR roll has 3.78 crore voters."
+ ],
+ "recall": [
+  {
+   "q": "How many G20 members endorsed the Doral Declaration, and who stayed out?",
+   "a": "19 of 21; Brazil did not endorse and South Africa was not invited."
+  },
+  {
+   "q": "Under which provision does the Monetary Policy Committee exist, and what is its inflation target?",
+   "a": "Sec 45ZB of the RBI Act, 1934; 4% CPI with a 2-6% band."
+  },
+  {
+   "q": "Which Article bars courts from questioning delimitation orders?",
+   "a": "Art. 329(a)."
+  },
+  {
+   "q": "Under which Article does PESA extend Panchayat provisions to Fifth Schedule areas?",
+   "a": "Art. 243M(4)(b), on the Bhuria Committee's recommendation."
+  },
+  {
+   "q": "Who chairs the National Board for Wildlife and its Standing Committee?",
+   "a": "The PM chairs the NBWL; the Environment Minister chairs the Standing Committee."
+  }
+ ]
+}

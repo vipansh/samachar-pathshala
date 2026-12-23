@@ -36,7 +36,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "note": "Chinakuri_Mine_Disaster_2026.md"
   },
@@ -64,27 +65,30 @@
    "days": [
     "2026-12-19",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
-   "note": null
+   "note": "SIR_Electoral_Rolls_2026.md"
   },
   {
    "topic": "Mekedatu project",
    "days": [
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
-   "note": null
+   "note": "Mekedatu_Project_2026.md"
   },
   {
    "topic": "Winter Session 2026",
    "days": [
     "2026-12-19",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
-   "note": null
+   "note": "Winter_Session_2026.md"
   },
   {
    "topic": "UN Secretary-General selection",
@@ -98,7 +102,8 @@
    "topic": "El Nino, weak monsoon and Rabi",
    "days": [
     "2026-12-19",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-23"
    ],
    "note": null
   },
@@ -114,7 +119,8 @@
    "topic": "Bank of Maharashtra cyber fraud",
    "days": [
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "note": null
   },
@@ -123,15 +129,45 @@
    "days": [
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
-   "note": null
+   "note": "Chhattisgarh_Tribal_Rights_2026.md"
   },
   {
    "topic": "SC Collegium appointments",
    "days": [
     "2026-12-19",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "note": null
+  },
+  {
+   "topic": "India-Myanmar border and drugs",
+   "days": [
+    "2026-12-23"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Siang dam, Arunachal",
+   "days": [
+    "2026-12-23"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Police reform",
+   "days": [
+    "2026-12-23"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Coaching regulation",
+   "days": [
+    "2026-12-23"
    ],
    "note": null
   }
