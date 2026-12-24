@@ -1,20 +1,19 @@
 #!/usr/bin/env python3
-"""Build a topic note: Markdown source -> HTML (docs/notes/<name>.html) -> PDF (docs/notes/<name>.pdf).
+"""Build a topic note: Markdown source (notes-src/<name>.md) -> HTML (docs/notes/<name>.html). HTML only; no PDF.
 
-Usage:  python3 tools/build_note.py docs/notes/<name>.md [more.md ...]
+Usage:  python3 tools/build_note.py notes-src/<name>.md [more.md ...]
         python3 tools/build_note.py --all
 
 The .md file is the source of truth. Edit it (for example, append to its "## Updates" section),
-then rebuild. Needs pandoc, plus Chrome + Playwright for the PDF (skipped if unavailable).
+then rebuild. Needs pandoc. The Markdown is only the author's source; the site serves the HTML.
 """
 import pathlib, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NOTES = ROOT / 'docs' / 'notes'
-PRINT = ROOT / 'tools' / 'print_pdf.py'
+SRC = ROOT / 'notes-src'
 
 CSS = """
-@page{size:A4;margin:13mm 13mm 14mm}
 *{box-sizing:border-box}
 body{font-family:'Inter',Arial,sans-serif;font-size:9.6pt;line-height:1.42;color:#1b1b1b;margin:0;max-width:820px;margin:auto;padding:10px}
 h1{font-family:Georgia,serif;font-size:19pt;margin:0 0 2px;color:#0f2742}
@@ -32,13 +31,17 @@ th{background:#efe8d3}
 .ans{color:#1d5b2e}
 .src{font-size:7.8pt;color:#555;word-break:break-all}
 .upd{border-left:3px solid #c9a227;padding-left:8px;margin:6px 0}
-@media screen{body{font-size:15px;line-height:1.55}h1{font-size:28px}h2{font-size:19px}h3{font-size:16px}table{font-size:14px}.sub{font-size:14px}.src{font-size:12px}.kw span{font-size:13px}}
+.pyq{background:#f3f6fa;border-left:3px solid #0f2742;padding:6px 9px;margin:6px 0;font-size:9.2pt}
+.pyq b{color:#0f2742}
+.mcq{margin:6px 0 8px}
+.mcq ol{list-style:none;margin-left:0}
+details{margin:2px 0}summary{cursor:pointer;color:#1d5b2e;font-size:.95em}
+@media screen{.pyq{font-size:14px}body{font-size:15px;line-height:1.55}h1{font-size:28px}h2{font-size:19px}h3{font-size:16px}table{font-size:14px}.sub{font-size:14px}.src{font-size:12px}.kw span{font-size:13px}}
 """
 
 def build(md: pathlib.Path):
     name = md.stem
     html = NOTES / f'{name}.html'
-    pdf = NOTES / f'{name}.pdf'
     css = NOTES / '_note.css'
     css.write_text(CSS)
     subprocess.run(['pandoc', str(md), '-f', 'gfm', '-t', 'html5', '-s', '--metadata', f'title={name}',
@@ -48,15 +51,10 @@ def build(md: pathlib.Path):
     t = html.read_text()
     t = t.replace(f'<h1 class="title">{name}</h1>', '')
     html.write_text(t)
-    try:
-        subprocess.run([sys.executable, str(PRINT), f'file://{html}', str(pdf)], check=True)
-        pages = subprocess.run(['pdfinfo', str(pdf)], capture_output=True, text=True).stdout
-        print(name, 'pages:', pages.split('Pages:')[1].split()[0] if 'Pages:' in pages else '?')
-    except Exception as e:
-        print(name, 'HTML built; PDF skipped:', e)
+    print(name, 'HTML built')
 
 if __name__ == '__main__':
     args = sys.argv[1:]
-    mds = sorted(NOTES.glob('*.md')) if args == ['--all'] else [pathlib.Path(a) for a in args]
+    mds = sorted(SRC.glob('*.md')) if args == ['--all'] else [pathlib.Path(a) for a in args]
     for m in mds:
         build(m.resolve())

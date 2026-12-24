@@ -65,6 +65,9 @@ mark{background:#fff08a;color:inherit;padding:0 2px;border-radius:2px}
 .st::before{content:"Static: ";font-weight:700}
 .hk{font-size:15px;font-style:italic;color:var(--mute)}
 .hk::before{content:"Hook: ";font-style:normal;font-weight:700}
+.ask{font-size:14.5px;color:#333;border-left:3px solid var(--c,#999);padding-left:9px}
+.ask::before{content:"UPSC angle: ";font-weight:700}
+.fig{margin:8px 0 2px}.fig img{max-width:100%;border:1px solid var(--line);border-radius:6px;display:block}.fig figcaption{font-size:13px;color:var(--mute);margin-top:3px}
 .it[data-sec="Polity"]{--c:#1d2bd8}.it[data-sec="Economy"]{--c:#0e7a4f}.it[data-sec="IR"]{--c:#b4310f}.it[data-sec="Environment"]{--c:#4f7a0e}
 .it[data-sec="S&T"]{--c:#6a1fa8}.it[data-sec="Society"]{--c:#a8157a}.it[data-sec="Geography"]{--c:#0c6f8a}.it[data-sec="Culture"]{--c:#8a5a0c}
 .box{background:var(--soft);border-radius:8px;padding:12px 16px;margin:18px 0}
@@ -89,7 +92,7 @@ details p{margin:3px 0 4px;color:var(--acc);font-weight:600}
   .grid{columns:3;column-gap:9px}
   .it{padding:3px 0 4px}.it p{margin:2px 0}.box li{margin:1px 0}.it h3{gap:6px;margin-bottom:0}.hk{font-size:7pt}
   .it h3{font-size:8.6pt}.tag{font-size:6.5pt;padding:2px 4px}
-  .st{font-size:7.4pt}.hk{font-size:7pt}
+  .st{font-size:7.4pt}.hk{font-size:7pt}.ask{font-size:7pt;border-left-width:2px;padding-left:5px}.fig{display:none}
   .box{padding:4px 7px;margin:5px 0}
   .box h2{font-size:9.5pt;margin-bottom:1px}
   .box ul{font-size:7.1pt;padding-left:12px}
@@ -117,7 +120,7 @@ const today=local(new Date());
 const EXAMS=[{name:'Prelims 2027',date:'2027-05-23'},{name:'Mains 2027',date:'2027-08-20'}];
 
 function render(day){
-  const items=day.items.map(i=>`<article class="it ${i.pri==='High'?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.pri==='High'?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3><p>${esc(i.news)}</p><p class="st">${hl(i.static)}</p><p class="hk">${esc(i.hook)}</p></article>`).join('');
+  const items=day.items.map(i=>`<article class="it ${i.pri==='High'?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.pri==='High'?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3><p>${esc(i.news)}</p><p class="st">${hl(i.static)}</p>${i.ask?`<p class="ask">${esc(i.ask)}</p>`:''}${i.fig?`<figure class="fig"><img src="${esc(i.fig.src)}" alt="${esc(i.fig.caption||'')}" loading="lazy"><figcaption>${esc(i.fig.caption||'')}</figcaption></figure>`:''}<p class="hk">${esc(i.hook)}</p></article>`).join('');
   $('#page').innerHTML=`
   <div class="meta"><span><b>${esc(nice(day.date))}</b></span><span>${esc(day.paper)}</span><span>Revise on: <b>${esc(nice(plus(day.date,3)))}</b> (day 4)</span></div>
   <p class="take">${esc(day.takeaway)}</p>
@@ -142,7 +145,7 @@ let notesLoaded=false;
 async function loadNotes(){
   if(notesLoaded)return;notesLoaded=true;
   try{const n=await (await fetch('../notes/index.json')).json();n.sort((a,b)=>b.date.localeCompare(a.date));
-    $('#notes').innerHTML=`<p class="take">Deeper notes on stories that keep coming back: facts, numbers, quotable lines and Mains points.</p>`+n.map(x=>`<div class="nl"><b>${esc(x.title)}</b>${(x.tags||[]).map(t=>`<span class="ntag">${esc(t)}</span>`).join('')}<br><small>${esc(nice(x.date))}</small> · <a href="../notes/${esc(x.pdf)}">PDF</a>${x.html?` · <a href="../notes/${esc(x.html)}">read online</a>`:''}${x.md?` · <a href="../notes/${esc(x.md)}">md</a>`:''}</div>`).join('')}
+    $('#notes').innerHTML=`<p class="take">Deeper notes on stories that keep coming back: facts, numbers, quotable lines and Mains points.</p>`+n.map(x=>`<div class="nl"><b>${esc(x.title)}</b>${(x.tags||[]).map(t=>`<span class="ntag">${esc(t)}</span>`).join('')}<br><small>${esc(nice(x.date))}</small> · <a href="../notes/${esc(x.html)}">read</a></div>`).join('')}
   catch(e){$('#notes').innerHTML='<p>No notes yet.</p>'}
 }
 async function start(){

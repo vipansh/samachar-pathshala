@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-24",
+ "paper": "The Hindu, Kolkata edition",
+ "takeaway": "Polity and Economy day: a House panel on PESA (Odisha the only State without rules), the ECI's rules on AI in campaigns, the NCAHP Act for allied health workers, the fiscal arithmetic before Budget 2027, OCI rights narrowed by order, and the gharial count.",
+ "recall_from": "2026-12-21",
+ "items": [
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "PESA at 30: House panel wants the Centre to coordinate",
+   "news": "The Standing Committee on Rural Development and Panchayati Raj (chair Saptagiri Ulaka) says land being a State subject does not stop the Union from a 'coordinating and advisory role'. Odisha is the only one of the 10 PESA States without notified rules (draft since 2023); it wants Gram Sabha consent enforced for land acquisition.",
+   "static": "PESA, 1996 extends Part IX to Fifth Schedule areas under Art. 243M(4)(b) (Bhuria Committee). The Gram Sabha must be consulted on land acquisition, minor minerals, minor forest produce, liquor and money-lending (PYQ 2012). Nodal ministry: Panchayati Raj; the Forest Rights Act, 2006 is under Tribal Affairs (PYQ 2021).",
+   "ask": "Prelims: what the Gram Sabha controls under PESA, the nodal ministry, which States have Scheduled Areas (asked 2012, 2013, 2022, 2023, 2025). Mains GS-II: Gram Sabha power on paper versus rules.",
+   "hook": "Ten PESA States, nine sets of rules."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "AI in election campaigns: what the ECI has done",
+   "news": "Text & Context: the ECI's Oct 24, 2025 advisory requires AI content to be labelled 'AI-Generated', 'Digitally Enhanced' or 'Synthetic Content' with the creator's name in metadata (earlier letters May 6, 2024 and Jan 16, 2025; first social-media guidelines Oct 25, 2013). It acted on 11,000 posts in the 2026 Assembly polls.",
+   "static": "Legal frame: IT Act, 2000; IT (Intermediary Guidelines) Rules, 2021; RP Acts of 1950 and 1951; the Model Code of Conduct (a convention enforced under Art. 324, first used in Kerala, 1960). The WEF Global Risks Report 2024 ranked misinformation India's top risk; its 2025 survey put cyber insecurity first.",
+   "ask": "Prelims: is the MCC statutory (no); which report ranks misinformation (WEF). Mains GS-II: deepfakes and free elections, with the ECI's three letters as the timeline.",
+   "hook": "Label it, name it, take it down."
+  },
+  {
+   "sec": "S&T",
+   "pri": "High",
+   "title": "NCAHP Act 2021: a register for allied health workers",
+   "news": "Explainer on the National Commission for Allied and Healthcare Professions Act, 2021 (assent March 28, in force May 25, 2021): 56 professions in 10 categories, with State councils. The Registration Regulations, 2026 (Aug 31) create Central and State registers with unique IDs; draft provisional rules (Nov 3) cover existing practitioners under Sec 38.",
+   "static": "Allied professionals: lab technologists, radiographers, physiotherapists, optometrists. Art. 47 (DPSP) makes public health a primary duty; Paschim Banga Khet Mazdoor Samity (1996) read timely medical care into Art. 21. Sister commissions: NMC (2019), NCISM and NCH (2020), Nursing and Midwifery Commission (2023).",
+   "ask": "Prelims: Act, year and number of professions; Art. 47 as a DPSP statement. Mains GS-II: 'registration is not recognition'; workforce planning.",
+   "hook": "56 professions, 10 groups, one register."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "Fiscal arithmetic before Budget 2027-28",
+   "news": "Rangarajan and Srivastava: real GDP 7.9% in H1 2026-27 (RBI: 7.5% for the year), nominal 12.3-12.5%; gross tax buoyancy only 0.5 in H1 (excise down 21%). On the new 2022-23 base, nominal GDP is ₹388.5 lakh crore, so the 4.3% deficit target means ₹16.8 lakh crore. Debt-to-GDP 55.3% (2026-27), 53.6% (2027-28).",
+   "static": "Tax buoyancy = tax growth / nominal GDP growth. Implicit price deflator = nominal / real GDP. GFCF is investment; ICOR is investment per unit of growth (4.4 here). FRBM Act, 2003: 3% deficit, 60% general-government debt (40% Centre). The GST compensation cess ended in September 2025.",
+   "ask": "Prelims: definitions of buoyancy, deflator, GFCF, ICOR and the FRBM targets (asked in these words). Mains GS-III: consolidation versus capex after the base-year change.",
+   "hook": "Buoyancy 0.5 is the worry; 4.3% is the target."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "OCI holders: 'permissible activities' only",
+   "news": "The Bureau of Immigration warned that foreigners, including OCI cardholders, who join protests or unlawful assemblies (Sec 189, BNS) or 'activities prejudicial to the State' can be refused entry or stay, under the Immigration and Foreigners (Second Amendment) Order, 2026, in force from Dec 21.",
+   "static": "OCI came by the Citizenship (Amendment) Act, 2005 (Sec 7A-7D of the 1955 Act); Sec 7B rights are set by notification: lifelong multiple-entry visa, parity with NRIs in economic and educational fields, no vote, no public office, no farmland. The Immigration and Foreigners Act, 2025 replaced the Foreigners Act, 1946. The BOI sits under the Intelligence Bureau.",
+   "ask": "Prelims: what an OCI holder can and cannot do; which 2025 Act replaced the 1946 law. Mains GS-II: diaspora rights versus security.",
+   "hook": "OCI: a visa for life, not a vote."
+  },
+  {
+   "sec": "Environment",
+   "pri": "High",
+   "title": "Gharial: 510 nests counted in four rivers",
+   "news": "A Wildlife Institute of India survey (May 24-June 27) found 510 gharial nests at 69 sites along four rivers in four States, with 9,449 hatchlings.",
+   "static": "Gharial (Gavialis gangeticus): fish-eating crocodilian endemic to the subcontinent; Critically Endangered (IUCN), Schedule I, CITES Appendix I. Strongholds: Chambal (National Chambal Sanctuary), Girwa (Katerniaghat), Son, Gandak; reintroduced in the Beas. WII is in Dehradun. Other Indian crocodilians: mugger and saltwater (Bhitarkanika).",
+   "ask": "Prelims: 'pairs' on crocodilians and rivers, or the gharial's IUCN status (species questions in 2018, 2019, 2020).",
+   "hook": "Gharial: Chambal, fish-eater, Critically Endangered."
+  },
+  {
+   "sec": "Society",
+   "pri": "High",
+   "title": "Sewer deaths: 1,429 since 1993",
+   "news": "In the Rajya Sabha, Minister Ramdas Athawale said 1,429 people have died in sewers and septic tanks since 1993 (70 in 2023, 59 in 2024, 51 in 2025); compensation was paid in 1,259 cases.",
+   "static": "The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 bans hazardous cleaning; compensation ₹10 lakh (Safai Karamchari Andolan, 2014), raised to ₹30 lakh by the SC in 2023. NAMASTE (2023) funds mechanised cleaning; the National Commission for Safai Karamcharis dates from a 1993 Act.",
+   "ask": "Prelims: the 2013 Act, NAMASTE's purpose, the ₹30 lakh figure. Mains GS-II: a ban without machines; Art. 17 and 21.",
+   "hook": "2013 Act, ₹30 lakh, NAMASTE."
+  },
+  {
+   "sec": "Geography",
+   "pri": "Med",
+   "title": "Tamil Nadu declares 24 of 38 districts drought-hit",
+   "news": "After a Northeast monsoon deficit, TN declared 24 districts drought-hit and released ₹1,000 crore, using the Union Manual for Drought Management's indices.",
+   "static": "The Manual (2016, revised 2020) uses rainfall deviation, dry spells, NDVI and NDWI (satellite vegetation and water indices), soil moisture and hydrology; States declare drought, relief comes from SDRF/NDRF. TN gets about 48% of its rain from the Northeast monsoon.",
+   "ask": "Prelims: what NDVI measures; who declares drought. Mains GS-III: El Niño year and drought response.",
+   "hook": "NDVI green, NDWI wet: the drought test."
+  },
+  {
+   "sec": "Economy",
+   "pri": "Med",
+   "title": "Press Note 3 eased: FDI from land-border countries",
+   "news": "The revised SOP (Dec 18) drops some beneficial-ownership and management-control disclosures for FDI routed through overseas entities with minority ownership from land-border countries such as China, where the investment already qualifies for exemption.",
+   "static": "Press Note 3 (April 2020) put all FDI from land-border countries (China, Pakistan, Bangladesh, Nepal, Bhutan, Myanmar, Afghanistan) on the government route. DPIIT runs FDI policy; FEMA, 1999 governs the flows. Caps: private banks 74%, PSBs 20% (49% proposed).",
+   "ask": "Prelims: Press Note 3 and the government route. Mains GS-III: capital versus security screening.",
+   "hook": "Land border means government route."
+  },
+  {
+   "sec": "Polity",
+   "pri": "Med",
+   "title": "Judicial independence: Poland's tribunal, India's NJAC",
+   "news": "An op-ed on Poland's Constitutional Tribunal crisis (judges elected by the Sejm; the President refusing oaths; a Venice Commission opinion) recalls India's NJAC.",
+   "static": "The 99th Amendment and NJAC Act (2014) proposed six members (CJI, two senior judges, Law Minister, two eminent persons). SCAORA v. Union of India (2015) struck both down: judicial primacy in appointments is basic structure. The Collegium rests on the Second (1993) and Third (1998) Judges cases. Pakistan's 27th Amendment (2025) created a Federal Constitutional Court.",
+   "ask": "Prelims: NJAC composition, the year and case that struck it down. Mains GS-II: appointments and independence.",
+   "hook": "99th Amendment: six members, struck in 2015."
+  },
+  {
+   "sec": "S&T",
+   "pri": "Med",
+   "title": "Anti-doping Amendment Bill: doping becomes a crime",
+   "news": "The Rajya Sabha passed the National Anti-Doping (Amendment) Bill: administering, trafficking or prescribing banned substances to athletes becomes a crime; searches allowed; aligned with WADA ahead of the 2036 Olympics bid.",
+   "static": "The National Anti-Doping Act, 2022 made NADA statutory with an Appeal Panel; the National Dope Testing Laboratory (Delhi) is WADA-accredited. WADA (1999, Montreal) runs the World Anti-Doping Code; India ratified the UNESCO Convention against Doping (2005). The National Sports Governance Act, 2025 set up a National Sports Tribunal.",
+   "ask": "Prelims: NADA's Act (2022), WADA's seat, the 2025 Act's tribunal.",
+   "hook": "2022 made NADA statutory; 2026 made doping criminal."
+  }
+ ],
+ "quick": [
+  "GST Bills (FM in LS): no arrest powers for GST officers, prosecution threshold ₹5 crore, no notices under ₹10,000; IGST change from Jan 1, 2027.",
+  "Three science academies: NASI (Allahabad, 1930, Saha), IASc (Bengaluru, 1934, Raman), INSA (1935 as NISI, Delhi since 1947, Bhatnagar).",
+  "PM Surya Ghar: 75 lakh households, ₹39,522 crore subsidy; coal stocks at plants 25.1 MT, 56 plants below 25% of the norm (CEA).",
+  "Bird flu (H5N1) at Jagdalpur: 1-km infected zone, 10-km surveillance zone; tested at NIHSAD, Bhopal.",
+  "JPC on the Constitution (130th Amendment) Bill, 2025 (removal of a PM, CM or Minister jailed 30 days) gets time till the Budget Session.",
+  "Bargi Diversion Project: Narmada water to MP's Vindhya region through a 12-km tunnel; 1.85 lakh ha.",
+  "Apple growers (HP, J&K, Uttarakhand grow 98% of India's apples; Kashmir 70%) fear the India-US deal: 25% quota duty and ₹50/kg MIP against 50% and ₹80 now.",
+  "Australia's under-16 social-media ban (Online Safety Amendment Act, 2024) cut online bullying from 16.2% to 11.7%; NCPCR issued Indian guidelines.",
+  "Sahara refunds ₹10,700 crore to 48 lakh depositors (CRCS portal); Kenya Ebola-free after 42 days; Pakistan strikes Paktika (Operation Ghazab lil-Haq)."
+ ],
+ "recall": [
+  {
+   "q": "Which Coal Mines Regulations grade seams as Degree I, II and III, and who enforces them?",
+   "a": "Coal Mines Regulations, 2017; the DGMS. Degree III is above 10 cubic metres of methane per tonne."
+  },
+  {
+   "q": "In Javed v. State of Haryana (2003) the SC upheld what?",
+   "a": "The two-child norm for panchayat candidates."
+  },
+  {
+   "q": "Which survey reports NEET youth, and who runs it?",
+   "a": "The Periodic Labour Force Survey, by the National Statistics Office (MoSPI), since 2017-18."
+  },
+  {
+   "q": "In Selvi v. Karnataka (2010) the SC held what about narco, polygraph and brain-mapping tests?",
+   "a": "They cannot be forced on an accused; involuntary tests violate Art. 20(3)."
+  },
+  {
+   "q": "Who guards the International Border, the LoC and the AGPL?",
+   "a": "BSF, Army and Army (Siachen) respectively."
+  }
+ ]
+}

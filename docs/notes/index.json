@@ -2,9 +2,7 @@
  {
   "date": "2026-12-23",
   "title": "Special Intensive Revision (SIR) of electoral rolls",
-  "pdf": "SIR_Electoral_Rolls_2026.pdf",
   "html": "SIR_Electoral_Rolls_2026.html",
-  "md": "SIR_Electoral_Rolls_2026.md",
   "tags": [
    "Polity",
    "ECI"
@@ -13,9 +11,7 @@
  {
   "date": "2026-12-23",
   "title": "Mekedatu balancing reservoir: the Cauvery dispute returns",
-  "pdf": "Mekedatu_Project_2026.pdf",
   "html": "Mekedatu_Project_2026.html",
-  "md": "Mekedatu_Project_2026.md",
   "tags": [
    "Polity",
    "Environment",
@@ -25,9 +21,7 @@
  {
   "date": "2026-12-23",
   "title": "Chhattisgarh Adivasi protest and tribal rights: PESA at 30, FRA at 20",
-  "pdf": "Chhattisgarh_Tribal_Rights_2026.pdf",
   "html": "Chhattisgarh_Tribal_Rights_2026.html",
-  "md": "Chhattisgarh_Tribal_Rights_2026.md",
   "tags": [
    "Polity",
    "Society"
@@ -36,9 +30,7 @@
  {
   "date": "2026-12-23",
   "title": "Winter Session of Parliament, December 2026",
-  "pdf": "Winter_Session_2026.pdf",
   "html": "Winter_Session_2026.html",
-  "md": "Winter_Session_2026.md",
   "tags": [
    "Polity",
    "Parliament"
@@ -47,9 +39,7 @@
  {
   "date": "2026-12-22",
   "title": "Chinakuri mine explosion and coal-mine safety",
-  "pdf": "Chinakuri_Mine_Disaster_2026.pdf",
   "html": "Chinakuri_Mine_Disaster_2026.html",
-  "md": "Chinakuri_Mine_Disaster_2026.md",
   "tags": [
    "Economy",
    "S&T",
@@ -59,9 +49,7 @@
  {
   "date": "2026-12-22",
   "title": "Delimitation and women's reservation: the 2026 package",
-  "pdf": "Delimitation_and_Womens_Reservation_2026.pdf",
   "html": "Delimitation_and_Womens_Reservation_2026.html",
-  "md": "Delimitation_and_Womens_Reservation_2026.md",
   "tags": [
    "Polity",
    "Constitution"
@@ -70,9 +58,7 @@
  {
   "date": "2026-12-22",
   "title": "Jammu and Kashmir: the five nominated MLAs",
-  "pdf": "JK_Assembly_Nominations_2026.pdf",
   "html": "JK_Assembly_Nominations_2026.html",
-  "md": "JK_Assembly_Nominations_2026.md",
   "tags": [
    "Polity",
    "federalism"
@@ -81,38 +67,32 @@
  {
   "date": "2026-12-20",
   "title": "G20 Miami Summit 2026: the Doral Declaration",
-  "pdf": "G20_Doral_Declaration_2026.pdf",
   "html": "G20_Doral_Declaration_2026.html",
   "tags": [
    "IR",
    "G20",
    "summits"
-  ],
-  "md": "G20_Doral_Declaration_2026.md"
+  ]
  },
  {
   "date": "2026-12-20",
   "title": "India–Canada CEPA (2026)",
-  "pdf": "India_Canada_CEPA_2026.pdf",
   "html": "India_Canada_CEPA_2026.html",
   "tags": [
    "IR",
    "Economy",
    "trade deals"
-  ],
-  "md": "India_Canada_CEPA_2026.md"
+  ]
  },
  {
   "date": "2026-12-20",
   "title": "India–EU Free Trade Agreement: the 'Mother of All Deals'",
-  "pdf": "India_EU_FTA_2026.pdf",
   "html": "India_EU_FTA_2026.html",
   "tags": [
    "IR",
    "Economy",
    "trade deals",
    "CBAM"
-  ],
-  "md": "India_EU_FTA_2026.md"
+  ]
  }
 ]

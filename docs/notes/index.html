@@ -23,7 +23,7 @@ small{color:#666}
 <script>
 fetch('index.json').then(r=>r.json()).then(list=>{
   list.sort((a,b)=>b.date.localeCompare(a.date));
-  document.getElementById('list').innerHTML=list.map(n=>`<div class="item"><b>${n.title}</b> ${(n.tags||[]).map(t=>`<span class="tag">${t}</span>`).join('')}<br><small>${n.date}</small> · <a href="${n.pdf}">PDF</a>${n.html?` · <a href="${n.html}">web</a>`:''}${n.md?` · <a href="${n.md}">markdown</a>`:''}</div>`).join('');
+  document.getElementById('list').innerHTML=list.map(n=>`<div class="item"><b>${n.title}</b> ${(n.tags||[]).map(t=>`<span class="tag">${t}</span>`).join('')}<br><small>${n.date}</small> · <a href="${n.html}">read</a></div>`).join('');
 });
 </script>
 </body>
