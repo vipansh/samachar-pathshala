@@ -2,92 +2,80 @@
 
 <div class="sub">
 
-Constitution (132nd Amendment) Bill and the delimitation package passed in December 2026 · operationalises the Nari Shakti Vandan Adhiniyam (106th Amendment, 2023) · UPSC notes for Prelims and Mains (GS-II Polity) · built from The Hindu, 19–22 Dec 2026
+In the news 19–22 Dec 2026 (three-Bill package passed; State ratifications; BJP's 272 reserved seats; the "North-West gains 22 seats" fallout) · Organised by what Prelims asks: Articles, amendments, commissions
 
 </div>
 
 <div class="box">
 
-**In one line:** Parliament has passed a three-Bill package that links a fresh delimitation (Lok Sabha and Assembly seats to rise by about 50%, to about 850 MPs) with 33% reservation for women. It needs ratification by at least half the States, which the BJP's State governments made quick. Opponents say the North-West gains little and that smaller seats and a frozen 1971 base are being overturned at once.
+**The news in one line:** Parliament passed a package (including the Constitution (132nd Amendment) Bill) that raises Lok Sabha and Assembly seats by about 50% (to about 850 MPs) through a fresh delimitation and brings the 33% women's quota into force with it; at least half the States ratified. Critics say the frozen 1971 base and the small-seat principle were overturned at once and that the South and North-West gain little.
+
+**Why UPSC cares:** the 106th Amendment was asked within a year (2024 Q81) and delimitation commissions the same year (2024 Q71). The 2027 paper will almost certainly ask the Articles, the commission's composition, or the amendment's number.
 
 </div>
 
-## 1. The constitutional scaffolding (Prelims)
+## 1. What UPSC would actually test
 
-| Provision | What it says |
+| Provision | Testable point |
 |---|---|
-| Art. 81 | Composition of the Lok Sabha; currently capped at 550 (530 States + 20 UTs) |
-| Art. 82 | Readjustment of Lok Sabha seats after each census, by a Delimitation Commission under a law of Parliament |
-| Art. 170 | Composition and readjustment of State Assemblies |
-| Art. 329(a) | Courts cannot question delimitation laws or orders |
-| 42nd Amendment (1976) | Froze seat allocation on the 1971 census until the first census after 2000 |
-| 84th Amendment (2001) | Extended the freeze to the first census after 2026; allowed boundary redrawing on the 1991 census |
-| 87th Amendment (2003) | Boundaries redrawn on the 2001 census (Delimitation Commission of 2002) |
-| **106th Amendment (2023)** | Nari Shakti Vandan Adhiniyam: 33% of seats for women in the Lok Sabha (Art. 330A), State Assemblies (Art. 332A) and Delhi (Art. 239AA); effective after the first delimitation following the next census; for 15 years; seats rotated |
-| Art. 368(2) proviso | Amendments touching representation of States in Parliament need ratification by at least half the State legislatures |
+| **Art. 81** | Lok Sabha composition; cap 550 (530 States + 20 UTs); seats allotted so the ratio of seats to population is the same across States |
+| **Art. 82** | Readjustment after each census by a Delimitation Commission under a law of Parliament |
+| **Art. 170** | State Assemblies: 60 to 500 members; readjustment likewise |
+| **Art. 329(a)** | Courts cannot question any law on delimitation or allotment of seats |
+| **42nd Amendment (1976)** | Froze seat allocation on the **1971 census** until the first census after 2000 |
+| **84th Amendment (2001)** | Extended the freeze to the first census after **2026**; boundaries redrawn on the 1991 census |
+| **87th Amendment (2003)** | Boundaries on the 2001 census; Delimitation Commission of 2002 (Justice Kuldip Singh) |
+| **106th Amendment (2023)** | Nari Shakti Vandan Adhiniyam: one-third of seats for women in the Lok Sabha (**Art. 330A**), Assemblies (**Art. 332A**) and Delhi (**Art. 239AA**); from the first delimitation after the next census; **15 years**; rotation; SC/ST women within the SC/ST quota (PYQ 2024) |
+| **Art. 368(2) proviso** | Changes to the representation of States in Parliament need ratification by **half the State legislatures** |
 
-- **Delimitation Commissions so far:** 1952, 1963, 1973 and 2002 (chaired by a retired SC judge; members include the Chief Election Commissioner and State Election Commissioners; orders have the force of law).
-- **Karnataka example (PM Modi, 21 Dec):** women MLAs could rise from 10 to at least 112 (224 seats now) and women MPs from 3 to at least 14 (28 seats now).
-- The BJP first adopted a resolution backing women's reservation at its 1994 National Council in Vadodara. The Women's Reservation Bill was first introduced in 1996 (Deve Gowda government) and passed the Rajya Sabha in 2010 before lapsing.
+- **Delimitation Commissions so far: 1952, 1963, 1973, 2002** (PYQ 2024: four till 2023). Chaired by a retired or serving SC judge; members the CEC (or nominee) and the State Election Commissioner; associate members are MPs and MLAs without a vote; orders have the force of law, published in the Gazette, laid before the House, not modifiable.
+- **Exceptions:** Arunachal, Assam, Manipur and Nagaland were excluded in 2002 (Sec 10A, 2008 Act); J&K's 2022 delimitation (Justice Ranjana Desai) was under the Reorganisation Act, 2019: 90 seats, Jammu 43, Kashmir 47.
+- **Women's representation facts:** Women's Reservation Bill first introduced 1996 (Deve Gowda), passed by the Rajya Sabha 2010, lapsed; **73rd and 74th Amendments** (1992) reserve one-third of panchayat and municipal seats for women; 21 States reserve 50%. Women MPs: 74 of 543 in 2024 (13.6%). The BJP's 1994 Vadodara National Council resolution backed the quota.
+- **Census link:** Census 2027 (reference date March 1, 2027; October 2026 for snow-bound areas) is the first after 2026, so delimitation and the quota ride on it; the Census Act, 1948 and the Registrar General are under the Home Ministry.
 
-## 2. What happened in December 2026
+## 2. How UPSC has asked this (2012–2026)
 
-| Date | Event |
-|---|---|
-| Mid-Dec | Lok Sabha passes the three-Bill package (including the Constitution (132nd Amendment) Bill); some INDIA bloc parties and RJD MPs vote with it |
-| 20 Dec | The Hindu reports the delimitation law "fallout": opponents say North-West India gains only 22 seats; RJD cross-voting splits the Bihar alliance and the MVA |
-| 20–21 Dec | BJP national executive resolutions on the Act; PM: the package needed "more than a dozen State governments" to ratify, which BJP-ruled States provided |
-| 22 Dec | PM marks the Act at Varanasi; the Winter Session opens with Opposition disruption; BJP president Nitin Nabin says parties will soon look for candidates for 272 Lok Sabha seats reserved for women and thousands in Assemblies |
+<div class="pyq">
 
-## 3. Arguments (Mains)
+- **2024 Q81.** Nari Shakti Vandan Adhiniyam: effective from the 18th Lok Sabha (false: after delimitation); in force 15 years (true); SC women within the SC quota (true). *Answer: 2 and 3.*
+- **2024 Q71.** How many Delimitation Commissions till December 2023? *Four.*
+- **2023 Q80.** Presidential electoral college: nominated members excluded (false that they are included); the value of an MLA's vote depends on population per elective seat, so more seats do not mean a higher value (false). **Lesson:** seat numbers feed the presidential-election formula (Art. 55), a likely 2027 twist.
+- **2021 Q42.** Montagu-Chelmsford gave women the vote above 21 (false); the 1935 Act reserved seats for women (true).
+- **2012 Q80.** Rajya Sabha's special powers: resolution for Parliament to legislate on the State List and create All-India Services (Art. 249, 312). **Lesson:** "which House can do what" questions recur.
 
-<div class="cols">
-
-### For
-
-- Ends a 30-year wait: reservation finally has a date, tied to a delimitation that is itself overdue (frozen on 1971 numbers).
-- Expanding the House before reserving seats means no sitting member's seat disappears, easing passage.
-- Representation: women are about 15% of the Lok Sabha; local-body quotas (73rd/74th Amendments, 1992) show a pipeline of experienced women leaders.
-- Smaller constituencies (about 850 MPs) mean closer representation.
-
-### Against / concerns
-
-- **Federal balance:** population-based delimitation shifts weight to States with higher fertility; southern and some northern States that stabilised population fear losing voice (the "22 seats for the North-West" argument).
-- **Rotation of reserved seats** can weaken incumbency and accountability.
-- **Timing and process:** a census-linked promise now delivered through a package that opponents call rushed; ratification by States was a formality.
-- **Costs:** a larger House (new seating, about 54 acres sought for MPs' housing; the new Parliament building already cost ₹1,275 crore against a ₹971 crore estimate).
-- Does not touch the Rajya Sabha or Legislative Councils.
+**Pattern:** after a big Act, UPSC asks its *operative details* (from when, for how long, within which quota) the following May. For the 2026 package expect: amendment number, ratification requirement, which Article the courts are barred under, and the census base.
 
 </div>
 
-<div class="box">**Way forward:** a formula that protects States with good demographic performance (as the Finance Commission does with a 2011 population weight plus a demographic-performance criterion); rotation rules that keep a seat reserved for at least two terms; a time-bound Delimitation Commission with public hearings; and consider a Rajya Sabha quota.</div>
+## 3. Likely 2027 questions (practice)
 
-<div class="box kw">**Keywords to use in answers:**<br><span>freeze of 1971</span><span>population penalty</span><span>cooperative federalism</span><span>descriptive representation</span><span>rotation of seats</span><span>Art. 329 bar</span><span>ratification by States</span><span>critical mass (33%)</span><span>pipeline from panchayats</span><span>one person one vote one value</span></div>
+<div class="mcq">
 
-## 4. Words and lines to quote
+**1.** Consider the following statements: (1) Under Art. 329(a), the validity of a delimitation law cannot be called in question in any court. (2) A constitutional amendment altering the representation of States in Parliament requires ratification by at least half the State legislatures. (3) The Delimitation Commission's orders can be modified by the Lok Sabha. How many are correct?
+<details><summary>Answer</summary>Only two (1 and 2); the orders cannot be modified.</details>
+
+**2.** The 84th Amendment (2001): (a) froze seats on the 1971 census until 2001; (b) extended the freeze on inter-State allocation to the first census after 2026 and allowed intra-State boundary redrawing on the 1991 census; (c) created the fourth Delimitation Commission; (d) reserved seats for women.
+<details><summary>Answer</summary>(b).</details>
+
+**3.** Under the 106th Amendment, reservation for women applies to: (1) Lok Sabha; (2) Rajya Sabha; (3) State Legislative Councils; (4) the Delhi Assembly. Select the correct code.
+<details><summary>Answer</summary>1 and 4 only.</details>
+
+**4.** Which Article gives the formula that makes the value of an MLA's vote in the presidential election depend on the State's population and number of elected MLAs?
+<details><summary>Answer</summary>Art. 55 (population as per the 1971 census until the first census after 2026).</details>
+
+</div>
+
+## 4. Mains in a minute
+
+<div class="box kw">**Keywords:**<br><span>Art. 81, 82, 170, 329(a)</span><span>1971 freeze, 42nd and 84th Amendments</span><span>106th Amendment, Art. 330A/332A</span><span>Art. 368(2) ratification</span><span>federal balance, "penalty for success"</span><span>one person one vote vs State weight</span><span>rotation of reserved seats</span><span>Census 2027</span></div>
 
 | Who | Line |
 |---|---|
-| BJP resolution (21 Dec) | "33% reservation becomes the bare minimum of political representation of India's daughters" |
-| PM Modi (22 Dec) | Parliament "granted a major right to half of India's population" |
-| Gaurav Gogoi, Congress (19 Dec) | "850 MPs after delimitation" (on the scale of change) |
-| Subramania Bharati, quoted by the BJP | "We women have arrived to earn honours, govern nations, and make the laws of this world" (Pudhumai Penn, 1919) |
+| PM Modi (21 Dec) | Karnataka's women MLAs could go from 10 to at least 112 |
+| Opponents (20 Dec) | the North-West gains only 22 seats; the South is "punished for family planning" |
+| Nitin Nabin (22 Dec) | parties will need candidates for 272 reserved Lok Sabha seats |
 
-## 5. Practice
-
-### Prelims-type
-
-1. Which Articles did the 106th Amendment insert? **Answer:** Art. 330A (Lok Sabha), 332A (State Assemblies) and changes to 239AA (Delhi).
-2. On which census are Lok Sabha seats currently allotted, and under which amendments? **Answer:** 1971, frozen by the 42nd (1976) and 84th (2001) Amendments.
-3. Can courts review a delimitation order? **Answer:** No, Art. 329(a) bars it.
-4. How many Delimitation Commissions has India had? **Answer:** Four: 1952, 1963, 1973 and 2002.
-5. For how long does women's reservation under the 106th Amendment last? **Answer:** 15 years from commencement, extendable by Parliament.
-
-### Mains question (250 words)
-
-*"Delimitation on current population will reward States that failed on population control." Examine this concern in the light of the 2026 delimitation and women's reservation package, and suggest safeguards.*
-
-<div class="box">**Answer outline:** <b>Intro:</b> 1971 freeze, 106th Amendment, 2026 package to ~850 seats. <b>Concern:</b> fertility differences, loss of southern share, "one vote one value" vs federal voice. <b>Counter:</b> equal representation of citizens; expansion avoids absolute losses; women's quota benefits all. <b>Safeguards:</b> demographic-performance weighting, Rajya Sabha balance, inter-State council consultation, rotation rules, transparent commission. <b>Conclusion:</b> representation must be both equal and federal.</div>
+**Frame (GS-II):** "Equal votes or equal States?": the 1971 freeze and why it existed → what a population-based redraw does to the South → the 2026 fix (expanding the House so no State loses seats) → the women's quota riding on delimitation → risks (rotation, proxies) and safeguards (Rajya Sabha weight, Finance Commission formula, constituency-size floor).
 
 ## Updates (newest first)
 
@@ -99,4 +87,4 @@ Constitution (132nd Amendment) Bill and the delimitation package passed in Decem
 
 ## Sources
 
-<div class="src">The Hindu, 19 Dec 2026 (Delhi), 20 Dec (Delhi, "Delimitation law fallout"), 21 Dec (Mumbai, BJP executive; PM at JD(S) convention), 22 Dec (Cuttack, pp.8–9).</div>
+The Hindu, 19, 20, 21, 22 Dec 2026. PYQs from `pyq-analysis/data/master.json`.

@@ -1,79 +1,86 @@
-# Winter Session of Parliament, December 2026: a running tracker
+# Winter Session 2026: Parliament's tools in action
 
 <div class="sub">
 
-Bills, debates, supplementary grants and procedure from the short 7-day session (Dec 21–30) · UPSC notes for Prelims and Mains (GS-II Parliament, budget procedure) · built from The Hindu, 19–23 Dec 2026; updated as the session runs
+In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST Bills; suo motu statements; questions blocked; JPC extensions) · A running tracker, organised by the procedures UPSC tests
 
 </div>
 
 <div class="box">
 
-**In one line:** A seven-sitting session with 7 Bills listed (three GST amendments, Banking Corporate Governance Reforms, NCT Delhi Laws Second Amendment, among others), the first Supplementary Demands for Grants of 2026-27 (₹1.1 lakh crore), and Opposition demands for debates on the SIR, the Chinakuri mine blast and tribal rights; the Centre agreed to the tribal-rights debate.
+**The news in one line:** A seven-day session (Dec 21–30) with three GST Amendment Bills, the Banking Corporate Governance Reforms Bill, the NCT Delhi Laws Second (Amendment) Bill and the Anti-Doping Amendment; the first Supplementary Demands for Grants of 2026-27 (₹1.1 lakh crore) and Appropriation (No. 4) Bill passed; JPCs on the FCRA Bill and the 130th Amendment Bill got time till the Budget Session; the Coal Minister made a suo motu statement on Chinakuri instead of a debate.
+
+**Why UPSC cares:** Parliament procedure is the most reliable Polity question: Money Bills (2012, 2013, 2015, 2018, 2023, 2024), grants and financial control (2012), sessions (2020), questions (2017, 2026). The session gives you live examples for each.
 
 </div>
 
-## 1. Prelims facts
+## 1. What UPSC would actually test
 
-- **Summoning:** the President summons each House (**Art. 85**); the gap between two sessions cannot exceed **six months**. The three usual sessions (Budget, Monsoon, Winter) are convention, not law. The **all-party meeting** before a session is also a convention; each House's **Business Advisory Committee** (15 members in the LS, chaired by the Speaker) allots time.
-- **Supplementary Demands for Grants (Art. 115):** sought when the budgeted amount proves insufficient; the first batch for 2026-27 was **₹1.1 lakh crore gross, ₹1,10,426 crore involving fresh cash**; passed by the Lok Sabha on Dec 22 with the **Appropriation (No. 4) Bill, 2026**. The Finance Minister said ₹1.57 lakh crore was spread across 79 grants in four appropriations. Other grants: excess (Art. 115), vote on account (Art. 116), exceptional and token grants.
-- **GST Bills:** CGST, IGST and UTGST (Amendment) Bills, 2026; the GST Council (Art. 279A) recommends, Parliament legislates; **Art. 110** defines a Money Bill (Speaker's certificate).
-- **Banking Corporate Governance Reforms Bill, 2026:** raises FDI in public sector banks from 20% to 49% while keeping government control; at least one woman independent director. Private banks' FDI cap is 74%.
-- **NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill:** passed by the Rajya Sabha on Dec 22; protects unauthorised colonies and structures for four years from Jan 1, 2027 (such Acts have been renewed since 2006).
-- **FCRA (Amendment) Bill, 2026:** introduced Mar 25; the **Joint Parliamentary Committee** (31 members, chaired by Sanjay Jaiswal, formed Sept 3) got time till the Budget Session.
-- **Suo motu statement:** Coal Minister G. Kishan Reddy made one in the Rajya Sabha on the Chinakuri blast instead of a debate; TMC walked out. A suo motu statement is made by a Minister on his own initiative (Rule 251, RS), with no discussion unless allowed.
-- **Zero Hour** (an Indian innovation, not in the rules) was used for the menopause-awareness demand; **Question Hour** is the first hour. Rahul Gandhi said over 10 of his questions were blocked by the LS Secretariat; questions are admitted by the Speaker under LS Rules 41–54.
-- **Rupee and Budget replies (Dec 22):** the rupee closed near ₹92.40 to the dollar (₹86.58 in January 2025); urea stays at ₹266 a bag; Punjab's outstanding debt to reach ₹4.48 lakh crore by March 2027.
+- **Summoning and sessions:** President summons each House (**Art. 85**); gap between sessions at most **six months**; no minimum sitting days; three sessions by convention; the President may summon at any place (PYQ 2020). The all-party meeting and the **Business Advisory Committee** (15 members, Speaker chairs) are convention and rules, not Constitution.
+- **Grants (Art. 112–117):** Annual Financial Statement (Art. 112); Demands for Grants voted only by the Lok Sabha (Art. 113); Appropriation Bill (Art. 114) is the authority to draw from the Consolidated Fund; **Supplementary, additional and excess grants (Art. 115)**; **vote on account, vote of credit, exceptional grant (Art. 116)**. Excess grants need the PAC's prior examination. The Rajya Sabha can discuss but not vote on grants (PYQ 2015).
+- **Money Bill (Art. 110):** only the matters listed (taxes, borrowing, Consolidated and Contingency Funds, appropriation, declaring an expenditure charged); Speaker's certificate is final; introduced only in the Lok Sabha with the President's recommendation; Rajya Sabha has 14 days to recommend, cannot amend or reject (PYQ 2013, 2015, 2018, 2023, 2024); no joint sitting (PYQ 2012). A **Finance Bill** carrying other matters is an ordinary Bill for the Rajya Sabha's purposes.
+- **Questions:** Question Hour is the first hour; **starred** questions get oral answers and allow supplementaries, **unstarred** written answers and no supplementaries, **short-notice** questions in under 10 days (PYQ 2017, 2026). Zero Hour is an Indian innovation outside the rules. Questions are admitted by the Speaker (LS Rules 41–54), which is why "blocked questions" became a row.
+- **Statements and committees:** a **suo motu statement** by a Minister (RS Rule 251) carries no debate unless allowed; a **Joint Parliamentary Committee** is ad hoc (motion in one House, concurrence of the other), such as the 31-member JPC on the FCRA Amendment Bill; Standing Committees are permanent (24 DRSCs). Supplementary questions, Question Hour and adjournment motions are tools of control over the Council of Ministers (PYQ 2017).
+- **GST Bills:** CGST, IGST and UTGST (Amendment) Bills follow **GST Council (Art. 279A)** recommendations; the Council's votes: Centre one-third, States two-thirds, three-fourths majority. These Bills travel as Money Bills.
+- **Session scorecard (for examples):** rupee at ₹92.40; urea ₹266 a bag; fertilizer subsidy raised to ₹62,370 crore for Rabi; Punjab debt ₹4.48 lakh crore by March 2027; ₹99 lakh compensation per Chinakuri family; the Delhi colonies Bill extends protection for four years from Jan 1, 2027.
 
-## 2. Arguments (Mains)
+## 2. How UPSC has asked this (2012–2026)
 
-<div class="cols">
+<div class="pyq">
 
-### Government's view
+- **2026 Q83.** Unstarred questions get oral answers (false); starred get written (false); no supplementary on an unstarred question (true).
+- **2024 Q68.** Money Bill: Art. 109 special procedure (true); not introduced in the Rajya Sabha (true); RS can approve or suggest but not reject (true); LS must accept RS amendments (false).
+- **2023 Q37.** Finance Bill vs Money Bill: RS can amend or reject a Finance Bill (true); only recommend on a Money Bill (true); joint sitting for a Money Bill disagreement (false).
+- **2020 Q20.** President can summon Parliament at any place (true); three sessions mandatory (false); no minimum days (true).
+- **2018 Q31.** Which statement on Money Bills is wrong: *a Bill is a Money Bill if it "contains only" tax provisions is a trap; the wrong one concerned appropriation vs. Consolidated Fund wording.* Lesson: read Art. 110(1)(a)–(g) word for word.
+- **2017 Q50.** Parliament controls the Council of Ministers through adjournment motion, Question Hour and supplementary questions: *all three.*
+- **2015 Q27.** RS has no power to reject or amend a Money Bill (true); cannot vote on Demands for Grants (true); cannot discuss the Annual Financial Statement (false).
+- **2012 Q85.** Methods of parliamentary control over finance: Annual Financial Statement, Appropriation Bill, supplementary grants and vote on account; *not* a mid-year macro review.
 
-- Short sessions still pass essential money and GST Bills; statements inform the House without derailing listed business.
-- The Opposition's demands (SIR, mine blast) are sub judice or under investigation.
-
-### Opposition's view
-
-- Seven sittings a year's end is too few; India's Lok Sabha sat under 60 days in several recent years.
-- Debates on the SIR and the mine blast are being refused; questions are being blocked, which hollows out accountability.
-- Suo motu statements without discussion replace scrutiny.
+**Pattern:** the same six Articles (85, 109, 110, 112–117) recycled with one false statement each time. Learn the exact wording.
 
 </div>
 
-<div class="box">**Way forward:** a minimum of sitting days by law (NCRWC suggested 120 for the LS); a Shadow Cabinet or Opposition Day as in the UK; stronger committee scrutiny of Bills (most 2026 Bills skipped committees); a published reason when a question is disallowed.</div>
+## 3. Likely 2027 questions (practice)
 
-<div class="box kw">**Keywords to use in answers:**<br><span>Art. 85</span><span>Art. 115 supplementary grants</span><span>Appropriation Bill</span><span>Business Advisory Committee</span><span>Money Bill, Art. 110</span><span>suo motu statement</span><span>Zero Hour</span><span>Joint Parliamentary Committee</span><span>sitting days</span><span>legislative scrutiny</span></div>
+<div class="mcq">
 
-## 3. Words and lines to quote
+**1.** Consider the following: (1) Supplementary Demands for Grants are presented under Art. 115. (2) An excess grant must be approved by the Public Accounts Committee before Parliament votes on it. (3) The Rajya Sabha votes on the Demands for Grants. How many are correct?
+<details><summary>Answer</summary>Only two (1 and 2).</details>
+
+**2.** A 'suo motu statement' by a Minister in the Rajya Sabha: (a) must be followed by a debate; (b) requires the Chairman's permission for any clarification; (c) is a form of adjournment motion; (d) can be made only during Question Hour.
+<details><summary>Answer</summary>(b).</details>
+
+**3.** With reference to the GST Council, consider: (1) It is a constitutional body under Art. 279A. (2) Its decisions need a three-fourths majority of weighted votes, with the Centre holding one-third. (3) Its recommendations are binding on Parliament. How many are correct?
+<details><summary>Answer</summary>Only two; the SC (Mohit Minerals, 2022) held the recommendations are not binding.</details>
+
+**4.** Which of the following is NOT listed in Art. 110(1): imposition of a tax; custody of the Contingency Fund; regulation of borrowing; fixing the salary of a Minister?
+<details><summary>Answer</summary>Fixing a Minister's salary.</details>
+
+</div>
+
+## 4. Mains in a minute
+
+<div class="box kw">**Keywords:**<br><span>Art. 85 six-month rule</span><span>Art. 115 supplementary grants</span><span>Appropriation Bill</span><span>Art. 110 Speaker's certificate</span><span>Business Advisory Committee</span><span>suo motu statement</span><span>JPC vs DRSC</span><span>sitting days (NCRWC: 120)</span><span>deliberation deficit</span></div>
 
 | Who | Line |
 |---|---|
-| Rahul Gandhi (23 Dec) | questions on police brutality and online censorship "blocked" in the Lok Sabha |
-| TMC (23 Dec) | the Coal Minister's statement was "heartless and shameless" in the face of the tragedy |
-| Finance Minister (23 Dec) | today's economy "cannot be compared" with the 'Fragile Five' period |
+| Rahul Gandhi (23 Dec) | questions on police brutality and online censorship "blocked" |
+| TMC on the Coal Minister's statement (23 Dec) | "heartless and shameless" |
+| Finance Minister (23 Dec) | today's economy "cannot be compared" with the 'Fragile Five' years |
 
-## 4. Practice
-
-### Prelims-type
-
-1. Under which Article are Supplementary Demands for Grants presented? <span class="ans">Art. 115.</span>
-2. Who chairs the Lok Sabha's Business Advisory Committee? <span class="ans">The Speaker.</span>
-3. What is the maximum gap allowed between two sessions of Parliament? <span class="ans">Six months (Art. 85).</span>
-4. Which body recommends GST rate and law changes before Parliament legislates? <span class="ans">The GST Council, Art. 279A.</span>
-
-### Mains-type
-
-<div class="q">"Parliament is passing more and deliberating less." Evaluate with reference to the Winter Session of 2026. (150 words)</div>
+**Frame (GS-II):** "Parliament passes more and deliberates less": short sessions (7 sittings) → Money Bill and statement routes that limit debate → Bills skipping committees → remedies (minimum sitting days, Opposition Day, mandatory committee referral, reasons for disallowed questions).
 
 ## Updates (newest first)
 
 <div class="upd">
 
-**23 Dec 2026.** LS passes Supplementary Demands (₹1.1 lakh crore) and Appropriation (No. 4) Bill; RS passes NCT Delhi Laws Second (Amendment) Bill; FCRA JPC gets extension; Coal Minister's suo motu statement, TMC walkout; Centre agrees to tribal-rights debates (LS Dec 28, RS Dec 29); Rahul Gandhi says questions blocked; Kharge–Chairman "RSS volunteer" exchange.
+**24 Dec 2026.** Lok Sabha passes the NCT Delhi Laws Second (Amendment) Bill (now passed by both Houses); FM moves the three GST Bills (no arrest powers for officers, ₹5 crore prosecution threshold, no notices under ₹10,000); RS passes the National Anti-Doping (Amendment) Bill; RS clears the ₹1.10 lakh crore Appropriation Bill; JPC on the 130th Amendment Bill (jailed PM/CM removal) gets time till the end of the 2027 Budget Session; Zero Hour: CLAT leaks, bank cyber threats, Lakshadweep cargo.
+
+**23 Dec 2026.** LS passes Supplementary Demands (₹1.1 lakh crore) and Appropriation (No. 4) Bill; RS passes the NCT Delhi Bill; FCRA JPC extension; Coal Minister's suo motu statement, TMC walkout; tribal-rights debates fixed (LS Dec 28, RS Dec 29).
 
 </div>
 
 ## Sources
 
-The Hindu, 19 Dec 2026 (7 Bills listed), 21 Dec (all-party meeting), 22 Dec (session opens, three GST Bills, Art. 115), 23 Dec (grants passed; NCT Bill; FCRA JPC; debates agreed).
+The Hindu, 19, 21, 22, 23, 24 Dec 2026. PYQs from `pyq-analysis/data/master.json`.

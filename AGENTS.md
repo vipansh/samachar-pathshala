@@ -6,18 +6,21 @@ You are continuing a UPSC preparation project for one user. Read this file first
 
 - Every day they send a newspaper PDF (usually The Hindu, Delhi). They want **one memorable page**, dated, that they can revise in a few minutes. They revise each page again on **day 4**.
 - The recall test on each day's page must quiz the **4-day-old paper**, not that day's news.
-- For big stories (trade deals, summits) they want **separate PDFs** with the facts, keywords and quotable lines usable in Mains "model answers" and for Prelims.
+- For stories that repeat over 3–4 or more days they want a **topic note** (HTML only, no PDF or Markdown copies) that merges 7–15 days of news into one revision page, written to the Prelims/Mains question pattern from the 15-year PYQ analysis.
+- Everything should be written **as UPSC asks it**: the static mechanism behind the news, with the years similar questions were asked, not a plain summary. Charts from the paper may be added when they help; photos never.
 - Everything is pushed to this GitHub repo so the site at `docs/` stays current and any future AI can pick the project up.
 
 ## Where things live
 
 | Thing | Path |
 |---|---|
-| Daily page viewer | `docs/one-pager/index.html` (do not change unless asked) |
+| Daily page viewer | `docs/one-pager/index.html` (renders `ask` lines and `fig` images; do not change unless asked) |
 | One file per day | `docs/one-pager/days/YYYY-MM-DD.json` (schema in the skill) |
 | Day list, newest first | `docs/one-pager/days/index.json` |
-| Day PDFs | `docs/one-pager/UPSC_one-pager_YYYY-MM-DD.pdf` |
-| Topic notes | `docs/notes/*.md` (source of truth), with generated `*.html` and `*.pdf`; listed in `docs/notes/index.json`; rebuild with `tools/build_note.py` |
+| Figures cropped from the paper (charts only) | `docs/one-pager/figs/YYYY-MM-DD-<name>.png`, referenced by an item's `fig` |
+| Old day PDFs (no longer produced) | `docs/one-pager/UPSC_one-pager_YYYY-MM-DD.pdf` |
+| Topic notes | Markdown sources in `notes-src/*.md` (author's working copy); the site serves only `docs/notes/*.html`, built by `tools/build_note.py --all`; listed in `docs/notes/index.json`. No PDFs. |
+| PYQ lookup | `tools/pyq_find.py <keywords>`: finds past Prelims questions (2012–2026) on a topic, with subject and news link. Use it for every note and for the `ask` line of items |
 | Topic tracker | `docs/notes/topics.json`: which stories appeared on which days, and which have a note |
 | The procedure | `skills/upsc-daily-one-pager/SKILL.md` |
 | PYQ evidence | `pyq-analysis/` (spreadsheet, JSON, scripts) |
@@ -26,13 +29,13 @@ You are continuing a UPSC preparation project for one user. Read this file first
 ## Rules that matter
 
 1. **Only what the paper says.** Never invent news. Static background may be added only when you are certain it is correct; the user asked that outside facts be distinguishable from the paper's own lines.
-2. **One A4 page, always.** Budget 10–12 items, 7–9 quick facts, 5–6 recall questions, about 1,050–1,150 words. Check with `tools/print_pdf.py` that the PDF is 1 page. Cut words, never shrink the font.
-3. **Pick items by the PYQ pattern**, summarised in the skill: IR, S&T, Environment, Economy and Polity items with a hard static fact; skip party politics, crime, sport and lifestyle unless there is a testable fact.
+2. **One screen page.** Budget 10–12 items, 7–9 quick facts, 5 recall questions, about 1,400–1,650 words including the `ask` lines. The user reads online; no daily PDF is needed any more. Keep print to 2 A4 pages at most (`tools/print_pdf.py`).
+3. **Pick and write items by the PYQ pattern.** Every item carries `ask`: one line saying how Prelims would frame it (the static mechanism, with the years similar questions were asked, found with `tools/pyq_find.py`) and which Mains GS paper and question line it feeds. Skip party politics, crime, sport and lifestyle unless there is a testable fact. When the paper carries a chart or data graphic on the topic, crop it (`pdftoppm` + PIL) into `docs/one-pager/figs/` and attach it as `fig: {src, caption}` with the paper and date in the caption; photos are never used.
 4. **Never delete old days.** Add, never remove.
 5. **Day-4 recall:** `recall_from` is the date 3 days before the page's date. Read that file and write questions from it.
 6. **Copyright:** do not store the newspaper PDFs here, and keep quotations short.
-7. **Keep topic notes alive.** After each day's page, log today's topics in `docs/notes/topics.json`. Append new facts to an existing note's `## Updates (newest first)` block and rebuild it. A story that has run 4 or more days in about a week gets its own note (Markdown is fine).
-8. **Push after every change:** commit as `Day: DD Mon YYYY` or `Note: <title>`.
+7. **Keep topic notes alive.** After each day's page, log today's topics in `docs/notes/topics.json`. Append new facts to an existing note's `## Updates (newest first)` block in `notes-src/` and rebuild. A story that has run 3–4 or more days in about a week gets its own note. Notes follow one template: the news in one line and why UPSC cares → **What UPSC would actually test** (the static mechanism: Articles, Acts, institutions, numbers) → **How UPSC has asked this (2012–2026)** (real PYQs from `pyq_find.py`, with answers and the pattern) → **Likely 2027 questions** (3–4 MCQs in UPSC's statement format, answers in `<details>`) → **Mains in a minute** (keywords, quotable lines, one answer frame) → Updates → Sources.
+8. **Push after every change:** commit as `Day: DD Mon YYYY` or `Notes: <what changed>`. The GitHub Pages deploy takes about a minute.
 
 ## How the PYQ analysis was made (so you can trust or redo it)
 

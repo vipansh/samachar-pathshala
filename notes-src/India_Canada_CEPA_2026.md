@@ -1,158 +1,83 @@
-# India–Canada CEPA (2026)
+# India–Canada CEPA (concluded 12 Dec 2026)
 
 <div class="sub">
 
-Comprehensive Economic Partnership Agreement · negotiations concluded 12 Dec 2026, Ottawa · UPSC notes for Prelims and Mains (GS-II bilateral relations; GS-III trade)
+In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS statement; CPP Investments in CtrlS) · Organised by what Prelims asks about trade deals, Canada and uranium
 
 </div>
 
 <div class="box">
 
-**In one line:** Just three years after the Nijjar row froze ties, India and Canada closed a comprehensive trade deal in under 10 months of formal talks. Canada removes duties on almost all Indian goods and pledges **\$250 bn of investment over 15 years**, the largest such pledge in any Indian trade deal.
+**The news in one line:** Three years after the Nijjar row froze ties, India and Canada concluded a Comprehensive Economic Partnership Agreement after seven rounds in ten months: Canada removes duties on 97.77% of tariff lines (99.64% of trade value), India on 84% of lines (96.6% of value); Canada pledges **$250 bn investment over 15 years**, the largest in any Indian trade deal; dairy stays protected. Signing and ratification are due in 2027.
+
+**Why UPSC cares:** Canada itself is asked as geography (longest border with the US, 2024) and in trade-grouping lists (not an ASEAN FTA partner, 2018; a G20 member, 2020). Trade deals are asked by name and by what they contain (RCEP 2016; ASEAN partners 2018). A 2027 question is most likely "which of these deals carries an investment pledge" or a CEPA vs FTA distinction.
 
 </div>
 
-## 1. Timeline
+## 1. What UPSC would actually test
 
-| Year             | Event                                                                                                                                              |
-|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| 2010             | CEPA talks first launched; later abandoned without a deal                                                                                          |
-| 2022             | Relaunched around an 'Early Progress Trade Agreement' (EPTA); stalled                                                                              |
-| June 2023        | Hardeep Singh Nijjar shot in Canada. Ottawa alleged links to Indian agents; India called this 'absurd'. Diplomats expelled, talks frozen           |
-| June 2025 onward | Thaw under PM Mark Carney (G7 at Kananaskis); High Commissioners restored                                                                          |
-| Nov 2025         | CEPA talks announced again                                                                                                                         |
-| 2 Mar 2026       | Terms of Reference signed during Carney's India visit. A CAD 2.6 bn uranium deal (Cameco with India's Department of Atomic Energy) was also signed |
-| 12 Dec 2026      | Negotiations concluded after 7 rounds, during PM Modi's visit to Ottawa. Signing and ratification expected in 2027 after legal vetting             |
+- **Vocabulary:** **CEPA** (Comprehensive Economic Partnership Agreement) covers goods, services, investment and regulatory cooperation; an **FTA** may be goods-only; an **EPTA** (Early Progress Trade Agreement) was the 2022 interim idea; **Terms of Reference** (signed 2 Mar 2026) precede negotiations. Trade deals are executive acts under Entry 14, Union List; no parliamentary ratification in India, unlike Canada, where Parliament must implement.
+- **Timeline:** CEPA talks 2010 → EPTA 2022 → Nijjar killing June 2023 and expulsions → thaw at the G7 Kananaskis (June 2025) under PM **Mark Carney** → talks relaunched Nov 2025 → ToR 2 Mar 2026 → concluded **12 Dec 2026** in Ottawa.
+- **Numbers:** bilateral trade about $21 bn (2025); merchandise $9.7 bn with an Indian surplus; target **$50 bn by 2030**. Investment pledge comparison: EFTA TEPA $100 bn/15 yrs (first ever, 2024), New Zealand $20 bn, **Canada $250 bn**, EU none in the FTA. Services in 111 sectors; professional mobility; AYUSH and education chapters.
+- **Uranium and nuclear:** a CAD 2.6 bn Cameco–DAE uranium deal (Mar 2026) under the **India–Canada civil nuclear agreement (2010, in force 2013)**; Canada is the second-largest uranium producer (Kazakhstan first); India's imported uranium feeds safeguarded reactors; Canada's CANDU (pressurised heavy water) technology is the ancestor of India's PHWRs (CIRUS reactor, 1960, and the 1974 test led to the 1976 Canadian embargo).
+- **Canada facts for pairs:** G7, G20, NATO, Commonwealth, CPTPP and USMCA member; Arctic Council; Ottawa capital, Toronto largest city; longest international border (with the US, PYQ 2024); third-largest oil reserves (oil sands). Indian diaspora about 1.8 million; largest source of international students to Canada until 2024 caps.
+- **Protected and sensitive:** dairy, poultry, wheat, rice, maize, millets, honey, kabuli chana, green peas kept out by India (Goyal, 22 Dec); Canada keeps supply-managed dairy.
 
-## 2. Key numbers (Prelims)
+## 2. How UPSC has asked this (2012–2026)
 
-<div class="cols">
+<div class="pyq">
 
-### India gets
+- **2024 Q79.** Longest border between two countries: *Canada–USA.*
+- **2020 Q65.** Group where all four are G20 members: *Argentina, Mexico, South Africa, Turkey* (Canada is a member but was paired with non-members Malaysia and New Zealand).
+- **2018 Q34.** ASEAN free-trade partners: Australia, China, India, Japan; *not* Canada or the USA.
+- **2016 Q77.** RCEP relates to *ASEAN* (India stayed out in 2019).
+- **2012 Q36.** Rare earths: China's export curbs (true); found only in China, Australia, Canada, Chile (false).
+- **2023 Q57.** Which country has its own satellite navigation system: Japan (QZSS), *not* Canada.
 
-- Canada removes tariffs on **97.77% of tariff lines**, covering **99.64% of trade value**.
-- All **labour-intensive** goods become duty-free on day one: textiles and apparel (duties up to 18% removed), leather and footwear (up to 20%), gems and jewellery (up to 9%), plus furniture, toys, handicrafts, auto parts, pharmaceuticals, chemicals and machinery.
-- Zero duty on more than 90% of agricultural and processed food lines: fruit, vegetables, pickles, spice mixes, ready-to-eat meals.
-- **Services:** 111 sectors and sub-sectors, including IT/ITeS, professional and business services, accounting, engineering and consultancy. There is a dedicated **professional mobility** section, plus education and **AYUSH** cooperation.
-- **Investment:** **\$250 bn over 15 years**, expected in infrastructure, critical minerals, nuclear and clean energy, and manufacturing.
-
-### Canada gets
-
-- Preferential access on **84% of India's tariff lines** (96.6% of trade value).
-- Expected gains: agriculture (pulses), forestry, plastics, chemicals, mineral products, industrial machinery; provisions on India's non-tariff barriers.
-- India's **1.5 billion people** join Canada's free-trade network, roughly doubling its preferential access to consumers.
-- **Protected by India:** dairy and sensitive agricultural products.
+**Pattern:** Canada enters as a distractor in membership lists. The CEPA gives UPSC a new "which deal has an investment pledge / which is a CEPA" angle, as EFTA did in 2025.
 
 </div>
 
-| Trade figure                                 | Value                                                                                      |
-|----------------------------------------------|--------------------------------------------------------------------------------------------|
-| Bilateral trade in goods and services (2025) | About \$21.3 bn (over \$23 bn by some counts)                                              |
-| Merchandise trade                            | About \$9.7 bn: India exports about \$6.9 bn, imports about \$2.8 bn (India has a surplus) |
-| Target                                       | **\$50 bn by 2030** (CAD 70 bn)                                                            |
+## 3. Likely 2027 questions (practice)
 
-## 3. Compare: investment pledges in India's trade deals
+<div class="mcq">
 
-| Deal                              | Investment commitment                       | Note                                                                                                            |
-|-----------------------------------|---------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| India–EFTA TEPA (signed Mar 2024) | \$100 bn over 15 years, plus 1 million jobs | First time India put an investment pledge into a trade deal. EFTA = Switzerland, Norway, Iceland, Liechtenstein |
-| India–New Zealand FTA             | \$20 bn over 15 years                       |                                                                                                                 |
-| **India–Canada CEPA**             | **\$250 bn over 15 years**                  | The largest so far                                                                                              |
-| India–EU FTA                      | None in the FTA                             | A separate investment protection agreement is being negotiated                                                  |
+**1.** Consider the following pairs (Agreement : Partner): (1) TEPA : EFTA; (2) CEPA : Canada; (3) ECTA : United Kingdom. How many are correctly matched?
+<details><summary>Answer</summary>Only two; ECTA is with Australia (the UK deal is a CETA).</details>
 
-## 4. Words and lines to quote
+**2.** With reference to the India–Canada CEPA concluded in 2026, consider: (1) It commits Canada to a stated investment target over 15 years. (2) It removes Indian duties on Canadian dairy products. (3) It covers professional mobility. How many are correct?
+<details><summary>Answer</summary>Only two (1 and 3).</details>
 
-| Who                                | Line you can quote                            |
-|------------------------------------|-----------------------------------------------|
-| Piyush Goyal                       | “India–Canada CEPA is a DONE DEAL!”           |
-| Piyush Goyal                       | “a win-win deal (on the conclusion of talks)” |
-| Piyush Goyal, on the 17% US tariff | “it can be downward, but not upward”          |
-| PM Carney                          | “I'm the guy you hire in a crisis”            |
-| PM Carney, on trade policy         | “lessen our exposure to economic coercion”    |
-| Carney doctrine (Davos)            | “value-based realism, a 'Third Way'”          |
+**3.** India's 1974 nuclear test led to the suspension of nuclear cooperation by which country, whose reactor design India later developed into its PHWR line?
+<details><summary>Answer</summary>Canada (CIRUS reactor; CANDU design).</details>
 
-<div class="box kw">
-
-**Keywords to use in answers:**  
-economic diplomacyreset/thawtrust deficitdiaspora as a bridgetrade diversificationChina+1de-riskingmiddle powersstrategic autonomycritical mineralsenergy security (uranium, LNG)services and mobilitynon-tariff barriersinvestment-linked FTAlabour-intensive exportsViksit Bharat 2047
+**4.** Which of the following groupings include both India and Canada: (1) G20 (2) Commonwealth (3) CPTPP (4) Arctic Council as members?
+<details><summary>Answer</summary>1 and 2 only (India is an Arctic Council observer, not in CPTPP).</details>
 
 </div>
 
-## 5. Mains analysis
+## 4. Mains in a minute
 
-<div class="cols">
+<div class="box kw">**Keywords:**<br><span>CEPA vs FTA</span><span>$250 bn over 15 years</span><span>97.77% tariff lines</span><span>diaspora diplomacy and the Nijjar reset</span><span>critical minerals and uranium</span><span>supply-managed dairy</span><span>professional mobility, social security</span><span>Indo-Pacific convergence</span></div>
 
-### Significance
+| Who | Line |
+|---|---|
+| Piyush Goyal (18 Dec) | the $250 bn commitment will "create millions of jobs" |
+| Bharat Joshi op-ed (22 Dec) | the deal "awaits finalised legal text" |
+| PM Modi (21 Dec) | a "hat-trick" of trade deals |
 
-- **Diplomatic reset:** economics used to rebuild a political relationship, separating trade from the security dispute while dialogue continues.
-- **Export jobs:** duty-free access for textiles, leather, gems and jewellery creates jobs in MSME clusters; Indian exporters also face a 17% US tariff, which makes alternative markets important.
-- **Resources:** Canada has critical minerals (potash, uranium, nickel, lithium), LNG, pulses and fertilisers, and is a civil nuclear partner (uranium supply since 2015).
-- **Capital:** Canadian pension funds are among the largest long-term investors in Indian infrastructure; the \$250 bn pledge builds on this.
-- **People:** a large Indian diaspora and the biggest group of international students in Canada; the mobility chapter helps professionals.
-- **Geopolitics:** both are middle powers hedging against US tariffs and dependence on China; they also work together in ACITI and the G20.
-
-### Concerns / challenges
-
-- The **Khalistani extremism** issue and the Nijjar case can still flare up; ties depend on politics.
-- Investment pledges are 'facilitation' commitments, not enforceable obligations, as with EFTA.
-- Indian farmers may object to pulses and agricultural imports; Canadian farmers may push on dairy.
-- The text is not yet public; legal vetting and ratification (2027) could stall.
-- Utilisation of FTAs by Indian MSMEs is historically low (rules of origin, standards).
-- Strict Canadian standards (labelling, sustainability) can act as non-tariff barriers.
-
-</div>
-
-<div class="box">
-
-**Way forward:** publish the text and FTA-use guidance for MSMEs; a joint mechanism to track investment; keep security dialogue (extremism, organised crime) on a separate track; use the CEPA for critical-mineral and nuclear supply chains; expand education and mobility pathways.
-
-</div>
-
-## 6. Practice
-
-### Prelims-type
-
-1.  Under the India–Canada CEPA, what investment has Canada committed, and over how long?  
-    <span class="ans">**Answer:** \$250 bn over 15 years.</span>
-2.  Which was the first Indian trade deal to include a binding investment-facilitation pledge?  
-    <span class="ans">**Answer:** The India–EFTA TEPA (2024): \$100 bn over 15 years.</span>
-3.  India and Canada aim for what bilateral trade by 2030?  
-    <span class="ans">**Answer:** \$50 bn (about CAD 70 bn).</span>
-4.  Which Canadian company signed a long-term uranium supply deal with India in March 2026?  
-    <span class="ans">**Answer:** Cameco (CAD 2.6 bn, with the Department of Atomic Energy).</span>
-5.  CEPA vs FTA: what is the difference?  
-    <span class="ans">**Answer:** A CEPA usually goes beyond goods to cover services, investment, mobility and economic cooperation.</span>
-
-### Mains question (150 words)
-
-"Trade agreements can be instruments of diplomatic repair." Discuss with reference to the India–Canada CEPA.
-
-<div class="box">
-
-**Answer outline:** **Intro:** 2023 Nijjar row, then concluded in under 10 months (Dec 2026). **Body:** (a) mutual economic interests: 99.64% of trade value duty-free, \$250 bn investment, 111 services sectors; (b) strategic interests: critical minerals, uranium, diaspora and students, both hedging against US tariffs and China; (c) separating economics from the security dispute builds trust step by step. **Limits:** extremism, politics, enforceability of the pledge, farm sensitivities. **Conclusion:** commerce can rebuild a relationship, but it needs a parallel security dialogue to last.
-
-</div>
+**Frame (GS-II):** "From rupture to CEPA in three years": what broke (Nijjar, expulsions) → what changed (Carney, US tariffs, China de-risking) → what the deal does (tariffs, investment pledge, mobility) → the unfinished part (legal text, Canadian ratification, extremism cooperation) → lesson for India's trade diplomacy.
 
 ## Updates (newest first)
 
 <div class="upd">
 
-**22 Dec 2026 (The Hindu, Cuttack).** Op-ed (Bharat Joshi): the CEPA "seeks to eliminate tariffs on over 95% of bilateral trade"; capital already flows both ways: CPP Investments (a Canadian pension fund) has committed up to CAD 1 bn to Hyderabad-based CtrlS Datacenters, and Jubilant DraxImage is investing CAD 94.5 mn in a Quebec facility. Caution: the Canadian agreement "awaits finalised legal text". Goyal told the Rajya Sabha that sensitive farm products (dairy, wheat, rice, maize, millets, poultry, honey, kabuli chana, green peas) are "completely safeguarded" in all three deals. Date check: negotiations concluded on December 12; the US interim BTA was "substantially concluded" on December 14; the EU FTA was signed on December 16.
+**22 Dec 2026 (The Hindu, Cuttack).** Op-ed: CEPA "seeks to eliminate tariffs on over 95% of bilateral trade"; CPP Investments commits up to CAD 1 bn to CtrlS Datacenters; Jubilant DraxImage invests CAD 94.5 mn in Quebec. Goyal: farm sensitivities "completely safeguarded". Date check: concluded Dec 12; US interim BTA "substantially concluded" Dec 14; EU FTA signed Dec 16.
 
-**21 Dec 2026.** PM Modi: the three deals cover "45% of the world's economy"; "opportunity agreements".
+**21 Dec 2026.** PM: the three deals cover "45% of the world's economy".
 
 </div>
 
 ## Sources
 
-<div class="src">
-
-The Hindu, Delhi, 20 Dec 2026, p.16 (FAQ: 'How significant is India–Canada CEPA?') and p.17 (Profile: Mark Carney); The Hindu, 19 Dec 2026, p.1  
-https://www.businesstoday.in/jobs/story/india-canada-trade-deal-250-billion-investment-commitment-to-create-millions-of-jobs-says-piyush-goyal-574430-2026-12-18  
-https://newsonair.gov.in/goverment-says-agreement-safeguards-indias-sensitive-sectors-including-dairy-and-agriculture/  
-https://aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain  
-https://swarajyamag.com/politics/india-canada-conclude-cepa-negotiations-aim-to-double-bilateral-trade-by-2030  
-https://www.mea.gov.in/Portal/ForeignRelation/India-Canada.pdf  
-https://gulfnews.com/business/india-and-canada-finalize-cepa-to-double-trade-by-2030-1.500783002
-
-</div>
+The Hindu, 19, 20 (FAQ: 'How significant is India–Canada CEPA?'; profile of Mark Carney), 21, 22 Dec 2026; PIB/AIR; MEA brief. PYQs from `pyq-analysis/data/master.json`.

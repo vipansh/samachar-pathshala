@@ -1,103 +1,82 @@
 ---
 name: "upsc-daily-one-pager"
-description: "Turn the day's newspaper (e.g. a The Hindu PDF) into a one-page UPSC revision sheet and add it to the user's 'UPSC daily one-pager' site. Use whenever the user sends a newspaper for revision."
+description: "Turn the day's newspaper (a The Hindu PDF) into a one-page UPSC revision sheet written to the Prelims/Mains question pattern, push it to the Samachar Pathshala GitHub site, and keep the PYQ-based topic notes updated. Use whenever the user sends a newspaper for revision."
 ---
 
-# UPSC daily one-pager
+# UPSC daily one-pager (Samachar Pathshala)
 
-The user is preparing for UPSC Civil Services. Every day they read a newspaper, usually The Hindu (Delhi edition), and send the PDF. From it, make ONE printable page of what matters for UPSC and add it to their site. They read the page again on day 4, three days after the paper's date.
+The user is preparing for UPSC Civil Services. Every day they send a newspaper PDF, usually The Hindu. Make ONE screen page of what matters for UPSC, written the way UPSC will ask it, and push it to the site. They read it online from the GitHub Pages link, and again on day 4 (three days after the paper's date). They do not want PDFs or Markdown copies.
 
-The site is the artifact "UPSC daily one-pager", slug `fe0e996f-7e5c-4b04-9ff9-892313940f01`. Its files are:
-- `index.html`: the viewer. Do not change it unless the user asks.
-- `days/index.json`: an array of `{"date":"YYYY-MM-DD","paper":"..."}`, one per day.
-- `days/YYYY-MM-DD.json`: one file per day (schema below).
+Site: https://vipansh.github.io/samachar-pathshala/one-pager/ · Repo: https://github.com/vipansh/samachar-pathshala (personal account, branch `main`). Read the repo's `AGENTS.md` first; it is the handover guide.
+
+## Setup (once per session)
+
+```
+git clone https://github.com/vipansh/samachar-pathshala ~/remote-sp   # or add_repo first if GitHub is not linked
+cd ~/remote-sp && pip list | grep -i playwright || pip install playwright --break-system-packages
+```
+The paper's PDF is never committed (copyright). Commit with `-c user.name=Claude -c user.email=claude@anthropic.com`, push with `git -c push.negotiate=true push origin main`. The Pages deploy takes about a minute; verify with `curl https://vipansh.github.io/samachar-pathshala/one-pager/days/index.json | head`.
 
 ## Steps
 
-1. **Read the whole paper.** Read every page of the PDF, which is usually 20 to 26 pages, including the editorial, the Opinion page, the Text & Context explainers, Business, World and the Sunday or health supplements. The date comes from the masthead. Never invent news; only use what the paper says.
+1. **Read the whole paper** with `Read` in page ranges of 10 (`pages: "1-10"`, `"11-20"`, …). The date and edition come from the masthead. Never invent news; use only what the paper says.
 
-2. **Pick what matters, using the PYQ pattern.** An analysis of 15 years of Prelims GS-I papers (2012–2026) found:
-   - About 33% of questions have a news hook, and about 40% from 2023 to 2026.
-   - News-heavy subjects, in order: International Relations (about 70% of IR questions are news-linked), Science & Tech (about 56%), Environment (about 44%), Economy (about 40%), Polity (about 30%). History and Art & Culture almost never have one, so only include a culture item if it carries a hard, static fact.
-   - UPSC turns news into a STATIC concept. It asks about the institution, law, article, publisher, location or mechanism behind the news, not the headline. For example, the JP Morgan bond index news became a question on how G-Secs work.
-   - High-yield item types:
-     - New laws and amendments, and SC rulings on constitutional points.
-     - Government schemes and missions, and their parameters.
-     - Reports and indices: always note WHO publishes them.
-     - Treaties, groupings, summits and new members.
-     - Species, protected areas, Ramsar and heritage sites in the news.
-     - Space, defence and biotech milestones.
-     - Places in the news, such as conflict zones and straits.
-     - RBI and fiscal tools.
-   - Topics that recur every year: President/Governor powers and ordinances, Parliament procedure, RBI tools (repo, CRR, SLR, OMO), Buddhism/Jainism, reports/indices. Topics rising lately: critical minerals, COP and carbon markets, new missions.
-   - Timing: 43% of news-linked questions came from news 6 to 12 months before the exam, 31% from 12 to 18 months, and only 27% from the last 6 months. So every item should be written to stay useful a year later.
-   - Skip party politics, crime, State-level squabbles, sports (except a world title or a first-ever), film, food and lifestyle, unless there is a hard static fact.
-   - Mark `pri: "High"` for items that match a high-yield type and subject, and `"Med"` otherwise.
+2. **Pick 10–12 items by the PYQ pattern** (15 years of Prelims GS-I, 2012–2026, in `pyq-analysis/`):
+   - About 33% of questions have a news hook (40% in 2023–26). News-heavy subjects: IR (70% news-linked), S&T (56%), Environment (44%), Economy (40%), Polity (30%). History and Culture almost never.
+   - UPSC turns news into a STATIC concept: the institution, Act, Article, publisher, location, species or mechanism behind the headline. The news only decides *which* mechanism is asked.
+   - High-yield types: new laws, amendments and SC rulings on constitutional points; schemes and their parameters; reports and indices (always the publisher); treaties, groupings, summits, new members; species, protected areas, Ramsar and heritage sites; space, defence, biotech milestones; places in the news; RBI and fiscal tools; Parliament procedure.
+   - Timing: 43% of news-linked questions came from news 6–12 months before the exam, 31% from 12–18 months, 27% from the last 6 months. Write every item to stay useful a year later.
+   - Skip party politics, crime, sport, film and lifestyle unless there is a hard testable fact. Mark `pri: "High"` for high-yield types, else `"Med"`.
+   - **Before writing, run `python3 tools/pyq_find.py <keywords>`** for each item's concept to see how UPSC has asked it; use the result in the `ask` line and in the `static` facts.
 
-3. **Write each item.** Fields:
-   - `sec`: one of IR, Polity, Economy, Environment, S&T, Society, Culture, Geography.
-   - `title`: a short headline.
-   - `news`: 1 to 2 sentences with the key numbers and names from the paper.
-   - `static`: the UPSC-ready background, i.e. the Article or Section, year, Act, case, publisher, location and mechanism. Check every static fact; if you are not sure, leave it out. Add anything the paper does not state only if you are certain it is correct.
-   - `hook`: a 3 to 10 word memory hook or mnemonic.
+3. **Write each item** with these fields:
+   - `sec`: IR, Polity, Economy, Environment, S&T, Society, Culture or Geography.
+   - `title`: short headline.
+   - `news`: 1–2 sentences with the paper's numbers and names.
+   - `static`: the testable background: Article, Section, year, Act, case, publisher, location, mechanism. Only facts you are certain of.
+   - `ask`: one line, two parts: "Prelims: <the statement-style angle UPSC would use, naming the years similar questions were asked>. Mains GS-x: <the question line>." Drop the Mains part if there is none.
+   - `hook`: a 3–10 word memory line.
+   - `fig` (optional): `{"src":"figs/YYYY-MM-DD-name.png","caption":"... (The Hindu, DD Mon YYYY; data source)"}`, only for a chart or data graphic from the paper. Crop it with `pdftoppm -f N -l N -r 110 -png` and PIL (PDF page numbers differ from printed ones) and save it in `docs/one-pager/figs/`. Never photos.
+   Plain English, full sentences, no shorthand symbols.
 
-   Write in plain, clear English, with full sentences and no shorthand symbols.
+4. **Fit the page.** 10–12 items, 7–9 one-line `quick` facts, exactly 5 `recall` questions, one-sentence `takeaway`; about 1,400–1,650 words in all. **The recall questions test the paper of 3 days before** (`recall_from`): read that day's JSON and write questions on its static facts; do not reuse questions from the days between. Check the print length stays within 2 A4 pages (`python3 tools/print_pdf.py 'http://localhost:8765/index.html#dYYYYMMDD' /tmp/x.pdf; pdfinfo /tmp/x.pdf`, with `python3 -m http.server 8765` running in `docs/one-pager/`).
 
-4. **Fit it on ONE A4 page. This is required.** The budget is:
-   - 10 to 12 items in `items`.
-   - 7 to 9 one-line `quick` facts for smaller items.
-   - 5 to 6 `recall` questions with short answers, in the style of Prelims. **The recall test does NOT test today's paper.** It tests the paper due for day-4 revision: the one dated 3 days before today. Read that day's JSON file, ask about its items and quick facts, avoid repeating its own recall questions, and set `"recall_from": "YYYY-MM-DD"` to its date. If that day has no file, use the oldest day the site has within the last 3 days. If the site has no earlier day at all, test today's static concepts and leave `recall_from` out.
-   - A one-sentence `takeaway`.
-   - About 1,050 to 1,150 words in total.
+5. **Publish the day.** Write `docs/one-pager/days/YYYY-MM-DD.json`, prepend the date to `docs/one-pager/days/index.json` (newest first, never remove old days), commit `Day: DD Mon YYYY`, push, confirm the index is live.
 
-   Before publishing, count the words. If Chrome and Playwright are available in the workspace, also serve the folder locally, print `index.html#dYYYYMMDD` to an A4 PDF with print media, and check it is 1 page. If it is not, cut words, never the font size.
+6. **Keep the topic notes alive.**
+   - Log today's topics in `docs/notes/topics.json` (`{topic, days[], note}`).
+   - A topic with a note and new facts: append a dated paragraph at the top of `## Updates (newest first)` in `notes-src/<Name>.md`, then `python3 tools/build_note.py notes-src/<Name>.md`.
+   - A story on 3–4 or more days in about a week with no note: create `notes-src/<Name>.md` in the template below, build it, add `{date, title, html, tags}` to `docs/notes/index.json`.
+   - Commit `Notes: <what changed>`, push.
 
-5. **Publish.**
-   - Call `get_artifact` on the slug for `base_version`, and `list_files` for the current paths.
-   - Write `days/YYYY-MM-DD.json` in the workspace.
-   - Download nothing. Rebuild `days/index.json` as the existing entries plus the new one, sorted newest first. Re-create it from the dates you know, or read it with `read_file`.
-   - Call `publish_files` with slug, base_version, mode "patch", and both files.
-   - Never remove old days.
-   - Export the day's PDF: serve the folder locally and print `index.html#dYYYYMMDD` to A4 with Chrome (`tools/print_pdf.py`). Send it to the user.
+7. **Reply briefly:** 3–4 takeaways in one paragraph, which day the recall covers, which notes were created or updated. Do not paste the page.
 
-5b. **Push to GitHub.** The same content lives in the repo `vipansh/samachar-pathshala` (GitHub Pages serves `docs/`). After every day or note:
-   - Clone or pull the repo (`add_repo` with push access first if it is not in the session).
-   - Copy the day JSON and the updated `days/index.json` into `docs/one-pager/days/`, and the day PDF into `docs/one-pager/`.
-   - Commit (`Day: DD Mon YYYY`) and push to `main`.
+## Topic note template (Markdown in `notes-src/`, served as HTML)
 
-5c. **Topic notes: keep them alive.** Notes live in `docs/notes/` as Markdown (`<Name>.md`, the source of truth) and are listed in `docs/notes/index.json`; `python3 tools/build_note.py <file.md>` (or `--all`) regenerates the HTML and PDF. Every day, after the one-pager:
-   - Open `docs/notes/topics.json`. Add today's date to every topic that appeared in today's paper (item or quick fact); add new recurring stories as topics.
-   - For each topic that **has a note** and had new facts today, append a dated paragraph (newest first) inside the note's `## Updates (newest first)` block, then rebuild it. Keep it to the new facts: numbers, names, quotes under 15 words, and any correction to earlier figures.
-   - For each topic **without a note** that has appeared on 4 or more days in about a week, create one (Markdown is fine; a PDF is generated anyway), add it to `index.json` with `md`, `html`, `pdf` and `tags`, and set `note` in `topics.json`.
-   - Commit as `Note: <title>` or `Notes: updates DD Mon`.
-
-5d. **Deep-dive notes on request.** If the user asks for a separate PDF on a big story, such as a trade deal or a summit, search the web for official texts, PIB and MEA releases, and good explainers. Write it as Markdown in `docs/notes/<Name>.md` using the existing notes as the template (the `.sub`, `.box`, `.cols`, `.kw`, `.upd`, `.src` divs are styled), then run `python3 tools/build_note.py docs/notes/<Name>.md` for the HTML and PDF. Include: basic facts and a timeline; key numbers in a table; what each side gains; a table of short quotable lines (under 15 words) with who said each; keywords for answers; significance, concerns and the way forward for Mains; static background; 5 Prelims-type questions; one Mains question with an answer outline; sources. Send the PDFs as attachments, add an entry to `docs/notes/index.json` (with `md`, `html`, `pdf`, `tags`), add the topic to `topics.json`, and push.
-
-6. **Reply briefly.**
-   - Give the 3 to 4 biggest takeaways in one short paragraph.
-   - Say which past day is due for day-4 revision today (the paper dated 3 days ago).
-   - Mention that the page prints on one A4 page from the browser.
-   - Do not paste the whole page into chat.
+```
+# <Title>
+<div class="sub">In the news <dates> (<hooks>) · <one line on how it is organised></div>
+<div class="box">**The news in one line:** … **Why UPSC cares:** <which PYQ years and in what form this concept was asked></div>
+## 1. What UPSC would actually test        (the static mechanism as bullet facts; cite PYQ years inline)
+## 2. How UPSC has asked this (2012–2026)  (<div class="pyq"> real questions from pyq_find.py, each with the answer and the trap; end with **Pattern:**)
+## 3. Likely 2027 questions (practice)     (<div class="mcq"> 3–4 MCQs in UPSC statement format; answers inside <details><summary>Answer</summary>…</details>)
+## 4. Mains in a minute                    (<div class="box kw"> keywords; a 2–3 row table of quotable lines; one answer frame)
+## Updates (newest first)                  (<div class="upd"> **DD Mon YYYY.** …)
+## Sources
+```
 
 ## Day file schema
 
 ```json
-{
-  "date": "2026-12-18",
-  "paper": "The Hindu, Delhi edition",
-  "takeaway": "One sentence on the day's biggest UPSC stories.",
-  "items": [
-    {"sec": "IR", "pri": "High", "title": "...", "news": "...", "static": "...", "hook": "..."}
-  ],
-  "quick": ["One-line fact."],
-  "recall_from": "2026-12-15",
-  "recall": [{"q": "Question about the 15 Dec paper?", "a": "Short answer."}]
-}
+{"date":"2026-12-24","paper":"The Hindu, Kolkata edition","takeaway":"…","recall_from":"2026-12-21",
+ "items":[{"sec":"Polity","pri":"High","title":"…","news":"…","static":"…","ask":"Prelims: … Mains GS-II: …","hook":"…",
+           "fig":{"src":"figs/2026-12-24-x.png","caption":"…"}}],
+ "quick":["…"],"recall":[{"q":"…","a":"…"}]}
 ```
 
 ## Quality bar
 
-- Every item answers the question "what would UPSC ask from this?"
-- Prefer concrete, testable facts: numbers, years, Articles and Sections, publishers, locations, firsts.
-- Do not repeat an item already covered in the last 7 days unless there is a genuinely new development. If you can, read the last few day files with `read_file` to check.
-- If the paper is not The Hindu, or is a different edition, set `paper` to match.
+- Every item answers "what would UPSC ask from this?", and the `ask` line says it.
+- Prefer concrete, testable facts: numbers, years, Articles, publishers, locations, firsts.
+- Do not repeat an item from the last 7 days unless there is a new development; put the new development in the topic note instead.
+- `paper` must match the edition on the masthead.
