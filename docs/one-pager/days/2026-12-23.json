@@ -29,7 +29,7 @@
    "news": "The CWC's 178 reservoirs held 105.7 BCM on Dec 10 against a normal 135.6 BCM; 124 are below 75% full and southern States are about 50% below normal. The WMO says the strongest El Niño since 1950 will peak in January.",
    "static": "The Central Water Commission (Jal Shakti Ministry) issues weekly bulletins; its 178 reservoirs hold 257.81 BCM, about 72% of India's live storage. El Niño is the warm phase of ENSO; the WMO (Geneva, 1950) is the UN weather agency.",
    "hook": "178 reservoirs, 22% short, south worst.",
-   "ask": "Prelims: which body issues the reservoir bulletin (CWC) and what El Niño is (ENSO warm phase; asked with IOD in 2017, 2021). Mains GS-I/III: El Niño, Rabi and water stress."
+   "ask": "Prelims: which body issues the reservoir bulletin (CWC) and what El Niño is (ENSO warm phase; asked with IOD in 2017). Mains GS-I/III: El Niño, Rabi and water stress."
   },
   {
    "sec": "Economy",
@@ -38,7 +38,7 @@
    "news": "Banks wrote off ₹1.36 lakh crore in 2025-26 (peak ₹2.10 lakh crore in 2022-23) and recovered ₹54,200 crore from written-off loans, about 40% of the year's write-offs (19.5% in 2021-22). PSBs lead.",
    "static": "A write-off is an accounting entry under RBI norms: the loan leaves the balance sheet but recovery continues; a waiver cancels the liability. NPAs are loans overdue 90 days. Recovery tools: IBC (2016), SARFAESI Act (2002), Debt Recovery Tribunals (1993).",
    "hook": "Write-off is not waiver.",
-   "ask": "Prelims: write-off versus waiver, NPA definition (90 days), IBC and SARFAESI years (RBI and banking terms appear in 2 to 3 questions every year). Mains GS-III: PSB health after the twin-balance-sheet problem.",
+   "ask": "Prelims: write-off versus waiver, NPA definition (90 days), IBC and SARFAESI years. Mains GS-III: PSB health after the twin-balance-sheet problem.",
    "fig": {
     "src": "figs/2026-12-23-writeoffs.png",
     "caption": "Write-offs fell and recoveries rose, 2021-22 to 2025-26 (The Hindu, 23 Dec 2026; Ministry of Finance reply in Parliament)."
@@ -51,7 +51,7 @@
    "news": "Editorial: the ₹92.54 crore theft breached the RBI's Digital Payment Security Controls Directions as attackers bypassed maker-checker approvals; CERT-In's advisory CIAD-2026-0046 had warned of this. RBI rules let banks restrict debits proactively from July 1, 2027.",
    "static": "Maker-checker needs two people to initiate and approve a transaction. Banks must run vulnerability assessments every six months and penetration tests yearly. CERT-In (2004, MeitY) works under Sec 70B of the IT Act, 2000.",
    "hook": "Maker-checker: two hands on every payment.",
-   "ask": "Prelims: CERT-In's parent law (Sec 70B, IT Act) and ministry (MeitY); maker-checker as a concept. Mains GS-III: cyber security of banks, with the ₹2,000 crore three-year loss figure from the RBI."
+   "ask": "Prelims: who must report cyber incidents (2017); CERT-In's parent law (Sec 70B, IT Act) and ministry (MeitY); maker-checker as a concept. Mains GS-III: cyber security of banks, with nearly ₹2,000 crore lost to cyber fraud in three years (RBI report, as cited in the 24 Dec paper)."
   },
   {
    "sec": "Society",

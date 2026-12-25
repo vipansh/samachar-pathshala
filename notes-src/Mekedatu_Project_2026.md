@@ -10,7 +10,7 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 
 **The news in one line:** Karnataka wants a 67 tmcft balancing reservoir at Mekedatu (Ramanagara, inside the Cauvery Wildlife Sanctuary) for Bengaluru's water and 400 MW. The **NBWL Standing Committee** allowed 20 boreholes for a survey. Tamil Nadu says an upper riparian State cannot build without the lower State's consent; the SC's 2018 order gives TN **177.25 tmcft** at Biligundlu.
 
-**Why UPSC cares:** the Cauvery itself has been asked 5 times in 15 years, always as **geography or ecology** (protected areas in the basin, mahseer, Tiruchirappalli on the Cauvery, Cauvery shale basin), and inter-State machinery (Inter-State Council, Zonal Councils) as **Polity**. Expect the river, the sanctuary and the tribunal, not the politics.
+**Why UPSC cares:** the Cauvery itself has been tested 4 times (2016, 2019 twice, 2020), always as **geography or ecology** (protected areas in the basin, mahseer, Tiruchirappalli on the Cauvery, Cauvery shale basin), and inter-State machinery (Inter-State Council, Zonal Councils) as **Polity**. Expect the river, the sanctuary and the tribunal, not the politics.
 
 </div>
 

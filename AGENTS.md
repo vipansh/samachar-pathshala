@@ -20,7 +20,7 @@ You are continuing a UPSC preparation project for one user. Read this file first
 | Figures cropped from the paper (charts only) | `docs/one-pager/figs/YYYY-MM-DD-<name>.png`, referenced by an item's `fig` |
 | Old day PDFs (no longer produced) | `docs/one-pager/UPSC_one-pager_YYYY-MM-DD.pdf` |
 | Topic notes | Markdown sources in `notes-src/*.md` (author's working copy); the site serves only `docs/notes/*.html`, built by `tools/build_note.py --all`; listed in `docs/notes/index.json`. No PDFs. |
-| PYQ lookup | `tools/pyq_find.py <keywords>`: finds past Prelims questions (2012–2026) on a topic, with subject and news link. Use it for every note and for the `ask` line of items |
+| PYQ lookup | `tools/pyq_find.py <keywords>`: always check an answer you quote against the `ans` key it prints; finds past Prelims questions (2012–2026) on a topic, with subject and news link. Use it for every note and for the `ask` line of items |
 | Topic tracker | `docs/notes/topics.json`: which stories appeared on which days, and which have a note |
 | The procedure | `skills/upsc-daily-one-pager/SKILL.md` |
 | PYQ evidence | `pyq-analysis/` (spreadsheet, JSON, scripts) |

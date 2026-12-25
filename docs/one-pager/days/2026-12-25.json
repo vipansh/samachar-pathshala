@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-25",
+ "paper": "The Hindu, Delhi edition",
+ "takeaway": "Polity and Economy day: the new nuclear law comes into force, SC and ST seats are tied to the 2011 Census until 2051, the Collegium is attacked from inside the judiciary, more banks report cyberattacks, and the government opens consultations on online safety and AI.",
+ "recall_from": "2026-12-22",
+ "items": [
+  {
+   "sec": "S&T",
+   "pri": "High",
+   "title": "SHANTI Act in force: nuclear power opens to private firms",
+   "news": "The Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Act, 2025 took effect on Dec 24 by a gazette notification of the Department of Atomic Energy. It opens a State-controlled sector to private and foreign participation. The rules are still to be notified.",
+   "static": "The Act replaces the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010, and gives the Atomic Energy Regulatory Board (AERB) statutory status. India's target is 100 GW of nuclear power by 2047. Atomic energy is Entry 6 of the Union List. The IAEA (Vienna) runs safeguards.",
+   "ask": "Prelims: which two laws it replaced and what changed for the AERB; nuclear questions test safeguards and fuel (2018 on the IAEA Additional Protocol, 2023 on uranium enrichment). Mains GS-III: private capital, liability and safety.",
+   "hook": "One Act in, two Acts out: 1962 and 2010."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "SC and ST seats tied to the 2011 Census until 2051",
+   "news": "An op-ed says the new law uses the latest Census published when the Act came into force. Notifying Dec 12, before Census 2027 figures, makes 2011 the base; the next readjustment is after 2051. Its example: Jharkhand would need 42 ST seats of 122 to keep its present share (28 of 81), but 2011 figures give about 32.",
+   "static": "Art. 330 and 332 reserve seats for SCs and STs in proportion to population. The Lok Sabha has 84 SC and 47 ST seats (79 and 41 before 2008). Art. 334 ends this reservation on January 25, 2030 unless extended (last done by the 104th Amendment). The Poona Pact (1932) gave 148 seats within joint electorates.",
+   "ask": "Prelims: Commission orders cannot be challenged in court or modified by the House (2012); number of Commissions (2024); the SC-women sub-quota (2024). Mains GS-II: one vote, one value.",
+   "hook": "2011 count, 2051 reset, 2030 expiry."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "Collegium under fire from inside the judiciary",
+   "news": "Delhi HC's Justice Girish Kathpalia used his farewell speech to allege 'total opacity and arbitrariness'. The new appointments took the SC to its full strength of 38 but superseded 23 judges, with no reasons given. Seven High Courts have no judge on the SC.",
+   "static": "The Constitution does not mention the Collegium; it comes from the Second (1993) and Third (1998) Judges Cases. The 99th Amendment and the NJAC Act were struck down 4:1 in 2015 (Justice Chelameswar dissenting). Parliament fixes the number of SC judges under Art. 124(1). A reiterated name binds the government, but there is no time limit.",
+   "ask": "Prelims: the 99th Amendment was struck down for judicial independence (2019); the removal process under the Judges (Inquiry) Act (2019). Mains GS-II: transparency versus independence.",
+   "hook": "Judge-made, not in the text."
+  },
+  {
+   "sec": "S&T",
+   "pri": "High",
+   "title": "Two consultations: online safety and AI rules",
+   "news": "The IT Ministry (MeitY) sought comments by January 31 on online harms: child safety, deepfakes, doxxing, VPN user registration, messaging interoperability and State-level grievance bodies. A second paper asks how to regulate AI, including agentic systems, and what an AI Safety Institute should do.",
+   "static": "The main law is the IT Act, 2000: Sec 79 gives platforms safe harbour if they follow due diligence, Sec 69A allows blocking, and Sec 70B sets up CERT-In. The IT Rules, 2021 set the due diligence. The Digital Personal Data Protection Act, 2023 treats anyone under 18 as a child. The EU has a separate AI Act (2024).",
+   "ask": "Prelims: who must report cyber incidents (2017); what AI can do (2020); summit declarations on AI (2025, 2026). Mains GS-III: safe harbour, anonymity and free speech under Art. 19(2).",
+   "hook": "79 shields, 69A blocks, 70B responds."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "Bank of India and CSB Bank report cyberattacks",
+   "news": "Bank of India suspended online fund transfers after some customers' credentials were compromised; its Uganda and Kenya apps were also hit this month. CSB Bank reported unauthorised transactions, and SBI Life a suspected event. This comes a week after the ₹92 crore Bank of Maharashtra fraud.",
+   "static": "CERT-In (Sec 70B, IT Act; MeitY) must be told of incidents within six hours under its 2022 directions. NCIIPC (Sec 70A) protects critical information infrastructure. The Indian Cyber Crime Coordination Centre (I4C) under the Home Ministry runs helpline 1930.",
+   "ask": "Prelims: service providers, data centres and companies must all report incidents (2017); WannaCry and Petya (2018); cyber insurance cover (2020). Mains GS-III: resilience of public sector banks.",
+   "hook": "70A protects, 70B responds, 1930 rings."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "Bill to raise FDI in public sector banks goes to committee",
+   "news": "The Finance Minister introduced the Bill to raise the FDI limit in public sector banks from 20% to 49% and agreed to send it to the Standing Committee on Finance. The Opposition called it 'privatisation by stealth'.",
+   "static": "Banks were nationalised in 1969 (14) and 1980 (6); the 1970 and 1980 Acts require the government to hold at least 51%. Private banks allow 74% FDI. The Financial Services Institutions Bureau replaced the Banks Board Bureau in 2022. Departmental Standing Committees have 31 members: 21 from the Lok Sabha and 10 from the Rajya Sabha.",
+   "ask": "Prelims: FDI is largely non-debt-creating (2020); what counts as FDI (2021); who picks bank heads (2019, 2022). Mains GS-III: capital versus public control.",
+   "hook": "49% foreign still leaves 51% government."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "Job guarantee raised to 175 days in drought areas",
+   "news": "The Centre added 50 days of work under the VB-G RAM G Act in notified drought areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. Under Sec 6, States must observe a 60-day pause, so little time may remain before March 31.",
+   "static": "The Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act replaced the MGNREGA, 2005 and raised the guarantee from 100 to 125 days. States declare drought; the SDRF and NDRF (Disaster Management Act, 2005) fund relief.",
+   "ask": "Prelims: base days, extra days and the pause as statements; the old scheme appears only as an option in 2012-26 papers (2019). Mains GS-III: a legal guarantee versus work actually given.",
+   "hook": "125 + 50 = 175, minus a 60-day pause."
+  },
+  {
+   "sec": "IR",
+   "pri": "High",
+   "title": "China's export controls: three layers",
+   "news": "A World Insight piece says curbs on legged robots start Dec 29. China controls goods (205 codes on its dual-use list), technologies (132 listed, 23 banned, including rare-earth separation) and overseas investment (Decree 837, July 2026). The aim is now denial, not only coercion.",
+   "static": "China's Export Control Law dates from 2020; gallium and germanium curbs came in July 2023. The rare earths are 17 elements: 15 lanthanides plus scandium and yttrium. India's source is monazite sand, which also holds thorium. The National Critical Mineral Mission began in 2025.",
+   "ask": "Prelims: rare earths came up in 2012, 2022 (monazite), 2025 (uses) and 2026 (17 elements, not 13). Mains GS-III: de-risking supply chains.",
+   "hook": "Goods, know-how, investment: three locks."
+  },
+  {
+   "sec": "IR",
+   "pri": "High",
+   "title": "Catherine Pollard to lead the UN for two months",
+   "news": "The General Assembly approved Catherine Pollard of Guyana by acclamation as caretaker Secretary-General from January 1. She is the first woman to take charge of the UN. The Security Council failed to agree on a UN chief for the first time since 1961.",
+   "static": "Art. 97 of the UN Charter: the General Assembly appoints on the Security Council's recommendation, so the veto applies. In 1961 U Thant became acting chief after Dag Hammarskjold's death. The five-year term is custom, not in the Charter. António Guterres (Portugal) served from 2017.",
+   "ask": "Prelims: which organ appoints, as in the 2022 question on the UN Credentials Committee (a General Assembly body). Mains GS-II: UN reform and the P5 veto.",
+   "hook": "Council recommends, Assembly appoints."
+  },
+  {
+   "sec": "Polity",
+   "pri": "Med",
+   "title": "Rape law: should victims be gender-neutral?",
+   "news": "The SC asked the Centre to examine a plea that the BNS does not cover rape of a man by a man. An adult male victim is left with offences such as hurt.",
+   "static": "BNS Sec 63 defines the victim as a woman. IPC Sec 377 was not carried into the BNS, though Navtej Johar (2018) had kept it for non-consensual acts. The POCSO Act, 2012 is gender-neutral for children. The Law Commission's 172nd Report (2000) recommended gender-neutral law. Tests: Art. 14, 15(1) and 21.",
+   "ask": "Prelims: match cases to principles, such as NALSA (2014) and Puttaswamy (2017). Mains GS-II: equal protection without weakening safeguards for women.",
+   "hook": "377 went, nothing replaced it."
+  },
+  {
+   "sec": "Environment",
+   "pri": "Med",
+   "title": "Carbon monoxide: the silent killer",
+   "news": "Nine workers died in Kandhamal, Odisha, after running a generator in a closed hall. The editorial asks for automatic shut-off standards for generators.",
+   "static": "Carbon monoxide forms when fuel burns with too little oxygen. It binds haemoglobin far more strongly than oxygen does. It has no colour or smell. It is one of the eight pollutants in India's National Air Quality Index, but it does not cause acid rain.",
+   "ask": "Prelims: carbon monoxide appeared in 2019 (crop burning), 2021 (copper smelters) and 2022 (acid rain). Mains GS-III: worker safety.",
+   "hook": "No smell, no colour, no oxygen."
+  }
+ ],
+ "quick": [
+  "The Lok Sabha passed the three GST Bills as Money Bills. The FM now says they take effect on April 1, 2027; the 24 Dec paper gave January 1 for the IGST Bill.",
+  "RDI Fund (₹1 lakh crore): the Technology Development Board cleared 23 projects, giving 4% loans to move from Technology Readiness Level 4 to 9.",
+  "Net FDI rose to $9.6 billion in April-October (from $6 billion); Singapore, Mauritius, Japan and the U.S. gave 70.5% of equity inflows (RBI Bulletin).",
+  "Private Members' Bills: State opt-out from NEET, consent for AI likenesses, and parental consent for under-13s on social media (concept asked in 2017).",
+  "Eklavya Model Residential Schools: 7,028 teaching posts vacant; over a quarter of 728 approved schools do not work yet.",
+  "Central Zoo Authority is statutory (Wildlife Protection Act, 1972); the Vandalur tiger escape raised questions on rescue centres.",
+  "Supermoon: on Dec 23 the Moon came within 356,740 km, its closest since 2018 (perigee).",
+  "Lebanon: Hezbollah protests raise civil-war fears. It borders Syria, Israel and the Mediterranean (map questions in 2015 and 2017).",
+  "Sri Lanka weighs a new IMF deal when its 17th (an Extended Fund Facility) ends in March 2027; Bangladesh signed for Chinese J-10CE jets."
+ ],
+ "recall": [
+  {
+   "q": "Which body administers the Green Credit Programme, and under which Act was it notified?",
+   "a": "ICFRE, Dehradun; the Environment (Protection) Act, 1986."
+  },
+  {
+   "q": "Which country first put the rights of Nature in its Constitution, and when?",
+   "a": "Ecuador, in 2008."
+  },
+  {
+   "q": "Agriculture falls under which List and entry?",
+   "a": "State List, Entry 14."
+  },
+  {
+   "q": "Name the 'Big Four' snakes covered by India's polyvalent antivenom.",
+   "a": "Russell's viper, common krait, Indian cobra and saw-scaled viper."
+  },
+  {
+   "q": "Who defeated the Dutch at Colachel, and in which year?",
+   "a": "Marthanda Varma of Travancore, in 1741."
+  }
+ ]
+}

@@ -69,6 +69,8 @@ In the news 18–22 Dec 2026 (L-G's nominations of Dec 15; majority mark 45 to 4
 
 <div class="upd">
 
+**25 Dec 2026.** NC president Farooq Abdullah led a petition in the J&K High Court. It says the L-G used a 'non-existent constitutional power' by nominating without the aid and advice of the Council of Ministers. It argues that the 2019 Act has no clause, unlike Delhi and Puducherry, for sending an L-G and Cabinet disagreement to the President, so J&K's L-G is closest to a State Governor.
+
 **22 Dec 2026.** Editorial "if foul is fair, then the rules need to change"; petitions in the High Court; NC rebel count reported at 17.
 
 </div>

@@ -8,7 +8,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "note": "India_EU_FTA_2026.md"
   },
@@ -17,7 +18,8 @@
    "days": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "note": "India_Canada_CEPA_2026.md"
   },
@@ -38,7 +40,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "note": "Chinakuri_Mine_Disaster_2026.md"
   },
@@ -48,7 +51,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "note": "Delimitation_and_Womens_Reservation_2026.md"
   },
@@ -57,7 +61,8 @@
    "days": [
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "note": "JK_Assembly_Nominations_2026.md"
   },
@@ -68,7 +73,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "note": "SIR_Electoral_Rolls_2026.md"
   },
@@ -90,7 +96,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "note": "Winter_Session_2026.md"
   },
@@ -98,9 +105,10 @@
    "topic": "UN Secretary-General selection",
    "days": [
     "2026-12-18",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
-   "note": null
+   "note": "G20_Doral_Declaration_2026.md"
   },
   {
    "topic": "El Nino, weak monsoon and Rabi",
@@ -108,9 +116,10 @@
     "2026-12-19",
     "2026-12-21",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
-   "note": null
+   "note": "El_Nino_Drought_2026.md"
   },
   {
    "topic": "AI 171 crash report",
@@ -126,9 +135,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
-   "note": null
+   "note": "Bank_Cyber_Attacks_2026.md"
   },
   {
    "topic": "Chhattisgarh Adivasi protest / tribal rights",
@@ -137,7 +147,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "note": "Chhattisgarh_Tribal_Rights_2026.md"
   },
@@ -146,9 +157,11 @@
    "days": [
     "2026-12-19",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25"
    ],
-   "note": null
+   "note": "SC_Collegium_Appointments_2026.md"
   },
   {
    "topic": "India-Myanmar border and drugs",
@@ -182,7 +195,8 @@
   {
    "topic": "AI, deepfakes and elections",
    "days": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "note": null
   },
@@ -205,6 +219,64 @@
    "days": [
     "2026-12-22",
     "2026-12-24"
+   ],
+   "note": null
+  },
+  {
+   "topic": "SHANTI Act and nuclear power",
+   "days": [
+    "2026-12-25"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Online safety and AI regulation",
+   "days": [
+    "2026-12-25"
+   ],
+   "note": null
+  },
+  {
+   "topic": "PSU bank FDI Bill",
+   "days": [
+    "2026-12-25"
+   ],
+   "note": null
+  },
+  {
+   "topic": "VB-G RAM G job guarantee",
+   "days": [
+    "2026-12-18",
+    "2026-12-25"
+   ],
+   "note": null
+  },
+  {
+   "topic": "China export controls and rare earths",
+   "days": [
+    "2026-12-25"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Gender-neutral rape law",
+   "days": [
+    "2026-12-25"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Hezbollah and Lebanon",
+   "days": [
+    "2026-12-22",
+    "2026-12-25"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Ladakh talks and Sixth Schedule",
+   "days": [
+    "2026-12-25"
    ],
    "note": null
   }

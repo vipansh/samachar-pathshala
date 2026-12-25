@@ -33,7 +33,7 @@
    "pri": "High",
    "title": "Core sector growth at a 6-month low of 4.55%",
    "news": "The Index of Core Industries slowed in November from 11.6% in October as the base effect faded. Natural gas has contracted for 29 months; fertilisers fell 20.4%; cement shrank for the first time since August 2024.",
-   "static": "The ICI is released monthly by the Commerce Ministry and covers coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity. Core industries carry about 40% of the weight of the IIP, which the NSO publishes.",
+   "static": "The ICI is released monthly by the Commerce Ministry and covers nine sectors in the new series (24 Dec editorial); the long-standing eight are coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity. Core industries carry about 40% of the weight of the IIP, which the NSO publishes.",
    "hook": "Core = 40% of IIP."
   },
   {

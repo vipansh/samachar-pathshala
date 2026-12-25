@@ -73,6 +73,8 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 <div class="upd">
 
+**25 Dec 2026.** Day 12 of the search: pumps being installed to drain the flooded passages; 42 bodies located, 36 brought out. All 10 accused arrested, including IMPPL director Alok Agarwal and general manager Soumen Chatterjee.
+
 **24 Dec 2026.** Police stopped Rahul Gandhi at Niyamatpur under Sec 163 BNSS; he met families in Asansol; CM Adhikari: 36 bodies recovered, DNA for 32, 25 handed over; the Calcutta HC sought affidavits on when the ₹99 lakh will be paid. Nine Odisha workers died of generator fumes in Kandhamal and four at a Bengal steel plant the same week (CO deaths again).
 
 **23 Dec 2026.** Coal Minister's suo motu statement: 42 dead, 36 of 58 missing recovered, 17 identified by DNA; lookout circulars for IMPPL's director Alok Agarwal and GM Soumen Chatterjee; 8 arrested; committee under Shailesh Kumar Singh; 83 rescue teams reached 3,220 m; ECL job per family; TMC walkout.

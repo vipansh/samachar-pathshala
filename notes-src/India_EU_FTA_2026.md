@@ -75,6 +75,8 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 
 <div class="upd">
 
+**25 Dec 2026.** Textile exporters: EU duty of about 12% goes to zero. Textile and apparel exports were $34 bn in 2025-26 and may reach almost $40 bn this year; industry wants stable policy and competitive raw-material prices.
+
 **24 Dec 2026.** Apple growers in HP, J&K and Uttarakhand (98% of India's crop) oppose the *US* interim deal's proposed 25% quota duty and ₹50/kg MIP; the EU deal keeps fruit on India's exclusion list, a useful contrast.
 
 **22 Dec 2026 (The Hindu, Cuttack).** Goyal's suo motu statement in the RS: sensitive agricultural products "completely safeguarded"; social security arrangements; recognition of Indian traditional medicine. Chidambaram: $142 bn (2003-04) to $765 bn (2013-14). Bharat Joshi op-ed: India liberalises nearly 97% of tariff lines, the EU 99% of Indian exports by value; car duty from 110% to 10% with a quota reported as 1–1.6 lakh (FAQ) or 2.5 lakh (op-ed), a discrepancy to watch.

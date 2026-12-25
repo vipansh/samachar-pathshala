@@ -72,6 +72,8 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 
 <div class="upd">
 
+**25 Dec 2026.** Textile exporters: Canadian duties of 16-18% go to zero, which the Cotton Textiles Export Promotion Council calls a 'tipping point'.
+
 **22 Dec 2026 (The Hindu, Cuttack).** Op-ed: CEPA "seeks to eliminate tariffs on over 95% of bilateral trade"; CPP Investments commits up to CAD 1 bn to CtrlS Datacenters; Jubilant DraxImage invests CAD 94.5 mn in Quebec. Goyal: farm sensitivities "completely safeguarded". Date check: concluded Dec 12; US interim BTA "substantially concluded" Dec 14; EU FTA signed Dec 16.
 
 **21 Dec 2026.** PM: the three deals cover "45% of the world's economy".

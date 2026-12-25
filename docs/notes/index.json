@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-25",
+  "title": "Judges and the Collegium: who appoints whom",
+  "html": "SC_Collegium_Appointments_2026.html",
+  "tags": [
+   "Polity",
+   "Judiciary"
+  ],
+  "updated": "2026-12-25"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "Bank cyberattacks: who guards digital money",
+  "html": "Bank_Cyber_Attacks_2026.html",
+  "tags": [
+   "Economy",
+   "S&T"
+  ],
+  "updated": "2026-12-25"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "El Niño 2026: weak monsoon, drought and Rabi",
+  "html": "El_Nino_Drought_2026.html",
+  "tags": [
+   "Geography",
+   "Environment"
+  ],
+  "updated": "2026-12-25"
+ },
+ {
   "date": "2026-12-23",
   "title": "Special Intensive Revision (SIR) of electoral rolls",
   "html": "SIR_Electoral_Rolls_2026.html",
@@ -7,7 +37,7 @@
    "Polity",
    "ECI"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "date": "2026-12-23",
@@ -18,7 +48,7 @@
    "Environment",
    "federalism"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "date": "2026-12-23",
@@ -28,7 +58,7 @@
    "Polity",
    "Society"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "date": "2026-12-23",
@@ -38,7 +68,7 @@
    "Polity",
    "Parliament"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "date": "2026-12-22",
@@ -49,7 +79,7 @@
    "S&T",
    "disaster management"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "date": "2026-12-22",
@@ -59,7 +89,7 @@
    "Polity",
    "Constitution"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "date": "2026-12-22",
@@ -69,7 +99,7 @@
    "Polity",
    "federalism"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "date": "2026-12-20",
@@ -80,7 +110,7 @@
    "G20",
    "summits"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "date": "2026-12-20",
@@ -91,7 +121,7 @@
    "Economy",
    "trade deals"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "date": "2026-12-20",
@@ -103,6 +133,6 @@
    "trade deals",
    "CBAM"
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  }
 ]

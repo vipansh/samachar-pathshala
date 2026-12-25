@@ -35,7 +35,7 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 - **2019 Q50 / Q51 / Q55.** Which Schedule voids tribal land transfer for mining (*Fifth*); PVTG facts; bamboo as minor forest produce under the FRA (true) and the 2017 Indian Forest amendment.
 - **2018 Q98.** Critical Wildlife Habitat is defined in the FRA (true); Baigas first got habitat rights (true); MoEFCC declares habitat rights (false: District Level Committee).
 - **2013 Q25 / Q26.** PESA objective that is *not* one: creating autonomous regions; FRA claims initiated by the *Gram Sabha*.
-- **2012 Q51.** Gram Sabha under PESA: prevents land alienation, owns minor forest produce, recommends mining leases for minor minerals. *All three.*
+- **2012 Q51.** Gram Sabha under PESA: prevents land alienation, owns minor forest produce, and its recommendation is needed for a mining lease for *any* mineral (false: only **minor** minerals). *Answer: 1 and 2 only.*
 
 **Pattern:** one question almost every year, always a mechanism; the news only decides *which* mechanism gets asked. Expect 2027 to pick PESA rules, Gram Sabha consent and the 50% ceiling.
 
@@ -74,6 +74,8 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 ## Updates (newest first)
 
 <div class="upd">
+
+**25 Dec 2026.** PM Modi told NDA MPs his government is committed to tribal welfare. Chhattisgarh's Leader of the Opposition Charan Das Mahant asked for a special Assembly session on tribal rights. Eklavya schools have 7,028 vacant teaching posts. Correction: the 2012 PESA question above was wrongly marked 'all three' in the earlier version of this note.
 
 **24 Dec 2026.** Standing Committee on Rural Development and Panchayati Raj (chair Saptagiri Ulaka): Centre should coordinate PESA; Odisha the only State without rules; third-party evaluation sought. Chhattisgarh minister Netam: "external forces" behind Dec 15; 32% ST quota continues in direct recruitment under an interim SC order; Bastar district reservation 56-84%, Surguja 44-62%; Amit Shah (May 24) said the UCC will not apply to tribal communities.
 

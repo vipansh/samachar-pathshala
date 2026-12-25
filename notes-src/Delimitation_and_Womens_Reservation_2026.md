@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 19–22 Dec 2026 (three-Bill package passed; State ratifications; BJP's 272 reserved seats; the "North-West gains 22 seats" fallout) · Organised by what Prelims asks: Articles, amendments, commissions
+In the news 19–25 Dec 2026 (three-Bill package passed; State ratifications; BJP's 272 reserved seats; the "North-West gains 22 seats" fallout) · Organised by what Prelims asks: Articles, amendments, commissions
 
 </div>
 
@@ -14,7 +14,15 @@ In the news 19–22 Dec 2026 (three-Bill package passed; State ratifications; BJ
 
 </div>
 
+<div class="box">
+
+**Correction, 25 Dec.** An earlier version of this note said the new delimitation would ride on Census 2027. It does not. The Act uses the latest Census *published when it came into force* (December 12, 2026), which makes the **2011 Census** the base. Seats are next readjusted only after **2051**.
+
+</div>
+
 ## 1. What UPSC would actually test
+
+The table gives the position **before** the 2026 package, which is what past questions tested. The new points follow it.
 
 | Provision | Testable point |
 |---|---|
@@ -31,13 +39,16 @@ In the news 19–22 Dec 2026 (three-Bill package passed; State ratifications; BJ
 - **Delimitation Commissions so far: 1952, 1963, 1973, 2002** (PYQ 2024: four till 2023). Chaired by a retired or serving SC judge; members the CEC (or nominee) and the State Election Commissioner; associate members are MPs and MLAs without a vote; orders have the force of law, published in the Gazette, laid before the House, not modifiable.
 - **Exceptions:** Arunachal, Assam, Manipur and Nagaland were excluded in 2002 (Sec 10A, 2008 Act); J&K's 2022 delimitation (Justice Ranjana Desai) was under the Reorganisation Act, 2019: 90 seats, Jammu 43, Kashmir 47.
 - **Women's representation facts:** Women's Reservation Bill first introduced 1996 (Deve Gowda), passed by the Rajya Sabha 2010, lapsed; **73rd and 74th Amendments** (1992) reserve one-third of panchayat and municipal seats for women; 21 States reserve 50%. Women MPs: 74 of 543 in 2024 (13.6%). The BJP's 1994 Vadodara National Council resolution backed the quota.
-- **Census link:** Census 2027 (reference date March 1, 2027; October 2026 for snow-bound areas) is the first after 2026, so delimitation and the quota ride on it; the Census Act, 1948 and the Registrar General are under the Home Ministry.
+- **The 2026 law (25 Dec op-ed):** the Lok Sabha passed the Delimitation (Second) Bill on December 1 by 363 to 166; the Rajya Sabha cleared it two days later. Base: 2011 Census. Next readjustment: after 2051. The Commission has an SC judge, the CEC and a State Election Commissioner. The Bill was the *132nd Amendment Bill* but the paper calls the law the *107th Amendment Act*: Bill and Act numbers differ, as with the 128th Bill that became the 106th Act.
+- **SC and ST seats (Art. 330, 332):** 84 SC and 47 ST in the Lok Sabha (79 and 41 before 2008), in proportion to population. 2011: SCs 16.6%, STs 8.6%. **Art. 334** ends this reservation on January 25, 2030 unless extended. Poona Pact (1932): 148 seats within joint electorates.
+- **Census:** Census 2027 has a reference date of March 1, 2027 (October 2026 for snow-bound areas) but is **not** the base for this delimitation. The Census Act, 1948 and the Registrar General are under the Home Ministry.
 
 ## 2. How UPSC has asked this (2012–2026)
 
 <div class="pyq">
 
 - **2024 Q81.** Nari Shakti Vandan Adhiniyam: effective from the 18th Lok Sabha (false: after delimitation); in force 15 years (true); SC women within the SC quota (true). *Answer: 2 and 3.*
+- **2012 Q4.** Commission orders cannot be challenged in court; the House cannot modify them. *Both correct.*
 - **2024 Q71.** How many Delimitation Commissions till December 2023? *Four.*
 - **2023 Q80.** Presidential electoral college: nominated members excluded (false that they are included); the value of an MLA's vote depends on population per elective seat, so more seats do not mean a higher value (false). **Lesson:** seat numbers feed the presidential-election formula (Art. 55), a likely 2027 twist.
 - **2021 Q42.** Montagu-Chelmsford gave women the vote above 21 (false); the 1935 Act reserved seats for women (true).
@@ -61,13 +72,13 @@ In the news 19–22 Dec 2026 (three-Bill package passed; State ratifications; BJ
 <details><summary>Answer</summary>1 and 4 only.</details>
 
 **4.** Which Article gives the formula that makes the value of an MLA's vote in the presidential election depend on the State's population and number of elected MLAs?
-<details><summary>Answer</summary>Art. 55 (population as per the 1971 census until the first census after 2026).</details>
+<details><summary>Answer</summary>Art. 55 (on the 1971 population until the first census after 2026, unless the 2026 package changed this; check the final text).</details>
 
 </div>
 
 ## 4. Mains in a minute
 
-<div class="box kw">**Keywords:**<br><span>Art. 81, 82, 170, 329(a)</span><span>1971 freeze, 42nd and 84th Amendments</span><span>106th Amendment, Art. 330A/332A</span><span>Art. 368(2) ratification</span><span>federal balance, "penalty for success"</span><span>one person one vote vs State weight</span><span>rotation of reserved seats</span><span>Census 2027</span></div>
+<div class="box kw">**Keywords:**<br><span>Art. 81, 82, 170, 329(a)</span><span>1971 freeze, 42nd and 84th Amendments</span><span>106th Amendment, Art. 330A/332A</span><span>Art. 368(2) ratification</span><span>federal balance, "penalty for success"</span><span>one person one vote vs State weight</span><span>rotation of reserved seats</span><span>2011 base, 2051 reset</span><span>Art. 330, 332, 334</span></div>
 
 | Who | Line |
 |---|---|
@@ -80,6 +91,8 @@ In the news 19–22 Dec 2026 (three-Bill package passed; State ratifications; BJ
 ## Updates (newest first)
 
 <div class="upd">
+
+**25 Dec 2026.** Op-ed by Rejimon Kuttappan: tying SC and ST seats to 2011 figures until after 2051 risks under-representation. Jharkhand has 28 ST seats of 81 (34.6%); the same share of 122 seats needs 42, but 2011 figures give about 32. He wants Census 2027 figures for SC and ST seats and hearings in Scheduled Areas. The Congress and SP are split over Rahul Gandhi calling parties that voted for the package 'traitors'.
 
 **22 Dec 2026.** Winter Session opens; BJP plans a students' front for voters aged 16–25; Nabin: candidates needed for 272 reserved Lok Sabha seats. New Parliament cost reply (₹1,275 crore).
 

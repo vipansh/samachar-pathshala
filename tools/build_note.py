@@ -51,6 +51,13 @@ def build(md: pathlib.Path):
     t = html.read_text()
     t = t.replace(f'<h1 class="title">{name}</h1>', '')
     html.write_text(t)
+    # Markdown inside one-line HTML blocks is not parsed by pandoc: finish bold and italics here.
+    import re
+    t = html.read_text() if hasattr(html, 'read_text') else (NOTES / f'{name}.html').read_text()
+    head, sep, body = t.partition('<body')
+    body = re.sub(r'\*\*([^*<>\n]+?)\*\*', r'<strong>\1</strong>', body)
+    body = re.sub(r'(?<![\w*])\*([^*<>\n]+?)\*(?![\w*])', r'<em>\1</em>', body)
+    (NOTES / f'{name}.html').write_text(head + sep + body)
     print(name, 'HTML built')
 
 if __name__ == '__main__':

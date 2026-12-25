@@ -32,7 +32,7 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 - **2024 Q68.** Money Bill: Art. 109 special procedure (true); not introduced in the Rajya Sabha (true); RS can approve or suggest but not reject (true); LS must accept RS amendments (false).
 - **2023 Q37.** Finance Bill vs Money Bill: RS can amend or reject a Finance Bill (true); only recommend on a Money Bill (true); joint sitting for a Money Bill disagreement (false).
 - **2020 Q20.** President can summon Parliament at any place (true); three sessions mandatory (false); no minimum days (true).
-- **2018 Q31.** Which statement on Money Bills is wrong: *a Bill is a Money Bill if it "contains only" tax provisions is a trap; the wrong one concerned appropriation vs. Consolidated Fund wording.* Lesson: read Art. 110(1)(a)–(g) word for word.
+- **2018 Q31.** Which statement on Money Bills is wrong: *the one saying it covers appropriation out of the **Contingency** Fund. Art. 110(1)(d) covers appropriation out of the **Consolidated** Fund; custody of either Fund is covered.* Lesson: read Art. 110(1)(a)–(g) word for word.
 - **2017 Q50.** Parliament controls the Council of Ministers through adjournment motion, Question Hour and supplementary questions: *all three.*
 - **2015 Q27.** RS has no power to reject or amend a Money Bill (true); cannot vote on Demands for Grants (true); cannot discuss the Annual Financial Statement (false).
 - **2012 Q85.** Methods of parliamentary control over finance: Annual Financial Statement, Appropriation Bill, supplementary grants and vote on account; *not* a mid-year macro review.
@@ -74,6 +74,8 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 ## Updates (newest first)
 
 <div class="upd">
+
+**25 Dec 2026.** Lok Sabha passes the three GST Bills as Money Bills; the FM says they take effect April 1, 2027 (the 24 Dec paper reported January 1 for the IGST Bill). The Bill raising FDI in public sector banks from 20% to 49% goes to the Standing Committee on Finance. Private Members' Bills on a State opt-out from NEET, AI likenesses, children's social media and vehicle modification. PYQ link: 2017 Q1, a private member's Bill is one moved by any MP who is not a Minister.
 
 **24 Dec 2026.** Lok Sabha passes the NCT Delhi Laws Second (Amendment) Bill (now passed by both Houses); FM moves the three GST Bills (no arrest powers for officers, ₹5 crore prosecution threshold, no notices under ₹10,000); RS passes the National Anti-Doping (Amendment) Bill; RS clears the ₹1.10 lakh crore Appropriation Bill; JPC on the 130th Amendment Bill (jailed PM/CM removal) gets time till the end of the 2027 Budget Session; Zero Hour: CLAT leaks, bank cyber threats, Lakshadweep cargo.
 

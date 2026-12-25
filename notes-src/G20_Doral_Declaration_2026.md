@@ -71,6 +71,8 @@ In the news 18–22 Dec 2026 (21st summit at Trump National Doral, Dec 14–15; 
 
 <div class="upd">
 
+**25 Dec 2026.** Catherine Pollard (Guyana) approved by the General Assembly by acclamation and sworn in as caretaker UN Secretary-General from January 1 for two months. First woman in charge of the UN in its 81 years; first time since 1961 that the Council failed to agree on a chief.
+
 **22 Dec 2026 (The Hindu, Cuttack).** Interim UN SG: after 11 straw polls, the Security Council recommended Catherine Pollard for two months from 1 Jan 2027; US and Russia "discouraged" Rebeca Grynspan (Costa Rica), the UK Lana Nusseibeh (UAE). India is a candidate for a UNSC non-permanent seat (2028-29).
 
 </div>

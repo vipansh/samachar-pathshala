@@ -10,7 +10,7 @@ In the news 19–23 Dec 2026 (SC on welfare and Art. 21; Sonia Gandhi's 1980 rol
 
 **The news in one line:** The ECI's Special Intensive Revision rebuilds rolls from scratch with enumeration forms and document checks. The SC (ADR v. ECI, May 2026) allowed it but held it is **not a citizenship inquiry** and, on 19 Dec, that deletion cannot cost a person welfare (**Art. 21**). Andhra's final roll after SIR: **3.78 crore** voters.
 
-**Why UPSC cares:** 30% of Polity questions are news-linked, and the ECI is asked almost every second year, always about its **powers, composition and the law it works under**, never about the controversy.
+**Why UPSC cares:** 30% of Polity questions are news-linked, and the ECI appeared in 2012, 2017 and 2019, always about its **powers, composition and the law it works under**, never about the controversy.
 
 </div>
 
@@ -74,6 +74,8 @@ How many of the statements given above are correct?
 ## Updates (newest first)
 
 <div class="upd">
+
+**25 Dec 2026.** Delhi: 47.56 lakh electors were marked absent, shifted, dead or duplicate (ASDD) and left out of the draft roll. After the SC's directions of Dec 16 they can submit enumeration forms until December 31; only 857 had done so by Dec 23, 265 of them from people marked 'dead'. About 75% of Form 6 and 58% of Form 7 applications were accepted. Final roll: February 1, 2027.
 
 **23 Dec 2026.** Police compliance report in the Sonia Gandhi roll case (on the 1980 roll; Indian citizenship April 30, 1983; name removed 1982, re-entered 1983). Mustafabad: 859 of 869 Form 7 deletion applications false (Sec 31). Andhra Pradesh final roll 3.78 crore. Centre agrees to debate tribal rights but not the SIR.
 
