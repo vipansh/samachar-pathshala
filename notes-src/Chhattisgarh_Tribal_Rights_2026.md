@@ -75,6 +75,8 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 
 <div class="upd">
 
+**26 Dec 2026.** Chief Minister Vishnu Deo Sai says the Sarva Adivasi Samaj did not intend to vandalise the Assembly and wants a probe. In Odisha, the State Law Commission recommends a Uniform Civil Code that exempts tribal communities because customary law has constitutional protection.
+
 **25 Dec 2026.** PM Modi told NDA MPs his government is committed to tribal welfare. Chhattisgarh's Leader of the Opposition Charan Das Mahant asked for a special Assembly session on tribal rights. Eklavya schools have 7,028 vacant teaching posts. Correction: the 2012 PESA question above was wrongly marked 'all three' in the earlier version of this note.
 
 **24 Dec 2026.** Standing Committee on Rural Development and Panchayati Raj (chair Saptagiri Ulaka): Centre should coordinate PESA; Odisha the only State without rules; third-party evaluation sought. Chhattisgarh minister Netam: "external forces" behind Dec 15; 32% ST quota continues in direct recruitment under an interim SC order; Bastar district reservation 56-84%, Surguja 44-62%; Amit Shah (May 24) said the UCC will not apply to tribal communities.
@@ -85,4 +87,4 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 
 ## Sources
 
-The Hindu, 18, 20, 21, 22, 23, 24 Dec 2026. PYQs from `pyq-analysis/data/master.json`.
+The Hindu, 18, 20, 21, 22, 23, 24 Dec 2026. Also 26 Dec 2026. PYQs from `pyq-analysis/data/master.json`.

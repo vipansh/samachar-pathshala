@@ -75,6 +75,8 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 
 <div class="upd">
 
+**26 Dec 2026.** MPs introduced a record 154 private members' Bills in the Lok Sabha on December 24 (previous best 145, December 3, 2021), one of them to repeal the Places of Worship Act, 1991. On December 28 the House takes up motions to extend, till the last day of the Budget Session, the JPCs on simultaneous elections (Constitution (129th Amendment) Bill, 2024) and the Viksit Bharat Shiksha Adhishthan Bill, 2025. The PAC repeats its call for an independent highway toll regulator. The paper also corrects its December 24 report: the GST notice threshold is ₹10,000, not ₹10,000 crore.
+
 **25 Dec 2026.** Lok Sabha passes the three GST Bills as Money Bills; the FM says they take effect April 1, 2027 (the 24 Dec paper reported January 1 for the IGST Bill). The Bill raising FDI in public sector banks from 20% to 49% goes to the Standing Committee on Finance. Private Members' Bills on a State opt-out from NEET, AI likenesses, children's social media and vehicle modification. PYQ link: 2017 Q1, a private member's Bill is one moved by any MP who is not a Minister.
 
 **24 Dec 2026.** Lok Sabha passes the NCT Delhi Laws Second (Amendment) Bill (now passed by both Houses); FM moves the three GST Bills (no arrest powers for officers, ₹5 crore prosecution threshold, no notices under ₹10,000); RS passes the National Anti-Doping (Amendment) Bill; RS clears the ₹1.10 lakh crore Appropriation Bill; JPC on the 130th Amendment Bill (jailed PM/CM removal) gets time till the end of the 2027 Budget Session; Zero Hour: CLAT leaks, bank cyber threats, Lakshadweep cargo.
@@ -85,4 +87,4 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 
 ## Sources
 
-The Hindu, 19, 21, 22, 23, 24 Dec 2026. PYQs from `pyq-analysis/data/master.json`.
+The Hindu, 19, 21, 22, 23, 24 Dec 2026. Also 26 Dec 2026. PYQs from `pyq-analysis/data/master.json`.

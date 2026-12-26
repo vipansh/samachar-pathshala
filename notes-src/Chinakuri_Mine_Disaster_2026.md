@@ -73,6 +73,8 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 <div class="upd">
 
+**26 Dec 2026.** Dewatering starts with one submersible pump; a second was due on December 26. All 36 recovered bodies are identified by DNA and handed over; six of 42 located remain inside. Separately, at least eight workers from Assam died in an explosion in an illegal rat-hole mine at Thangkso, East Jaintia Hills, Meghalaya, on December 24. The NGT banned rat-hole mining in 2014 (background, not from the paper).
+
 **25 Dec 2026.** Day 12 of the search: pumps being installed to drain the flooded passages; 42 bodies located, 36 brought out. All 10 accused arrested, including IMPPL director Alok Agarwal and general manager Soumen Chatterjee.
 
 **24 Dec 2026.** Police stopped Rahul Gandhi at Niyamatpur under Sec 163 BNSS; he met families in Asansol; CM Adhikari: 36 bodies recovered, DNA for 32, 25 handed over; the Calcutta HC sought affidavits on when the ₹99 lakh will be paid. Nine Odisha workers died of generator fumes in Kandhamal and four at a Bengal steel plant the same week (CO deaths again).
@@ -85,4 +87,4 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 ## Sources
 
-The Hindu, 19 Dec 2026 (editorial), 20–21 Dec (Text & Context explainer), 22, 23, 24 Dec 2026. PYQs from `pyq-analysis/data/master.json`.
+The Hindu, 19 Dec 2026 (editorial), 20–21 Dec (Text & Context explainer), 22, 23, 24 Dec 2026. Also 26 Dec 2026. PYQs from `pyq-analysis/data/master.json`.

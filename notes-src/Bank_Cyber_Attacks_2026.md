@@ -74,6 +74,8 @@ In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank o
 
 <div class="upd">
 
+**26 Dec 2026.** Pune police have questioned about 30 people in the Bank of Maharashtra case and are examining nearly 60,000 accounts; no arrests so far. A related threat is 'LLMjacking': stolen API keys and cloud logins used to run AI at the victim's cost. One Mumbai firm's monthly bill reportedly rose from about ₹1 lakh to ₹3.15 crore.
+
 **25 Dec 2026.** Bank of India suspends fund transfers and new beneficiaries on internet banking after some credentials were compromised; its Uganda and Kenya apps were hit earlier. CSB Bank reports unauthorised transactions. SBI Life blocks suspicious IP addresses. The paper also lists earlier incidents at SBI, Kotak Mahindra, Punjab and Sind Bank, AU Small Finance Bank and Razorpay.
 
 **24 Dec 2026.** In the Rajya Sabha a member cited the RBI's 2025-26 report: financial institutions lost nearly ₹2,000 crore to cyber fraud in three years.
@@ -86,4 +88,4 @@ In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank o
 
 ## Sources
 
-The Hindu, 21, 22, 23, 24, 25 Dec 2026. PYQs from `pyq-analysis/data/master.json`. The agency table, the six-hour rule and the 2017 liability rules are standard background, not from the paper.
+The Hindu, 21, 22, 23, 24, 25 Dec 2026. Also 26 Dec 2026. PYQs from `pyq-analysis/data/master.json`. The agency table, the six-hour rule and the 2017 liability rules are standard background, not from the paper.

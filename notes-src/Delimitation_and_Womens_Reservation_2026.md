@@ -92,6 +92,8 @@ The table gives the position **before** the 2026 package, which is what past que
 
 <div class="upd">
 
+**26 Dec 2026.** Akhilesh Yadav says Uttar Pradesh was 'betrayed' in the delimitation while Gujarat gained more Lok Sabha seats.
+
 **25 Dec 2026.** Op-ed by Rejimon Kuttappan: tying SC and ST seats to 2011 figures until after 2051 risks under-representation. Jharkhand has 28 ST seats of 81 (34.6%); the same share of 122 seats needs 42, but 2011 figures give about 32. He wants Census 2027 figures for SC and ST seats and hearings in Scheduled Areas. The Congress and SP are split over Rahul Gandhi calling parties that voted for the package 'traitors'.
 
 **22 Dec 2026.** Winter Session opens; BJP plans a students' front for voters aged 16–25; Nabin: candidates needed for 272 reserved Lok Sabha seats. New Parliament cost reply (₹1,275 crore).
@@ -100,4 +102,4 @@ The table gives the position **before** the 2026 package, which is what past que
 
 ## Sources
 
-The Hindu, 19, 20, 21, 22 Dec 2026. PYQs from `pyq-analysis/data/master.json`.
+The Hindu, 19, 20, 21, 22 Dec 2026. Also 26 Dec 2026. PYQs from `pyq-analysis/data/master.json`.

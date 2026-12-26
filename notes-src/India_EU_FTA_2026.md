@@ -75,6 +75,8 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 
 <div class="upd">
 
+**26 Dec 2026.** CBAM comparison: the UK's own CBAM starts January 1, 2027. It deducts what exporters pay under India's Carbon Credit Trading Scheme but does not treat the scheme as equivalent. India's CBAM-covered exports to the UK were $761 million in 2025.
+
 **25 Dec 2026.** Textile exporters: EU duty of about 12% goes to zero. Textile and apparel exports were $34 bn in 2025-26 and may reach almost $40 bn this year; industry wants stable policy and competitive raw-material prices.
 
 **24 Dec 2026.** Apple growers in HP, J&K and Uttarakhand (98% of India's crop) oppose the *US* interim deal's proposed 25% quota duty and ₹50/kg MIP; the EU deal keeps fruit on India's exclusion list, a useful contrast.
@@ -89,4 +91,4 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 
 ## Sources
 
-The Hindu, 18–24 Dec 2026 (FAQ 20 Dec: 'What is the mother of all deals with the EU?'); Commerce Ministry factsheet (27 Jan 2026); PIB. PYQs from `pyq-analysis/data/master.json`.
+The Hindu, 18–24 Dec 2026 (FAQ 20 Dec: 'What is the mother of all deals with the EU?'); Commerce Ministry factsheet (27 Jan 2026); PIB. Also 26 Dec 2026. PYQs from `pyq-analysis/data/master.json`.

@@ -41,7 +41,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "note": "Chinakuri_Mine_Disaster_2026.md"
   },
@@ -62,7 +63,8 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "note": "JK_Assembly_Nominations_2026.md"
   },
@@ -97,7 +99,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "note": "Winter_Session_2026.md"
   },
@@ -247,7 +250,8 @@
    "topic": "VB-G RAM G job guarantee",
    "days": [
     "2026-12-18",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "note": null
   },
@@ -276,7 +280,83 @@
   {
    "topic": "Ladakh talks and Sixth Schedule",
    "days": [
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "note": null
+  },
+  {
+   "topic": "India-Bangladesh: Hasina and Ganga treaty",
+   "days": [
+    "2026-12-18",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "note": "India_Bangladesh_2026.md"
+  },
+  {
+   "topic": "UK CBAM and India's carbon market",
+   "days": [
+    "2026-12-26"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Shipping and ports",
+   "days": [
+    "2026-12-26"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Encounter killings and custody deaths",
+   "days": [
+    "2026-12-26"
+   ],
+   "note": null
+  },
+  {
+   "topic": "LAC border roads",
+   "days": [
+    "2026-12-26"
+   ],
+   "note": null
+  },
+  {
+   "topic": "NRC in Manipur",
+   "days": [
+    "2026-12-26"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Uniform Civil Code",
+   "days": [
+    "2026-12-26"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Places of Worship Act",
+   "days": [
+    "2026-12-19",
+    "2026-12-26"
+   ],
+   "note": null
+  },
+  {
+   "topic": "AI security and LLMjacking",
+   "days": [
+    "2026-12-26"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Rat-hole mining, Meghalaya",
+   "days": [
+    "2026-12-26"
    ],
    "note": null
   }
