@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-26",
+ "paper": "The Hindu, Delhi edition",
+ "takeaway": "Polity and IR day: Sheikh Hasina's planned return tests India-Bangladesh ties, Britain's carbon border tax begins on January 1, nominated members and custody deaths raise questions of mandate and due process, and India counts the cost of a small merchant fleet.",
+ "recall_from": "2026-12-23",
+ "items": [
+  {
+   "sec": "IR",
+   "pri": "High",
+   "title": "Sheikh Hasina to return by land on December 28",
+   "news": "The Awami League says Ms. Hasina will cross at Petrapole-Benapole; Dhaka calls this illegal and wants extradition. The International Crimes Tribunal sentenced her to death in November 2025. The editorial says ties are 'derailed': most of 50 bilateral mechanisms are stalled and the Ganga Water Treaty has lapsed.",
+   "static": "The India-Bangladesh Extradition Treaty (2013, eased in 2016) lets a State refuse 'political' offences, but murder is excluded from that shield. Under the Extradition Act, 1962 the Centre takes the final decision. Bangladesh is India's longest land border (4,096 km). The 100th Amendment (2015) settled the enclaves.",
+   "ask": "Prelims: rivers and crossings, as with the Teesta (2017) and Maitri Setu on the Feni (2026, where the towns were swapped). Mains GS-II: asylum, extradition and neighbourhood policy.",
+   "hook": "Petrapole is ours, Benapole is theirs."
+  },
+  {
+   "sec": "Environment",
+   "pri": "High",
+   "title": "UK carbon border tax starts January 1",
+   "news": "The UK's CBAM will deduct what an exporter has paid under India's Carbon Credit Trading Scheme, one of 29 schemes it lists. India sold $761 million of covered goods in 2025 (iron, steel, aluminium, fertilizers, hydrogen, cement). The authors want full recognition.",
+   "static": "The CCTS (2023) rests on the Energy Conservation (Amendment) Act, 2022. It sets emission-intensity targets per unit of output, not an absolute cap like the EU and UK trading systems. Common but differentiated responsibilities is in the UNFCCC (1992) and the Paris Agreement (2015).",
+   "ask": "Prelims: intensity target versus cap; Article 6 of the Paris Agreement covers both carbon markets and non-market approaches (2025). Mains GS-III: is a border carbon tax climate action or protectionism?",
+   "hook": "India caps intensity, Britain caps emissions."
+  },
+  {
+   "sec": "Economy",
+   "pri": "High",
+   "title": "India's maritime wake-up call",
+   "news": "India owns 1.2% of world shipping and builds 0.5% of the global order book, but was the top ship recycler in 2025 (35.4%). Almost three-fourths of its transhipment cargo is handled abroad, about 45% of it at Colombo. Sagarmala 2.0 (December 9) has ₹8,872.85 crore over 10 years.",
+   "static": "Transhipment means moving containers between a large mother ship and smaller feeder ships. Vizhinjam (Kerala) is India's first deep-water transhipment port. Alang-Sosiya (Gujarat) is the ship-breaking hub; the Recycling of Ships Act, 2019 follows the Hong Kong Convention.",
+   "ask": "Prelims: Vizhinjam reduces dependence on foreign transhipment ports (2026); Sagarmala's aims (2026); who must cross Hormuz (2026: Bahrain and Qatar). Mains GS-III: shipping as economic security.",
+   "hook": "First in breaking ships, 0.5% in building them."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "'Encounter' killings: what the law requires",
+   "news": "Seven accused have died in police firing in West Bengal since July, many already in custody. The editorial wants the Calcutta High Court to use Article 226 to enforce judicial inquiries under Section 196(2) of the BNSS. The Sirpurkar Commission had rejected the self-defence claim in the 2019 Hyderabad case.",
+   "static": "PUCL v. State of Maharashtra (2014) laid down 16 guidelines: an FIR, an independent investigation, a magisterial inquiry and information to the NHRC or State commission. Article 21 allows loss of life only by procedure established by law. Human rights commissions rest on the Protection of Human Rights Act, 1993.",
+   "ask": "Prelims: the NHRC is statutory, not constitutional (2023); police versus judicial custody (2021). Mains GS-II: 'instant justice' and the rule of law.",
+   "hook": "PUCL 2014: every encounter needs an FIR."
+  },
+  {
+   "sec": "Geography",
+   "pri": "High",
+   "title": "Roads to the LAC: build from the border inwards",
+   "news": "A former National Security Council official wants border roads started at the passes and the BRO moved under the PMO. The Arunachal Frontier Highway (NH 913, Bomdila to Vijaynagar) has slipped from March 2027 to March 2029. Nine bridges on the Darbuk-Shyok-Daulat Beg Oldie road now carry 70 tonnes.",
+   "static": "The BRO (1960) is under the Defence Ministry. The Atal Tunnel lies under Rohtang Pass (Himachal Pradesh); the Sela Tunnel serves Tawang (Arunachal Pradesh); Zoji La links Kashmir and Ladakh. Pakistan ceded the Shaksgam Valley to China in 1963, which India rejects. Daulat Beg Oldie is near the Karakoram Pass.",
+   "ask": "Prelims: match passes and tunnels to States; locate Shaksgam. Treat this as map work; no direct question appears in 2012-26. Mains GS-III: border infrastructure versus ecology.",
+   "hook": "Atal-Rohtang, Sela-Tawang, Zoji La-Ladakh."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "Ladakh: nominated members may tip the hill councils",
+   "news": "The Congress won 50 of 97 seats in Ladakh's hill councils. The Lieutenant-Governor then nominated 13 members to five councils, which first meet on December 28.",
+   "static": "The councils rest on the Ladakh Autonomous Hill Development Councils Act, 1997, not on the Sixth Schedule, which covers only Assam, Meghalaya, Tripura and Mizoram (Article 244(2)). Ladakh is a Union Territory without a legislature. A Chief Executive Councillor heads each council.",
+   "ask": "Prelims: the four Sixth Schedule States (2026 wrongly placed them in the Fifth); both Schedules protect Scheduled Tribes (2015). Mains GS-II: nomination versus the popular mandate, as in J&K.",
+   "hook": "Hill council by statute, not by Schedule."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "Record 154 private members' Bills in one sitting",
+   "news": "Lok Sabha MPs introduced 154 on December 24, beating 145 on December 3, 2021. One, by Naresh Mhaskey (Shiv Sena), would repeal the Places of Worship Act, 1991.",
+   "static": "A private member is any MP who is not a Minister. Only 14 such Bills have become law, the last in 1970. The 1991 Act freezes a place of worship's religious character as on August 15, 1947 and exempts Ayodhya. The Ayodhya judgment (M. Siddiq, 2019) tied the Act to secularism, a basic feature.",
+   "ask": "Prelims: a private member is not a 'nominated member', and such Bills have passed before (2017). Mains GS-II: why few succeed; secularism and the 1991 Act.",
+   "hook": "14 passed, none since 1970."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "NRC for Manipur: which cut-off year?",
+   "news": "The BJP promised a National Register of Citizens in Manipur. Its ally, the Naga People's Front, wants agreement on the cut-off first; the State Home Minister says 1951. The Census is deferred there. Assam's 2019 list left out over 19 lakh of 3.29 crore applicants.",
+   "static": "Section 14A of the Citizenship Act, 1955 and the 2003 Rules provide for a national register. The first NRC was made in 1951. Assam's cut-off is March 24, 1971, from the Assam Accord (1985) and Section 6A, which the Supreme Court upheld in 2024.",
+   "ask": "Prelims: a foreigner granted citizenship can lose it (2021); Aadhaar does not prove citizenship (2018). Mains GS-II: documents, due process and ethnic trust.",
+   "hook": "Assam 1971, Manipur wants 1951."
+  },
+  {
+   "sec": "Polity",
+   "pri": "High",
+   "title": "Odisha panel recommends a Uniform Civil Code",
+   "news": "The Odisha Law Commission (Justice Biswanath Rath) proposes compulsory registration of marriages and live-in relationships and equal inheritance, with tribal communities exempt.",
+   "static": "Article 44, a Directive Principle, asks the State to secure a uniform civil code; Article 37 makes it non-enforceable. Marriage and succession are in Entry 5 of the Concurrent List, so States can legislate. Uttarakhand passed a code in 2024; Goa follows a Portuguese-era civil code.",
+   "ask": "Prelims: the UCC is a Directive Principle but not a Gandhian one (2012). Mains GS-I and II: uniformity versus diversity.",
+   "hook": "44 asks, 37 says no court can force it."
+  },
+  {
+   "sec": "S&T",
+   "pri": "High",
+   "title": "LLMjacking: stealing access to AI models",
+   "news": "Hackers steal API keys or cloud logins and run AI at the victim's cost. One Mumbai firm's monthly bill reportedly rose from ₹1 lakh to ₹3.15 crore.",
+   "static": "An API key is a digital password that lets one program use another. Infostealer malware harvests such secrets. Earlier 'cryptojacking' stole computing power to mine cryptocurrency. Hacking is punished under Sections 43 and 66 of the IT Act, 2000. The IndiaAI Mission funds shared computing and Indian models.",
+   "ask": "Prelims: what LLMs do and that their output is not unbiased (2026). Mains GS-III: new cyber threats; short-lived keys and spending limits as safeguards.",
+   "hook": "Cryptojacking mined coins, LLMjacking burns tokens."
+  },
+  {
+   "sec": "S&T",
+   "pri": "Med",
+   "title": "DRDO's underwater drone completes deep dives",
+   "news": "The High Endurance Autonomous Underwater Vehicle finished three days of trials in the Arabian Sea, finding targets and mapping the seabed with Indian sonar. NSTL, NPOL, CAIR, the Navy and Cochin Shipyard took part.",
+   "static": "An autonomous vehicle steers itself; a remotely operated one is controlled through a cable. Sonar uses sound because radio waves fade quickly in sea water. NSTL is in Visakhapatnam, NPOL in Kochi and CAIR in Bengaluru.",
+   "ask": "Prelims: do not confuse it with Matsya-6000, a crewed submersible for three under the Deep Ocean Mission of the Earth Sciences Ministry (2026). Mains GS-III: indigenous defence technology.",
+   "hook": "HEAUV has no crew, Matsya carries three."
+  }
+ ],
+ "quick": [
+  "Model Bilateral Investment Treaty: the Cabinet approved a new text replacing the 2015 one, with stronger protection and faster dispute resolution.",
+  "Article 142: the SC ordered the appointment of a Scheduled Caste woman as a Delhi district judge to do 'complete justice' (Article asked in 2019).",
+  "Meghalaya: at least eight died in an illegal rat-hole coal mine in East Jaintia Hills; the NGT banned rat-hole mining in 2014.",
+  "J&K: under Section 24 of the 2019 Act, members take oath before the L-G or his appointee; Congress wants the five nominees' oath held back.",
+  "The JPCs on simultaneous elections (129th Amendment Bill, 2024) and the Viksit Bharat Shiksha Adhishthan Bill may get time till the Budget Session's last day.",
+  "CAG on MGNREGA in Uttar Pradesh (2019-24), as cited by the Congress: only 2-7% of households seeking work got the full 100 days.",
+  "An Interpol Silver Notice traces criminal assets; a Red Notice seeks a person's arrest. India's NCB obtained a Silver Notice in a drug case.",
+  "The Public Accounts Committee (22 members: 15 Lok Sabha, 7 Rajya Sabha; size asked in 2013) wants an independent highway toll regulator like AERA for airports.",
+  "Lachit Borphukan, the Ahom general of the Battle of Saraighat (1671), now gives his name to the CRPF centre at Neemuch, Madhya Pradesh."
+ ],
+ "recall": [
+  {
+   "q": "What replaced the 16 km visa-free Free Movement Regime on the India-Myanmar border in 2024?",
+   "a": "A border pass limited to 10 km."
+  },
+  {
+   "q": "In which case, and when, did the Supreme Court issue seven directives on police reform?",
+   "a": "Prakash Singh v. Union of India, 2006."
+  },
+  {
+   "q": "A bank writes off a loan. Does the borrower still owe the money?",
+   "a": "Yes. A write-off is an accounting entry and recovery continues; a waiver cancels the debt."
+  },
+  {
+   "q": "What is the Brahmaputra called in Tibet, and in Arunachal Pradesh?",
+   "a": "Tsangpo in Tibet; Siang in Arunachal Pradesh."
+  },
+  {
+   "q": "Which case allowed a life sentence beyond 14 years without remission, in place of death?",
+   "a": "Swamy Shraddananda, 2008."
+  }
+ ]
+}
