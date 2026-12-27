@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-27",
+ "paper": "The Hindu, Delhi edition (Sunday)",
+ "takeaway": "Named things first: India's coral reef watch, the two semiconductor programmes, data exclusivity under TRIPS and rare earths from red mud. For Mains: exam integrity, tribal demands and the wars of 2026.",
+ "recall_from": "2026-12-24",
+ "prelims": [
+  {
+   "sec": "Environment",
+   "top": true,
+   "title": "Coral reefs and the El Niño watch",
+   "why": "Scientists and divers began India's first country-wide, systematic study of how El Niño affects coral reefs.",
+   "pts": [
+    "**23 organisations** follow one survey method at the **Gulf of Mannar, Gulf of Kutch, Malvan** (Maharashtra), **Goa, the Andamans and Lakshadweep**.",
+    "Corals cover **less than 1%** of the ocean but support about **a quarter of marine life**.",
+    "**Bleaching**: heat-stressed corals expel the algae living in them and turn white (background).",
+    "A **fifth global mass bleaching event** is forecast between December 2026 and May 2027.",
+    "In Indian waters, soft corals and giant clams show some bleaching; hard corals are so far protected by the Northeast monsoon.",
+    "Method: **photoquadrats**, photographs of one-metre squares of the seafloor taken before, during and after El Niño."
+   ]
+  },
+  {
+   "sec": "S&T",
+   "top": true,
+   "title": "Semiconductors: Semicon 1.0 and 2.0",
+   "why": "A year-end review: five chip units began commercial production in 2026.",
+   "pts": [
+    "**Semicon 1.0** (December 2021): ₹76,000 crore; supported **12 projects in six States**.",
+    "**Semicon 2.0** (July 2026): **₹1.275 lakh crore**; adds chip design, machinery, materials, research and talent.",
+    "Units now producing: **Micron, Kaynes, CG Semi, CDIL and Suchi Semicon**. They do **assembly, testing and packaging**, not wafer fabrication.",
+    "A new packaging plant needs **12-24 months** to win customer approval.",
+    "**Edge intelligence**: running AI on or near the device that produces the data, not only in distant data centres."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "top": true,
+   "title": "Data exclusivity and TRIPS",
+   "why": "Indian generic drug makers opposed a proposal to give clinical-trial data exclusivity.",
+   "pts": [
+    "**Data protection** keeps an innovator's trial data confidential. **Article 39.3 of TRIPS** requires this, and India already does it.",
+    "**Data exclusivity** goes further: for a fixed period the regulator cannot rely on that data to approve a **generic**, even if there is no patent.",
+    "It could delay cheaper medicines and weaken **compulsory licensing**, which lets others make a patented drug in specified situations.",
+    "**TRIPS** is the WTO's agreement on intellectual property.",
+    "**Out-of-pocket** spending is **42.7%** of India's health spending (National Health Accounts 2023-24).",
+    "The debate followed a consultation by the **DPIIT** on December 18."
+   ]
+  },
+  {
+   "sec": "S&T",
+   "top": true,
+   "title": "Rare earths from red mud",
+   "why": "Researchers designed a practical way to recover rare-earth elements from an industrial waste.",
+   "pts": [
+    "**Red mud** is the waste left when **alumina** is made from **bauxite** (the Bayer process).",
+    "Nearly **99%** of the rare earths in bauxite end up in red mud.",
+    "A three-step method (dilute acid, electrochemical reduction, alkaline roasting with acid leaching) recovered **over 70%**.",
+    "Rare earths are 17 elements used in magnets, electronics and clean-energy equipment (background)."
+   ]
+  },
+  {
+   "sec": "Environment",
+   "top": false,
+   "title": "India's earthworms",
+   "why": "A study found that most Indian earthworm species have no DNA record.",
+   "pts": [
+    "India has **497 known species**, about **8.4%** of the world's earthworm diversity; nearly **three-fourths are found only in India**.",
+    "DNA sequences exist for only **144** of them.",
+    "**DNA barcoding** identifies a species from a short DNA sequence, even from a young or damaged specimen.",
+    "The least-studied families live in the **Western Ghats, the eastern Himalaya and the Northeast**.",
+    "Earthworms keep soil fertile: their burrows let in air and water, and they break down organic matter."
+   ]
+  },
+  {
+   "sec": "Society",
+   "top": false,
+   "title": "Indian Sign Language in Census 2027",
+   "why": "The government said the Census will record Indian Sign Language as a distinct mother tongue.",
+   "pts": [
+    "Estimates of users range from about **60 lakh** (academic) to **1.8 crore** (National Association of the Deaf).",
+    "The **ISL Dictionary** (third edition) has **10,000 words**; other words are fingerspelt.",
+    "India's first school to teach sign language began in **1887** at Palayamkottai, Tamil Nadu.",
+    "Many schools for the deaf now teach bilingually: ISL in class, English for reading and writing."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "top": false,
+   "title": "High-speed rail and the Railways Act",
+   "why": "The Centre plans a Bill with separate safety rules for high-speed rail corridors.",
+   "pts": [
+    "The definition of **'railway'** will be widened to cover high-speed corridors and integrated transport systems.",
+    "The Centre may notify an authority or board to act as **'Commissioner'** for notified railways and public-private partnership projects.",
+    "Higher penalties under **Sec 145**: ₹2,000 for taking away items meant for passengers, ₹3,000 for damaging coach fittings.",
+    "The Commission of Railway Safety works under the **Civil Aviation Ministry**, not the Railway Ministry (background)."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "top": false,
+   "title": "Women's reservation: the numbers",
+   "why": "The Finance Minister spoke on the Nari Shakti Vandan Adhiniyam at a memorial lecture in Bhubaneswar.",
+   "pts": [
+    "Women in the Lok Sabha could rise from **74** (2024) to about **270**.",
+    "Women in State legislatures could rise from about **400** to about **2,000**.",
+    "In Odisha, over 57,000 women serve in panchayats (**54%**), but only 11 won Assembly seats in 2024.",
+    "The Act is the **106th Constitutional Amendment**; it reserves **one-third** of seats (background)."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "top": false,
+   "title": "SEBI's Additional Disclosure Framework (2023)",
+   "why": "An analysis of SEBI's decision to scrap it.",
+   "pts": [
+    "It made some foreign portfolio investors (FPIs) disclose every owner, down to natural persons.",
+    "It applied to FPIs with **over 50%** of their Indian equity in one corporate group, or Indian equity above **₹50,000 crore**.",
+    "It came after the Adani-Hindenburg controversy.",
+    "One FPI can hold at most **10%** of a listed company.",
+    "FPIs put a record **₹1.56 lakh crore** into Indian shares in November 2026."
+   ]
+  },
+  {
+   "sec": "Geography",
+   "top": false,
+   "title": "Places in the news",
+   "why": "Locations named in today's reports.",
+   "pts": [
+    "**Lake Chad basin** (Africa): Boko Haram killed 56 soldiers of **Chad**.",
+    "**Kerch Bridge**: links mainland Russia with **Crimea**; a target of Ukrainian strikes.",
+    "**Padma Bridge**: road link between Dhaka and southern Bangladesh.",
+    "**Tulail** valley (Bandipora, Kashmir) and **Drass** (Ladakh): deadly avalanches.",
+    "**East Jaintia Hills**, Meghalaya: illegal rat-hole coal mine blast at Thangsko.",
+    "**Middle Vaitarna** dam (Maharashtra): one of Mumbai's main sources of drinking water."
+   ]
+  }
+ ],
+ "mains": [
+  {
+   "gs": "GS-II",
+   "title": "Exam integrity: CLAT, NEET and the reform plan",
+   "why": "Petitions in at least five High Courts challenge the CLAT answer key; counselling is on hold.",
+   "kw": [
+    "paper leaks",
+    "question banks",
+    "computer-based testing",
+    "decentralised examinations",
+    "digital divide"
+   ],
+   "pts": [
+    "CLAT is the entrance test for **26 National Law Universities**; about one lakh candidates take it.",
+    "2026 also saw the NEET leak protests, the Education Minister's exit and the **Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026**.",
+    "A task force under **Nandan Nilekani** reports by January: large question banks, with the paper assembled by AI on the day of the test.",
+    "Risk: computer-based tests may disadvantage rural candidates."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "Tribal demands in Chhattisgarh",
+   "why": "An explainer on the Sarva Adivasi Samaj's 15-point charter; a State committee held its first meeting.",
+   "kw": [
+    "Fifth Schedule",
+    "PESA and Gram Sabha consent",
+    "50% ceiling on reservation",
+    "separate religious code",
+    "land alienation"
+   ],
+   "pts": [
+    "Key demands: 32% Scheduled Tribe quota, a separate Adivasi religious code in the Census, protection of tribal seats in delimitation, exemption from the Uniform Civil Code.",
+    "The 2012 roster (ST 32%, SC 12%, OBC 14% = **58%**) was struck down by the High Court in 2022; the Supreme Court gave interim relief on May 1, 2023.",
+    "The government now says 32% will apply in recruitment under that interim order, and set up a PESA task force chaired by the Chief Minister.",
+    "Dispute over land: sale of tribal land to non-tribals is barred, but leasing is allowed."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "The world in 2026: Iran and Ukraine",
+   "why": "A year-end review of the two wars.",
+   "kw": [
+    "energy security",
+    "chokepoints",
+    "economic blockade",
+    "strategic autonomy",
+    "war of attrition"
+   ],
+   "pts": [
+    "Iran: the US-Israel war began on **February 28**; a ceasefire mediated by **Pakistan** came on April 8; a June 17 understanding collapsed within weeks.",
+    "About **one-fifth** of the world's crude passed through the **Strait of Hormuz** before the war; Iran still controls passage.",
+    "Ukraine: nearly 500 strikes on targets more than 500 km inside Russia in 2026, more than in the previous four years together.",
+    "Russia wants a full settlement, not a ceasefire; Ukraine refuses to give up territory."
+   ]
+  }
+ ],
+ "quick": [
+  "**Veer Bal Diwas** is December 26, in memory of the four Sahibzadas, the sons of Guru Gobind Singh.",
+  "**NCPCR draft** groups children as below 13, 13-15 and 16-17; complaints about intimate or morphed images of children must be answered within two hours.",
+  "**Helicobacter pylori**: a stomach bacterium linked to gastric cancer; a blocking antibody points to a possible vaccine.",
+  "A check of 55 lakh research papers found over 1.28 lakh **citations to papers that do not exist**, blamed on AI writing tools.",
+  "**H-1B**: after the US imposed a $1 lakh fee on new visas, registrations by Indian IT firms fell by over 90%.",
+  "**Mission Basundhara 4.0**: Assam's land-records and land-rights programme, launched in Guwahati.",
+  "**South Korea** has begun building a nuclear-powered submarine and seeks fuel from the US.",
+  "Meghalaya: police filed the rat-hole mine case under the **Mines and Minerals (Development and Regulation) Act** and the Explosive Substances Act.",
+  "Bangladesh sent the Chief Prosecutor of its **International Crimes Tribunal** to Jessore ahead of Sheikh Hasina's planned return on December 28."
+ ],
+ "recall": [
+  {
+   "q": "What is the gharial's IUCN status, and which river is its main home?",
+   "a": "Critically Endangered; the Chambal."
+  },
+  {
+   "q": "What does tax buoyancy measure?",
+   "a": "Growth in tax revenue divided by growth in nominal GDP."
+  },
+  {
+   "q": "What does Press Note 3 of 2020 require?",
+   "a": "Prior government approval for investment from countries sharing a land border with India."
+  },
+  {
+   "q": "Which is the only one of the 10 PESA States without notified rules?",
+   "a": "Odisha."
+  },
+  {
+   "q": "What does NDVI show, and who declares a drought?",
+   "a": "The health of vegetation, from satellites; the State government declares drought."
+  }
+ ]
+}
