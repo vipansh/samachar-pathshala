@@ -1,155 +1,197 @@
 {
  "date": "2026-12-20",
  "paper": "The Hindu, Delhi edition (Sunday)",
- "takeaway": "Trade and global governance day: explainers on the India–EU and India–Canada deals and the G20's non-consensus Doral Declaration, along with an RBI rate hike, draft child-safety rules for social media and a wildlife nod for Mekedatu.",
+ "takeaway": "Named things first: the G20's Doral Declaration, the India-EU trade deal's terms, the repo rate and the MPC, the wildlife board's nod for Mekedatu and who regulates stem cells. For Mains: delimitation, wildlife conflict and dowry.",
  "recall_from": "2026-12-18",
  "prelims": [
   {
    "sec": "IR",
    "top": true,
-   "title": "G20 Miami: the Doral Declaration",
-   "why": "Only 19 of 21 members endorsed it: Brazil did not, and South Africa was not invited. It is the first G20 text since 2008 with no mention of climate change, and it names no war. It calls AI 'Super Intelligence' and stresses 'energy abundance' and each country's sovereign right to choose its energy mix.",
+   "title": "G20 Miami summit: the Doral Declaration",
+   "why": "The G20 summit under the US presidency ended without a consensus declaration.",
    "pts": [
-    "This was the 21st summit; its theme was 'Unleashing Prosperity, Delivering Real Results'.",
-    "The G20 has 19 countries plus the EU and the AU (which joined in New Delhi, 2023).",
-    "Coming presidencies: UK 2027, Korea 2028, Mexico 2029.",
-    "India proposed G20 DEEP (deregulation), FAIR (credit ratings) and FAST (remittances)."
+    "Named after the venue, Trump Doral in Florida. **Brazil did not endorse it**, and **South Africa was not invited**.",
+    "It is the first G20 declaration since 2008 with **no mention of climate change**. It names no war.",
+    "Focus: regulatory modernisation, **'energy abundance'**, innovation and trade; it mentions energy 39 times.",
+    "It calls for safe navigation in the **Strait of Hormuz**, the **Bab al-Mandeb** (Red Sea) and the **Black Sea**.",
+    "It calls AI 'Super Intelligence'.",
+    "The **New Delhi Leaders' Declaration (2023)** was adopted by consensus; the African Union joined the G20 there (background)."
    ]
   },
   {
    "sec": "Economy",
    "top": true,
-   "title": "Repo rate raised to 6%: RBI's tools",
-   "why": "The MPC voted 5–1 for a 50 basis point hike, with one external member preferring 25 bps. The Governor called for a 'firm and forceful' response to inflation.",
+   "title": "India-EU Free Trade Agreement: the main terms",
+   "why": "An explainer on the deal signed in Brussels.",
    "pts": [
-    "The MPC sits under Sec 45ZB of the RBI Act, 1934 (added in 2016).",
-    "It has 6 members: 3 from the RBI and 3 external members named by the government; the Governor has a casting vote.",
-    "The inflation target is 4% CPI, with a band of 2 to 6%.",
-    "The repo rate is what the RBI charges banks to borrow overnight."
+    "**20 chapters**, including digital trade and sanitary and phytosanitary measures. Investment protection is a separate, pending treaty.",
+    "**Cars**: India gives a quota starting at **1 lakh** petrol and diesel cars a year, with duties cut in phases.",
+    "**Wine**: India's duty falls over seven years to 30% (wine priced €2.5 to €10) and 20% (above €10).",
+    "**CBAM annex**: India gets most-favoured-nation treatment, so any relief the EU gives another country also goes to India.",
+    "India's **Carbon Credit Trading Scheme** is listed in the EU's draft CBAM framework, so carbon costs paid in India are adjusted.",
+    "The EU removes tariffs on nearly 96% of the tariff lines India exports in the **marine** sector."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "top": true,
+   "title": "Repo rate at 6% and the Monetary Policy Committee",
+   "why": "Minutes of the December 4-6 meeting show the Governor asking for a 'firm and forceful' response to inflation.",
+   "pts": [
+    "The MPC voted **5-1** for a **50 basis point** rise; one external member wanted 25 basis points.",
+    "The **repo rate** is the rate at which the RBI lends to banks; raising it makes loans costlier and cools inflation.",
+    "The MPC has **six members**: three from the RBI and three external; the Governor chairs it and has a casting vote (background).",
+    "Inflation target: **4%**, with a band of 2% to 6% (background)."
    ]
   },
   {
    "sec": "Environment",
    "top": true,
-   "title": "Mekedatu: the NBWL and the Cauvery",
-   "why": "The NBWL Standing Committee allowed 20 boreholes inside Cauvery Wildlife Sanctuary for Karnataka's reservoir survey, not for construction. Tamil Nadu objects.",
+   "title": "Mekedatu and the National Board for Wildlife",
+   "why": "The Board's Standing Committee cleared a survey for Karnataka's proposed reservoir on the Cauvery.",
    "pts": [
-    "The NBWL (Wildlife Protection Act, 1972, Sec 5A) is chaired by the PM; its Standing Committee is chaired by the Environment Minister.",
-    "The Cauvery tribunal ruled in 2007 and the SC revised its award in 2018; the Cauvery Water Management Authority manages sharing."
+    "The clearance (November 23) allows **20 boreholes** inside the **Cauvery Wildlife Sanctuary**. It is for a survey, not for construction.",
+    "Mekedatu is about 100 km from Bengaluru. Tamil Nadu, the lower riparian State, opposes the project.",
+    "The **National Board for Wildlife** is chaired by the Prime Minister; its **Standing Committee** by the Environment Minister (background).",
+    "Any project inside a sanctuary or national park needs the Standing Committee's nod (background)."
+   ]
+  },
+  {
+   "sec": "S&T",
+   "top": true,
+   "title": "Stem cell therapy: who regulates it",
+   "why": "An explainer on the Supreme Court's ruling against stem cell 'therapy' for autism.",
+   "pts": [
+    "The court (January 30): an unproven treatment **cannot be sold as a routine clinical service**; doing so outside an approved trial can be professional misconduct.",
+    "The **National Stem Cell Research Regulation Committee** (set up in March by the Department of Health Research) oversees research on minimally manipulated cells.",
+    "Cells that are **more than minimally manipulated** are treated as **new drugs** and need approval from the **CDSCO**.",
+    "The National Medical Commission's ethics board had also said stem cells should not be used to treat autism."
+   ]
+  },
+  {
+   "sec": "S&T",
+   "top": false,
+   "title": "Ocean glint and the search for habitable planets",
+   "why": "A study in Nature (December 16) used a NASA spacecraft's view of Earth from far away.",
+   "pts": [
+    "**Ocean glint**: water reflects light strongly when light strikes it at a shallow angle. Seeing it on a distant planet suggests an ocean.",
+    "**OSIRIS-APEX** observed Earth on its way to the asteroid **Apophis**.",
+    "As Earth appeared as a crescent, it grew brighter in **infrared** (1,500 nm and above).",
+    "Saturn's moon **Titan** shows the same effect.",
+    "NASA's planned **Habitable Worlds Observatory** will look for such signs on rocky exoplanets."
+   ]
+  },
+  {
+   "sec": "S&T",
+   "top": false,
+   "title": "SIM binding and post-quantum cryptography",
+   "why": "Two technology rules and deadlines reported in the paper.",
+   "pts": [
+    "**SIM binding** (Department of Telecommunications): from **January 1, 2027** a messaging app works only if the SIM of the registered number is in the phone.",
+    "It covers apps that identify users by mobile number, such as WhatsApp, Telegram and Signal.",
+    "**Post-quantum cryptography (PQC)**: encryption designed to resist attacks by quantum computers. Microsoft moved its PQC deadline from 2029 to the end of 2027."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "top": false,
+   "title": "Gold: Good Delivery norms",
+   "why": "Indian-refined gold worth about ₹23,690 crore (23,408 kg) has been delivered through the MCX.",
+   "pts": [
+    "**Good Delivery** norms let Indian refiners deliver gold bars that meet **BIS** standards (995 or 999 fineness) to settle futures contracts.",
+    "The **IFSCA** issued Good Delivery Guidelines in October 2026 (traceability, audits, disclosures).",
+    "The global benchmark is the **LBMA** (London bullion market) standard.",
+    "Indian households and temples hold an estimated **30,000-35,000 tonnes** of gold; recycling it can reduce imports."
    ]
   },
   {
    "sec": "Polity",
    "top": false,
    "title": "PESA (1996) and the Forest Rights Act (2006)",
-   "why": "The Opposition wants a debate on tribal 'jal, jungle, zameen' rights. Odisha, with 23% tribal population, has still not notified its PESA rules.",
+   "why": "The Opposition sought a debate on tribal rights as PESA turns 30 and the Forest Rights Act turns 20.",
    "pts": [
-    "PESA, 1996 extends the Panchayat provisions (Part IX) to Fifth Schedule areas under Art. 243M(4)(b), as recommended by the Bhuria Committee.",
-    "Ten States have such areas.",
-    "The Gram Sabha is central under both PESA and the Forest Rights Act, 2006, which recognises individual and community forest rights."
-   ]
-  },
-  {
-   "sec": "Economy",
-   "top": false,
-   "title": "India–EU FTA: who opens how much",
-   "why": "The EU will remove duties on 90.7% of India's exports (by trade value) on day one, and 93.6% eventually. India will remove them on 93.1% of EU exports, phased in. Cars come in under a quota of 1 lakh rising to 1.6 lakh. Under a CBAM annex, India gets any relief the EU gives another country.",
-   "pts": [
-    "The deal has 20 chapters but no investment chapter; a separate investment treaty and a Geographical Indications deal are being negotiated.",
-    "India kept dairy, cereals and other sensitive farm goods out.",
-    "It still needs ratification by the European Parliament and the Union Cabinet."
-   ]
-  },
-  {
-   "sec": "IR",
-   "top": false,
-   "title": "India–Canada CEPA",
-   "why": "Canada will scrap tariffs on 97.77% of tariff lines (99.64% of trade value). India gives preferential access on 84% of lines. The deal covers 111 services sectors and professional mobility, and Canada pledges $250 bn of investment over 15 years.",
-   "pts": [
-    "Talks began in 2010 and stalled after the June 2023 Nijjar killing.",
-    "They relaunched in November 2025, with Terms of Reference signed on March 2, 2026.",
-    "The trade target is $50 bn by 2030.",
-    "CEPA means Comprehensive Economic Partnership Agreement."
-   ]
-  },
-  {
-   "sec": "S&T",
-   "top": false,
-   "title": "Stem cell therapy: what is approved",
-   "why": "Offering it outside approved trials can be professional misconduct. Clinics must register on ABDM's Health Facility Registry the children treated before Jan 30.",
-   "pts": [
-    "Minimally manipulated cells are cleared by DHR's National Stem Cell Research Regulation Committee.",
-    "More-than-minimally manipulated cells count as new drugs and need CDSCO approval (New Drugs and Clinical Trials Rules, 2019).",
-    "Autism is a neurodevelopmental condition."
-   ]
-  },
-  {
-   "sec": "S&T",
-   "top": false,
-   "title": "Ocean glint: a sign of a habitable planet",
-   "why": "Seen from millions of km away, Earth got brighter in infrared (above 1,500 nm) as it showed as a crescent, partly from sunlight glinting off its oceans (Nature, Dec 16).",
-   "pts": [
-    "OSIRIS-REx returned samples from asteroid Bennu in 2023 and was extended as OSIRIS-APEX to asteroid Apophis (close approach in 2029).",
-    "NASA's planned Habitable Worlds Observatory will look for Earth-like exoplanets."
+    "**PESA**: the Panchayats (Extension to the Scheduled Areas) Act, **1996**. It gives Gram Sabhas in Fifth Schedule areas a say over land and resources.",
+    "**Odisha** has not notified its PESA rules; a draft has existed since 2023. Tribals are 23% of its population.",
+    "The **Forest Rights Act, 2006** recognises individual and community rights over forest land."
    ]
   },
   {
    "sec": "Polity",
    "top": false,
-   "title": "NCPCR: draft rules on social media and gaming",
-   "why": "Autoplay and algorithmic feeds would be off by default for users under 18. For under-16s, there would be no livestreaming, AI companions or loot boxes. Notifications would be muted 10 pm–7 am. Comments are open till Jan 20, 2027.",
+   "title": "NCPCR: draft guidelines on social media and gaming",
+   "why": "The child rights commission published draft guidelines; comments are open till January 20, 2027.",
    "pts": [
-    "The NCPCR is a statutory body under the CPCR Act, 2005 (Ministry of Women and Child Development).",
-    "The DPDP Act, 2023 requires verifiable parental consent for anyone under 18 and bans tracking and targeted ads aimed at children.",
-    "Helplines: Tele-MANAS 14416 and Childline 1098."
+    "For users **under 18**: auto-play, algorithmic feeds and recommendation engines switched off by default.",
+    "For children **under 16**: no infinite scrolling, livestreaming, video calls or AI chatbots.",
+    "Platforms must file a compliance report every year; foreign platforms serving Indian users are covered.",
+    "The **NCPCR** is a statutory body under a 2005 Act (background)."
    ]
   }
  ],
  "mains": [
   {
    "gs": "GS-II",
-   "title": "Delimitation: fallout of the new law",
-   "why": "The Constitution (132nd Amendment) Bill links seat redrawing with women's reservation. Its opponents say North-West India gains only 22 seats. RJD MPs who cross-voted are causing splits in the Bihar Congress alliance and the MVA.",
+   "title": "Delimitation and women's reservation: the politics",
+   "why": "Opposition parties say the delimitation law is being used to redraw seats for advantage.",
    "kw": [
     "one vote, one value",
     "federal balance",
-    "north–south divide",
-    "penalty for population control",
-    "Census base year"
+    "regional representation",
+    "women's reservation",
+    "independent Delimitation Commission"
    ],
    "pts": [
-    "Art. 82 (Lok Sabha) and Art. 170 (State Assemblies) require readjustment after each census.",
-    "The 42nd and 84th Amendments froze seat allocation on the 1971 census.",
-    "Under Art. 329(a), courts cannot question delimitation orders."
+    "Women get one-third of Lok Sabha and Assembly seats, possibly from the 2029 election, after delimitation.",
+    "A Congress leader said the north-western States and UTs together gain only 22 seats.",
+    "Three RJD MPs cross-voted on the Constitution (132nd Amendment) Bill; a 'soft whip' only asked MPs to be present."
    ]
   },
   {
    "gs": "GS-III",
-   "title": "Human–wildlife conflict: are rescue centres the answer?",
-   "why": "Tiger GFD-22 escaped from Vandalur. Experts argue for conserving whole landscapes rather than individual animals, citing Gir's 'lion committees' and Project Snow Leopard's predator-proof pens and insurance.",
+   "title": "Human-wildlife conflict: are rescue centres the answer?",
+   "why": "A tiger captured after killing two people in the Nilgiris escaped from the Vandalur rescue centre for nine days.",
    "kw": [
-    "conflict mitigation",
-    "carrying capacity",
-    "translocation",
-    "Central Zoo Authority",
+    "landscape-level conservation",
+    "wildlife corridors",
+    "animal welfare versus human safety",
+    "science-based decisions",
     "coexistence"
    ],
    "pts": [
-    "Under Sec 11 of the Wildlife Protection Act, the Chief Wildlife Warden may order a Schedule I animal killed if it is dangerous to human life.",
-    "The tigress T1 ('Avni') was shot in Yavatmal in 2018.",
-    "The Gir lion range now exceeds 30,000 sq km."
+    "Scientists: lifelong captivity of a wild-caught animal is cruel and does not help conservation.",
+    "Decisions on a conflict animal should rest with trained field authorities, not public sentiment.",
+    "Good practice: 'lion committees' around **Gir**, where the lion range now exceeds 30,000 sq km.",
+    "**Project Snow Leopard**: predator-proof enclosures and livestock insurance in all five range States."
+   ]
+  },
+  {
+   "gs": "GS-I",
+   "title": "Dowry among the educated",
+   "why": "A feature on how dowry demands are renamed as gifts, business funding or loan repayment.",
+   "kw": [
+    "patriarchy",
+    "Dowry Prohibition Act, 1961",
+    "implementation gap",
+    "economic independence of women",
+    "social sanction"
+   ],
+   "pts": [
+    "The Supreme Court has called dowry a 'cross-cultural evil' that hides as gifts and social expectations.",
+    "Laws: the Dowry Prohibition Act, 1961; the Bharatiya Nyaya Sanhita, 2023; the Protection of Women from Domestic Violence Act, 2005.",
+    "Suggestion from an activist: bring wedding spending and gifts under tax scrutiny."
    ]
   }
  ],
  "quick": [
-  "PRAHAAR is India's National Counter-Terrorism Policy and Strategy.",
-  "MCX delivered 23,408 kg of Indian-refined gold under its Good Delivery norms (BIS, 995/999 purity); IFSCA issued Good Delivery Guidelines in October.",
-  "VB-G RAM G gave 25 days of work on average against a 125-day guarantee, and 65% of wage payments are pending (NREGA Sangharsh Morcha).",
-  "Dowry is covered by the Dowry Prohibition Act, 1961, the BNS 2023 and the Domestic Violence Act, 2005.",
-  "Himalayan ibex (Capra sibirica) poached in Ladakh. Drought in North-West India pushed migratory birds (European Roller) further south to Kerala.",
-  "Microsoft brought its post-quantum cryptography deadline forward to 2027. DoT's SIM binding starts Jan 1, 2027.",
-  "Tree rings: higher CO2 raised leaf photosynthesis about 25% from 1901 to 2014. Nubian Levallois stone tools found in Oman.",
-  "Bangladesh is seeking Sheikh Hasina's extradition under the bilateral treaty."
+  "**Himalayan ibex** (Capra sibirica): a wild mountain goat living at 2,000-5,000 metres; poachers were arrested in Leh.",
+  "**Mine Developer and Operator (MDO)** model: Chinakuri was the first Coal India mine given to a private operator on revenue sharing.",
+  "**VB-G RAM G** has given 25 days of work on average against a 125-day guarantee, says the NREGA Sangharsh Morcha.",
+  "**Kharg Island** handles about 90% of Iran's oil exports; the US sanctioned two Indian firms over Iranian petrochemicals.",
+  "The UN Security Council extended its **peacekeeping mission in Congo** by a year.",
+  "**Nagarahole Tiger Reserve** and **Dubare Elephant Camp** are in Karnataka; Munnar (Kerala) recorded -2°C.",
+  "**Tree rings** from 140 species show leaf photosynthesis rose 25% between 1901 and 2014 as CO2 rose.",
+  "**Nubian Levallois** stone tools, a Nile Valley tradition, were found in Oman, tracing an early migration out of Africa.",
+  "Bangladesh wants India to extradite Sheikh Hasina under the bilateral extradition treaty."
  ],
  "recall": [
   {

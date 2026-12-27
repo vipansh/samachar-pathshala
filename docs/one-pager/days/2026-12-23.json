@@ -1,62 +1,119 @@
 {
  "date": "2026-12-23",
  "paper": "The Hindu, Delhi edition",
- "takeaway": "Security and Economy day: the India-Myanmar drug trade explained, why police reform stalls, reservoirs 22% below normal with El Niño peaking, bank write-offs at a five-year low, and the RBI's cyber-security rules after the Bank of Maharashtra fraud.",
+ "takeaway": "Named things first: the India-Myanmar border and drug route, write-offs versus waivers, El Niño and reservoir levels, the Siang project and the 'Ankur' trainer. For Mains: police reform, bank cyber security, coaching and sentencing.",
  "recall_from": "2026-12-20",
  "prelims": [
   {
    "sec": "IR",
    "top": true,
-   "title": "India–Myanmar border: Free Movement Regime, Kaladan, drug route",
-   "why": "Text & Context explainer: Myanmar's meth labs use precursors (pseudoephedrine, acetic anhydride) diverted from India; heroin and meth return via Mizoram's Zokhawthar crossing and Manipur. Mizoram seized ₹1,047 crore of drugs in 2025-26; UNODC says poppy area rose from 30,200 ha (2021) to 53,100 ha (2025).",
+   "title": "India-Myanmar border: Free Movement Regime, Kaladan and the drug route",
+   "why": "An explainer on the two-way drug trade across the border.",
    "pts": [
-    "Border 1,643 km.",
-    "The Free Movement Regime (16 km visa-free) was scrapped in February 2024 for a 10-km border pass; fencing approved at about ₹31,000 crore.",
-    "NCB and CDSCO have monitored acetic anhydride within 100 km of the border since 1986.",
-    "The Kaladan project links Sittwe port to Mizoram."
+    "Chemicals used to make drugs (**pseudoephedrine, acetic anhydride**) are diverted from India to Myanmar; **heroin and methamphetamine** come back.",
+    "Entry points: **Zokhawthar** crossing in **Mizoram**, and Manipur. Mizoram seized drugs worth ₹1,047 crore in 2025-26.",
+    "The UN Office on Drugs and Crime (**UNODC**) says Myanmar's poppy area rose from 30,200 hectares (2021) to 53,100 hectares (2025).",
+    "The India-Myanmar border is **1,643 km** long (background).",
+    "**Free Movement Regime**: visa-free travel up to 16 km was ended in 2024 and replaced by a border pass for 10 km (background).",
+    "The **Kaladan** project links **Sittwe** port in Myanmar to Mizoram (background)."
    ]
   },
   {
    "sec": "Economy",
    "top": true,
-   "title": "Bank write-offs versus waivers",
-   "why": "Banks wrote off ₹1.36 lakh crore in 2025-26 (peak ₹2.10 lakh crore in 2022-23) and recovered ₹54,200 crore from written-off loans, about 40% of the year's write-offs (19.5% in 2021-22). PSBs lead.",
+   "title": "Bank write-offs versus loan waivers",
+   "why": "The Finance Ministry told the Lok Sabha that write-offs fell to a five-year low in 2025-26.",
    "pts": [
-    "A write-off is an accounting entry under RBI norms: the loan leaves the balance sheet but recovery continues; a waiver cancels the liability.",
-    "NPAs are loans overdue 90 days.",
-    "Recovery tools: IBC (2016), SARFAESI Act (2002), Debt Recovery Tribunals (1993)."
+    "A **write-off** removes a bad loan from the bank's books under RBI rules, but **recovery continues**.",
+    "A **waiver** cancels the borrower's debt; nothing is recovered.",
+    "Write-offs: ₹1.69 lakh crore (2021-22) to **₹1.36 lakh crore** (2025-26), led by public sector banks. Private banks' write-offs are rising.",
+    "Recoveries from written-off loans rose from ₹32,909 crore to **₹54,200 crore**, about 40% of the year's write-offs.",
+    "A loan becomes a non-performing asset when it is overdue for **90 days** (background)."
+   ]
+  },
+  {
+   "sec": "Geography",
+   "top": true,
+   "title": "El Niño and the reservoir bulletin",
+   "why": "The UN weather agency said the current El Niño will peak in January and stay very strong for three months.",
+   "pts": [
+    "The **World Meteorological Organization (WMO)** calls it the strongest El Niño since records began in **1950**.",
+    "**El Niño** is the warming of the central and eastern Pacific; it usually weakens India's monsoon (background).",
+    "The **Central Water Commission** reports weekly on **178 reservoirs**; on December 10 they held 105.7 BCM against a normal 135.6 BCM.",
+    "124 reservoirs were below 75% full; southern States were about 50% below normal."
    ]
   },
   {
    "sec": "Environment",
    "top": true,
    "title": "Siang Upper Multipurpose Project",
-   "why": "A Central team told Adi groups in Arunachal that the Siang Upper Multipurpose Project's Pre-Feasibility Report is only an assessment, after consultations at Geku, Komkar, Riga and Riew.",
+   "why": "A Central team told Adi groups in Arunachal Pradesh that no decision has been taken on the dam.",
    "pts": [
-    "The Siang is the Brahmaputra's main stem in Arunachal (Tsangpo in Tibet).",
-    "The storage dam is meant to counter China's dam at the Great Bend (Medog).",
-    "India and China have only hydrological-data MoUs, no water treaty.",
-    "Gram Sabha consent is needed under the Forest Rights Act, 2006."
+    "The **pre-feasibility report** is only an assessment, the team said after consultations in Siang valley villages.",
+    "The **Siang** is the main stem of the Brahmaputra in Arunachal Pradesh; it is the **Tsangpo** in Tibet (background).",
+    "The storage dam is proposed as a buffer against China's dam at the **Great Bend** (background).",
+    "India and China share only hydrological data; there is **no water-sharing treaty** (background)."
    ]
   },
   {
-   "sec": "Geography",
+   "sec": "S&T",
    "top": false,
-   "title": "Reservoir levels: the CWC bulletin and El Niño",
-   "why": "The CWC's 178 reservoirs held 105.7 BCM on Dec 10 against a normal 135.6 BCM; 124 are below 75% full and southern States are about 50% below normal. The WMO says the strongest El Niño since 1950 will peak in January.",
+   "title": "HTT-40 'Ankur' basic trainer aircraft",
+   "why": "The Indian Air Force inducted the trainer at Tambaram Air Force Station.",
    "pts": [
-    "The Central Water Commission (Jal Shakti Ministry) issues weekly bulletins; its 178 reservoirs hold 257.81 BCM, about 72% of India's live storage.",
-    "El Niño is the warm phase of ENSO; the WMO (Geneva, 1950) is the UN weather agency."
+    "Built by **HAL**; a **basic trainer** with a glass cockpit and digital avionics.",
+    "More than **60%** of components are Indian; the engine is imported.",
+    "**70 aircraft** are on order; they will replace the **PC-7** trainers.",
+    "Cadet training on it is to start by January 2028."
    ]
   },
   {
    "sec": "Economy",
    "top": false,
-   "title": "SEBI: FPI disclosures and SME IPOs",
-   "why": "SEBI scrapped the extra disclosure framework for FPIs after two years of outflows. SME IPOs now go by post-issue market cap (up to ₹1,000 crore lists on the SME platform), with a ₹3 crore operating-profit test and 500 allottees.",
+   "title": "SEBI: rules for foreign portfolio investors and SME IPOs",
+   "why": "SEBI's board eased two sets of rules.",
    "pts": [
-    "SEBI is statutory under the SEBI Act, 1992; FPIs register under the FPI Regulations, 2019.",
-    "SME platforms: BSE SME and NSE Emerge."
+    "It scrapped the **additional disclosure framework** for foreign portfolio investors (FPIs), which was unique to India, after two years of outflows.",
+    "**SME IPOs**: the test is now market capitalisation after the issue. Up to **₹1,000 crore** must list on the SME platform; above ₹4,000 crore may choose.",
+    "Profit test: average operating profit of **₹3 crore** over three years, or 75% of the offer to qualified institutional buyers.",
+    "Minimum application ₹1 lakh (was ₹2 lakh); minimum allottees **500** (was 200).",
+    "A **DRHP** is the draft offer document a company files with SEBI before an IPO."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "top": false,
+   "title": "Crude oil: lower imports, higher bill",
+   "why": "Data from the Petroleum Planning and Analysis Cell (PPAC) for November.",
+   "pts": [
+    "India imported **19.6 million tonnes** of crude, 6.2% less than a year earlier, but paid **$15.4 billion**, 54% more.",
+    "**Net import bill** = imports of crude, products and LNG minus exports of petroleum products; it rose 50% to $13.8 billion.",
+    "**PPAC** is the data arm of the Petroleum Ministry.",
+    "The rupee closed at **₹92.40** a dollar; a weaker rupee makes oil and gas imports costlier."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "top": false,
+   "title": "Supplementary Demands and the Appropriation Bill",
+   "why": "The Lok Sabha passed the first Supplementary Demands for Grants for 2026-27 and the Appropriation (No. 4) Bill, 2026.",
+   "pts": [
+    "The demands cover **79 grants and four appropriations**: ₹1.57 lakh crore in all, of which **₹1,10,426 crore** is fresh cash.",
+    "The largest part, ₹41,746.44 crore, is for higher subsidies. Urea stays at **₹266 for a 45-kg bag**.",
+    "No money can be drawn from the Consolidated Fund without an **Appropriation Act**, Art. 114 (background).",
+    "Supplementary grants are covered by **Art. 115** (background)."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "top": false,
+   "title": "Film certification and Article 19(2)",
+   "why": "The film board muted a Scheduled Caste hero's name in a Tamil film; a second review restored it.",
+   "pts": [
+    "Art. 19(1)(a) guarantees free speech; Art. 19(2) lists the restrictions and Sec 5B of the Cinematograph Act, 1952 applies them to film.",
+    "None covers a person's 'dignity'.",
+    "Ambedkar (1948): constitutional morality 'has to be cultivated'.",
+    "The CBFC is a statutory body under the Act."
    ]
   }
  ],
@@ -113,24 +170,6 @@
   },
   {
    "gs": "GS-II",
-   "title": "Film certification and free speech",
-   "why": "The CBFC muted the Scheduled Caste hero's name 'Ambethkar' in the Tamil film Makkal Kaavalan; the editorial says no provision allows it, and a second review cleared the name.",
-   "kw": [
-    "Art. 19(1)(a)",
-    "reasonable restrictions, Art. 19(2)",
-    "constitutional morality",
-    "prior restraint",
-    "Cinematograph Act, 1952"
-   ],
-   "pts": [
-    "Art. 19(1)(a) guarantees free speech; Art. 19(2) lists the restrictions and Sec 5B of the Cinematograph Act, 1952 applies them to film.",
-    "None covers a person's 'dignity'.",
-    "Ambedkar (1948): constitutional morality 'has to be cultivated'.",
-    "The CBFC is a statutory body under the Act."
-   ]
-  },
-  {
-   "gs": "GS-II",
    "title": "Sentencing and public outrage",
    "why": "The Bombay HC commuted the death sentences in the 2016 Kopardi rape-murder to 30 years without remission, saying sentencing cannot be guided by public outrage.",
    "kw": [
@@ -148,15 +187,15 @@
   }
  ],
  "quick": [
-  "Mekedatu: Karnataka CM says the balancing reservoir also helps Tamil Nadu and promises its 177 tmcft share; TN all-party meeting on Dec 28.",
-  "IAF inducted the HAL-built HTT-40 'Ankur' basic trainer (60% indigenous, 70 ordered) at Tambaram, replacing the PC-7.",
-  "Singur: JSW proposes a ₹45,000 crore EV plant on land the SC returned to farmers in 2016 (997 acres taken for the Tata Nano, 2006).",
-  "Rajya Sabha passed the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, protecting unauthorised colonies for four years from Jan 1, 2027.",
-  "Rupee ₹92.40 a dollar (₹86.58 in Jan 2025); urea held at ₹266 a bag; LS passed ₹1.1 lakh crore supplementary grants.",
-  "JPC on the Foreign Contribution (Regulation) Amendment Bill, 2026 (31 members, chair Sanjay Jaiswal) gets time till the Budget Session.",
-  "Azim Premji wins the Indira Gandhi Prize for Peace, Disarmament and Development 2026; 153 KCP cadres surrendered in Manipur.",
-  "Israel's new PM Gadi Eisenkot met Trump on Dec 22 and set up a State Commission of Inquiry into October 7; Ukraine claims the first strike with its own FP-7 ballistic missile.",
-  "Petroleum excise ₹3.33 lakh crore in 2025-26; Andhra Pradesh's final SIR roll has 3.78 crore voters."
+  "**Delhi Declaration** on 'Religious Harmony and Peaceful Coexistence': issued by the Vivekananda International Foundation and the **Muslim World League** of Saudi Arabia.",
+  "**Indira Gandhi Prize** for Peace, Disarmament and Development 2026: **Azim Premji**; the jury was chaired by Shivshankar Menon.",
+  "**JPC on the Foreign Contribution (Regulation) Amendment Bill, 2026**: 31 members from both Houses; time extended to the Budget Session.",
+  "**Singur**: JSW proposes a ₹45,000-crore EV hub; in 2016 the Supreme Court had set aside the 2006 acquisition of 997 acres for the Tata Nano plant.",
+  "**IMD** websites, including mausam.gov.in, were down for about a week after a cyberattack; data collection was not affected.",
+  "Manipur: 153 cadres of three factions of the banned **Kangleipak Communist Party** surrendered.",
+  "Two tankers with Indian crew were hit near **Basra** (Iraq) and in the **Strait of Hormuz**; the ships flew San Marino and Marshall Islands flags.",
+  "Ukraine claimed the first strike with its own **FP-7** ballistic missile; a blast at Serbia's **Prva Iskra** explosives plant killed 20.",
+  "Parliament will debate tribal rights: Lok Sabha on December 28, Rajya Sabha on December 29."
  ],
  "recall": [
   {

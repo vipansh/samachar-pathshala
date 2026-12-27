@@ -1,107 +1,130 @@
 {
  "date": "2026-12-24",
  "paper": "The Hindu, Kolkata edition",
- "takeaway": "Polity and Economy day: a House panel on PESA (Odisha the only State without rules), the ECI's rules on AI in campaigns, the NCAHP Act for allied health workers, the fiscal arithmetic before Budget 2027, OCI rights narrowed by order, and the gharial count.",
+ "takeaway": "Named things first: the gharial, what an OCI card allows, the fiscal terms behind the Budget, Press Note 3 and a satellite for night-time farm fires. For Mains: AI in elections and judicial independence.",
  "recall_from": "2026-12-21",
  "prelims": [
   {
    "sec": "Environment",
    "top": true,
    "title": "Gharial",
-   "why": "A Wildlife Institute of India survey (May 24-June 27) found 510 gharial nests at 69 sites along four rivers in four States, with 9,449 hatchlings.",
+   "why": "A Wildlife Institute of India survey counted 510 gharial nests at 69 sites along four rivers in four States.",
    "pts": [
-    "Gharial (Gavialis gangeticus): fish-eating crocodilian endemic to the subcontinent; Critically Endangered (IUCN), Schedule I, CITES Appendix I.",
-    "Strongholds: Chambal (National Chambal Sanctuary), Girwa (Katerniaghat), Son, Gandak; reintroduced in the Beas.",
-    "WII is in Dehradun.",
-    "Other Indian crocodilians: mugger and saltwater (Bhitarkanika)."
+    "**Gharial** (Gavialis gangeticus): a fish-eating crocodilian with a long, thin snout, found only in the Indian subcontinent.",
+    "Status: **Critically Endangered** (IUCN); Schedule I of the Wildlife Protection Act (background).",
+    "Main home: the **Chambal** river (National Chambal Sanctuary); also the Girwa, Son and Gandak (background).",
+    "The survey (May 24 to June 27) recorded **9,449 hatchlings**.",
+    "India's three crocodilians: gharial, mugger and saltwater crocodile (background)."
    ]
   },
   {
    "sec": "Polity",
    "top": true,
-   "title": "Overseas Citizen of India (OCI)",
-   "why": "The Bureau of Immigration warned that foreigners, including OCI cardholders, who join protests or unlawful assemblies (Sec 189, BNS) or 'activities prejudicial to the State' can be refused entry or stay, under the Immigration and Foreigners (Second Amendment) Order, 2026, in force from Dec 21.",
+   "title": "Overseas Citizen of India (OCI): what is allowed",
+   "why": "The Bureau of Immigration warned foreigners and OCI cardholders against joining protests.",
    "pts": [
-    "OCI came by the Citizenship (Amendment) Act, 2005 (Sec 7A-7D of the 1955 Act); Sec 7B rights are set by notification: lifelong multiple-entry visa, parity with NRIs in economic and educational fields, no vote, no public office, no farmland.",
-    "The Immigration and Foreigners Act, 2025 replaced the Foreigners Act, 1946.",
-    "The BOI sits under the Intelligence Bureau."
+    "The **Immigration and Foreigners (Second Amendment) Order, 2026** took effect on December 21.",
+    "Foreigners, including OCI cardholders, must not join unlawful assemblies (**Sec 189, BNS**) or activities against the interests of the State; entry or stay can be refused.",
+    "OCI cardholders may do only what **Sec 7B of the Citizenship Act, 1955** allows.",
+    "An OCI card is a lifelong visa, **not citizenship**: no vote, no public office, no farmland (background)."
    ]
   },
   {
    "sec": "Economy",
    "top": true,
    "title": "Fiscal terms: buoyancy, deflator, ICOR, FRBM",
-   "why": "Rangarajan and Srivastava: real GDP 7.9% in H1 2026-27 (RBI: 7.5% for the year), nominal 12.3-12.5%; gross tax buoyancy only 0.5 in H1 (excise down 21%). On the new 2022-23 base, nominal GDP is ₹388.5 lakh crore, so the 4.3% deficit target means ₹16.8 lakh crore. Debt-to-GDP 55.3% (2026-27), 53.6% (2027-28).",
+   "why": "An article on the numbers before Budget 2027-28.",
    "pts": [
-    "Tax buoyancy = tax growth / nominal GDP growth.",
-    "Implicit price deflator = nominal / real GDP.",
-    "GFCF is investment; ICOR is investment per unit of growth (4.4 here).",
-    "FRBM Act, 2003: 3% deficit, 60% general-government debt (40% Centre).",
-    "The GST compensation cess ended in September 2025."
+    "**Tax buoyancy** = growth in tax revenue ÷ growth in nominal GDP. It was only 0.5 in the first half of 2026-27.",
+    "**Fiscal deficit** target: 4.3% of GDP, about ₹16.8 lakh crore on the new 2022-23 base (nominal GDP ₹388.5 lakh crore).",
+    "**Debt-to-GDP**: 55.3% in 2026-27, 53.6% in 2027-28.",
+    "**Implicit price deflator** = nominal GDP ÷ real GDP (background).",
+    "**ICOR**: investment needed for one more unit of output; lower is better (background).",
+    "Real GDP grew 7.9% in the first half; the RBI expects 7.5% for the year."
    ]
   },
   {
    "sec": "Economy",
    "top": true,
    "title": "Press Note 3: FDI from land-border countries",
-   "why": "The revised SOP (Dec 18) drops some beneficial-ownership and management-control disclosures for FDI routed through overseas entities with minority ownership from land-border countries such as China, where the investment already qualifies for exemption.",
+   "why": "The government eased disclosure rules in a revised procedure dated December 18.",
    "pts": [
-    "Press Note 3 (April 2020) put all FDI from land-border countries (China, Pakistan, Bangladesh, Nepal, Bhutan, Myanmar, Afghanistan) on the government route.",
-    "DPIIT runs FDI policy; FEMA, 1999 governs the flows.",
-    "Caps: private banks 74%, PSBs 20% (49% proposed)."
+    "**Press Note 3 (2020)**: investment from countries sharing a **land border** with India needs prior government approval (background).",
+    "The change: fewer disclosures on beneficial ownership and management control for FDI routed through overseas entities with only **minority** ownership from such countries.",
+    "It applies only where the investment already qualifies for exemption from prior approval.",
+    "Land-border countries include China, Pakistan, Bangladesh, Nepal, Bhutan, Myanmar and Afghanistan (background)."
+   ]
+  },
+  {
+   "sec": "S&T",
+   "top": true,
+   "title": "Stubble burning: a satellite for night-time fires",
+   "why": "A Rajya Sabha Standing Committee asked ISRO to build a dedicated satellite to watch farm fires round the clock.",
+   "pts": [
+    "Reason: farmers burn stubble in small patches or **after dark** to avoid satellite detection.",
+    "The committee also wants alerts linked to **digital land records**, and local networks to support the 'Parali Protection Force'.",
+    "It wants **Continuous Emission Monitoring Systems** in all thermal power plants and industries.",
+    "The **Graded Response Action Plan** applies in Delhi-NCR on days of poor air quality.",
+    "A study estimated that half to two-thirds of Punjab's paddy area may have been burnt this year."
    ]
   },
   {
    "sec": "S&T",
    "top": false,
-   "title": "NCAHP Act, 2021 (allied health professions)",
-   "why": "Explainer on the National Commission for Allied and Healthcare Professions Act, 2021 (assent March 28, in force May 25, 2021): 56 professions in 10 categories, with State councils. The Registration Regulations, 2026 (Aug 31) create Central and State registers with unique IDs; draft provisional rules (Nov 3) cover existing practitioners under Sec 38.",
+   "title": "NCAHP Act, 2021: allied health professions",
+   "why": "An explainer on the law that regulates lab technologists, radiographers, physiotherapists, optometrists and others.",
    "pts": [
-    "Allied professionals: lab technologists, radiographers, physiotherapists, optometrists.",
-    "Art. 47 (DPSP) makes public health a primary duty; Paschim Banga Khet Mazdoor Samity (1996) read timely medical care into Art. 21.",
-    "Sister commissions: NMC (2019), NCISM and NCH (2020), Nursing and Midwifery Commission (2023)."
+    "**National Commission for Allied and Healthcare Professions Act, 2021**: covers **56 professions** in 10 categories, with State councils.",
+    "The **Registration Regulations, 2026** create Central and State registers with a unique ID for each professional.",
+    "**Art. 47** (a Directive Principle) makes public health a primary duty of the State (background).",
+    "Sister regulators: the National Medical Commission (2019) and the commissions for Indian medicine and homoeopathy (2020) (background)."
    ]
   },
   {
    "sec": "Polity",
    "top": false,
-   "title": "PESA, 1996: Gram Sabha powers",
-   "why": "The Standing Committee on Rural Development and Panchayati Raj (chair Saptagiri Ulaka) says land being a State subject does not stop the Union from a 'coordinating and advisory role'. Odisha is the only one of the 10 PESA States without notified rules (draft since 2023); it wants Gram Sabha consent enforced for land acquisition.",
+   "title": "PESA, 1996: the House panel's view",
+   "why": "The Standing Committee on Rural Development and Panchayati Raj tabled its report on the law.",
    "pts": [
-    "PESA, 1996 extends Part IX to Fifth Schedule areas under Art. 243M(4)(b) (Bhuria Committee).",
-    "The Gram Sabha must be consulted on land acquisition, minor minerals, minor forest produce, liquor and money-lending (PYQ 2012).",
-    "Nodal ministry: Panchayati Raj; the Forest Rights Act, 2006 is under Tribal Affairs (PYQ 2021)."
+    "The panel: land being a **State subject** does not stop the Union from a 'coordinating and advisory role'.",
+    "**Odisha** is the only one of the **10 PESA States** that has not notified rules; its draft dates from 2023.",
+    "It wants **Gram Sabha consent** enforced for all land acquisition in tribal areas, and a third-party evaluation.",
+    "PESA applies to **Fifth Schedule** areas; the nodal ministry is Panchayati Raj."
    ]
   },
   {
    "sec": "Society",
    "top": false,
    "title": "Manual scavenging law and NAMASTE",
-   "why": "In the Rajya Sabha, Minister Ramdas Athawale said 1,429 people have died in sewers and septic tanks since 1993 (70 in 2023, 59 in 2024, 51 in 2025); compensation was paid in 1,259 cases.",
+   "why": "The government told the Rajya Sabha that 1,429 people have died in sewers and septic tanks since 1993.",
    "pts": [
-    "The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 bans hazardous cleaning; compensation ₹10 lakh (Safai Karamchari Andolan, 2014), raised to ₹30 lakh by the SC in 2023.",
-    "NAMASTE (2023) funds mechanised cleaning; the National Commission for Safai Karamcharis dates from a 1993 Act."
+    "Deaths: 70 in 2023, 59 in 2024, 51 in 2025; compensation was paid in 1,259 cases.",
+    "The **Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013** bans hazardous cleaning (background).",
+    "**NAMASTE** funds machines and safety gear for sanitation workers (background).",
+    "The Supreme Court raised compensation for a sewer death to **₹30 lakh** in 2023 (background)."
    ]
   },
   {
    "sec": "Geography",
    "top": false,
-   "title": "Declaring a drought: NDVI and the Manual",
-   "why": "After a Northeast monsoon deficit, TN declared 24 districts drought-hit and released ₹1,000 crore, using the Union Manual for Drought Management's indices.",
+   "title": "Declaring a drought",
+   "why": "Tamil Nadu declared 24 of its 38 districts drought-hit after a weak Northeast monsoon and released ₹1,000 crore.",
    "pts": [
-    "The Manual (2016, revised 2020) uses rainfall deviation, dry spells, NDVI and NDWI (satellite vegetation and water indices), soil moisture and hydrology; States declare drought, relief comes from SDRF/NDRF.",
-    "TN gets about 48% of its rain from the Northeast monsoon."
+    "**States** declare drought, using the Union's **Manual for Drought Management**.",
+    "Indicators: rainfall deviation, dry spells, **NDVI** (satellite index of vegetation health), **NDWI** (water in vegetation), soil moisture.",
+    "Tamil Nadu gets about half its yearly rain from the **Northeast monsoon** (background)."
    ]
   },
   {
    "sec": "S&T",
    "top": false,
-   "title": "Anti-doping law: NADA and WADA",
-   "why": "The Rajya Sabha passed the National Anti-Doping (Amendment) Bill: administering, trafficking or prescribing banned substances to athletes becomes a crime; searches allowed; aligned with WADA ahead of the 2036 Olympics bid.",
+   "title": "Anti-doping law",
+   "why": "The Rajya Sabha passed the National Anti-Doping (Amendment) Bill.",
    "pts": [
-    "The National Anti-Doping Act, 2022 made NADA statutory with an Appeal Panel; the National Dope Testing Laboratory (Delhi) is WADA-accredited.",
-    "WADA (1999, Montreal) runs the World Anti-Doping Code; India ratified the UNESCO Convention against Doping (2005).",
-    "The National Sports Governance Act, 2025 set up a National Sports Tribunal."
+    "It makes it a **crime** to give, sell, traffic or prescribe a banned substance to an athlete, and allows searches.",
+    "The **National Anti-Doping Act, 2022** gave **NADA** statutory status (background).",
+    "**WADA**, the world body, is based in Montreal (background).",
+    "India is bidding for the **2036 Olympics**."
    ]
   }
  ],
@@ -142,15 +165,15 @@
   }
  ],
  "quick": [
-  "GST Bills (FM in LS): no arrest powers for GST officers, prosecution threshold ₹5 crore, no notices under ₹10,000; IGST change from Jan 1, 2027 (the FM said April 1 the next day).",
-  "Three science academies: NASI (Allahabad, 1930, Saha), IASc (Bengaluru, 1934, Raman), INSA (1935 as NISI, Delhi since 1947, Bhatnagar).",
-  "PM Surya Ghar: 75 lakh households, ₹39,522 crore subsidy; coal stocks at plants 25.1 MT, 56 plants below 25% of the norm (CEA).",
-  "Bird flu (H5N1) at Jagdalpur: 1-km infected zone, 10-km surveillance zone; tested at NIHSAD, Bhopal.",
-  "JPC on the Constitution (130th Amendment) Bill, 2025 (removal of a PM, CM or Minister jailed 30 days) gets time till the Budget Session.",
-  "Bargi Diversion Project: Narmada water to MP's Vindhya region through a 12-km tunnel; 1.85 lakh ha.",
-  "Apple growers (HP, J&K, Uttarakhand grow 98% of India's apples; Kashmir 70%) fear the India-US deal: 25% quota duty and ₹50/kg MIP against 50% and ₹80 now.",
-  "Australia's under-16 social-media ban (Online Safety Amendment Act, 2024) cut online bullying from 16.2% to 11.7%; NCPCR issued Indian guidelines.",
-  "Sahara refunds ₹10,700 crore to 48 lakh depositors (CRCS portal); Kenya Ebola-free after 42 days; Pakistan strikes Paktika (Operation Ghazab lil-Haq)."
+  "**GST Bills**: GST officers lose the power of arrest; prosecution only above ₹5 crore; no notice below ₹10,000.",
+  "**Constitution (130th Amendment) Bill, 2025**: removal of a PM, CM or Minister held in custody for 30 days on a serious charge; its JPC got time till the 2027 Budget Session.",
+  "**Nutrient Based Subsidy** for phosphatic and potassic fertilizers rose from ₹37,952 crore (Rabi 2025-26) to ₹62,370 crore (Rabi 2026-27).",
+  "**Television Ratings Policy, 2026**: no ratings agency has registered under it yet.",
+  "**Coal stocks**: 56 thermal plants are 'critical', meaning below 25% of the required stock (Central Electricity Authority).",
+  "**ONGC** found oil in Assam and gas in Tripura, in the **Assam-Arakan Basin**.",
+  "**Kaan**: Turkey's fifth-generation fighter jet; Saudi Arabia is discussing joint production.",
+  "**Kenya** was declared Ebola-free after 42 days without a new case; Pakistan struck **Paktika** province in Afghanistan.",
+  "About 20% of world oil trade passes through the **Strait of Hormuz**; India imports almost 90% of its crude."
  ],
  "recall": [
   {
