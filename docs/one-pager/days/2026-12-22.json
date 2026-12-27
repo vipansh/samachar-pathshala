@@ -1,116 +1,150 @@
 {
  "date": "2026-12-22",
  "paper": "The Hindu, Cuttack edition",
- "takeaway": "Environment and Economy day: rights of Nature reach India's mountains, the Aravalli '100-metre' definition is thrown out, GST Bills drop arrest powers, and the UN gets an interim Secretary-General.",
+ "takeaway": "Environment and Economy day: the Aravalli's '100-metre' definition, the Green Credit Programme, rights of Nature, coal gasification and the core industries index. For Mains: agriculture's place in the Lists, tribal demands and judicial appointments.",
  "recall_from": "2026-12-19",
  "prelims": [
   {
    "sec": "Environment",
    "top": true,
    "title": "Aravalli: the '100-metre' definition",
-   "why": "An SC-appointed committee mapped 14,992 landforms in five States and a UT; 94.4% failed the rule that a hill must rise 100 m from its base. It wants a permanent statutory body for the Aravalli and an integrated plan by ICFRE.",
+   "why": "A Supreme Court-appointed committee found the height-based definition leaves most of the range unprotected.",
    "pts": [
-    "The Aravalli, about 2 billion years old, is among the oldest fold mountains, running from Gujarat through Rajasthan and Haryana to Delhi.",
-    "ICFRE (Dehradun) is an autonomous body under the Environment Ministry."
+    "The committee mapped **14,992 landforms** in five States and a Union Territory; **94.4%** fail the test.",
+    "The test: a hill counts only if its top is at least **100 metres** above the lowest contour around its base. Height above sea level does not matter.",
+    "Land between two such hills counts only if they are within **500 metres** of each other.",
+    "The committee says the Aravalli also includes **foothills, valleys, catchments, aquifers and wildlife corridors**.",
+    "It wants a **permanent statutory body** for the Aravalli and a management plan by **ICFRE**, an autonomous body of the Environment Ministry.",
+    "The Aravalli is among the oldest mountain systems on Earth, about two billion years old."
    ]
   },
   {
    "sec": "Environment",
    "top": true,
    "title": "Green Credit Programme",
-   "why": "Of 8,555 hectares of degraded forest land offered by seven States, only 110 ha have been chosen by companies, the Environment Ministry told the Lok Sabha.",
+   "why": "The Environment Ministry told the Lok Sabha that companies have taken up only about 1% of the land offered.",
    "pts": [
-    "The GCP (October 2023, under the Environment (Protection) Act, 1986) gives tradeable 'green credits' for restoration; ICFRE administers it.",
-    "Critics fear monocultures and diversion of forest land.",
-    "It is separate from the carbon market (CCTS)."
+    "Announced by the Environment Ministry in **October 2023**; a **market-based** scheme that rewards restoration work with tradeable 'green credits'.",
+    "Seven States identified **8,555.44 hectares** of degraded forest land; 2,806.88 ha were approved; only **110.15 ha** were selected.",
+    "Telangana offered the most land (3,897.65 ha) but none was selected. Rajasthan has the most selected (56.15 ha).",
+    "Concerns: how a credit is defined, **monoculture** plantations, and indirect diversion of forest land."
    ]
   },
   {
-   "sec": "Economy",
+   "sec": "Environment",
    "top": true,
-   "title": "Index of Core Industries",
-   "why": "The Index of Core Industries slowed in November from 11.6% in October as the base effect faded. Natural gas has contracted for 29 months; fertilisers fell 20.4%; cement shrank for the first time since August 2024.",
+   "title": "Rights of Nature: the Wayanad Declaration",
+   "why": "India's first Mountain Ecology Congress, at Kalpetta in Wayanad (December 10-12), asked that mountain ranges be treated as legal entities.",
    "pts": [
-    "The ICI is released monthly by the Commerce Ministry and covers nine sectors in the new series (24 Dec editorial); the long-standing eight are coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity.",
-    "Core industries carry about 40% of the weight of the IIP, which the NSO publishes."
+    "Local self-government bodies would act as the mountains' guardians.",
+    "**Ecuador** was the first country to put rights of Nature in its Constitution (**2008**), from the Andean idea of **Pachamama** (Mother Earth). **Bolivia** passed a law in 2010.",
+    "**New Zealand**: Te Urewera forest (2014) and the **Whanganui river** (2017) are legal persons.",
+    "Also: Colombia's **Atrato** river (2016), all rivers of Bangladesh (2019), Spain's **Mar Menor** lagoon (2022).",
+    "The **Uttarakhand High Court** declared the Ganga and Yamuna living entities in 2017; the Supreme Court stayed it.",
+    "Constitution: **Art. 48A** (State to protect the environment) and **Art. 51A(g)** (citizen's duty)."
    ]
   },
   {
    "sec": "Economy",
    "top": true,
    "title": "Coal gasification",
-   "why": "Four projects were approved under the ₹37,500-crore coal gasification package (approved May 2026); a third application round closes on January 11, 2027.",
+   "why": "Four projects were approved under the ₹37,500-crore coal gasification package (approved May 2026); the third application round closes on January 11, 2027.",
    "pts": [
-    "Gasification turns coal into **syngas** (synthesis gas), not into electricity directly.",
+    "Gasification turns coal into **syngas** (synthesis gas).",
     "Syngas is processed into **methanol, ammonium nitrate, synthetic natural gas and fertilizers**.",
     "Target: gasify **100 million tonnes** of coal a year by **2030**.",
     "An earlier ₹8,500-crore scheme approved 10 projects with ₹6,712.11 crore of support.",
-    "Syngas is mainly carbon monoxide and hydrogen (background, not from the paper)."
-   ]
-  },
-  {
-   "sec": "Environment",
-   "top": false,
-   "title": "Rights of Nature: the Wayanad Declaration",
-   "why": "The first Mountain Ecology Congress (Kalpetta, Dec 10-12) proposed that mountain ranges be legal entities, with local self-governments as guardians.",
-   "pts": [
-    "Ecuador put rights of Nature in its Constitution in 2008 (Pachamama); Bolivia followed in 2010.",
-    "New Zealand's Te Urewera (2014) and Whanganui river (2017), Colombia's Atrato river (2016), Bangladesh's rivers (2019) and Spain's Mar Menor (2022) followed.",
-    "The Uttarakhand HC called the Ganga and Yamuna living entities in 2017; the SC stayed it.",
-    "Art. 48A and 51A(g) cover the environment."
-   ]
-  },
-  {
-   "sec": "IR",
-   "top": false,
-   "title": "UN: an interim Secretary-General",
-   "why": "After 11 failed straw polls, the Security Council recommended Catherine Pollard as interim SG for two months from Jan 1, 2027. The US and Russia reportedly 'discouraged' Costa Rica's Rebeca Grynspan.",
-   "pts": [
-    "A candidate needs at least 9 'encourage' votes and no 'discourage' from a P5 member.",
-    "Art. 97: the General Assembly appoints on the Council's recommendation.",
-    "India will seek a two-year non-permanent seat (2028-29) in the June 2027 election."
+    "Syngas is mainly carbon monoxide and hydrogen (background)."
    ]
   },
   {
    "sec": "Economy",
-   "top": false,
-   "title": "GST Amendment Bills, 2026",
-   "why": "The CGST, IGST and UTGST (Amendment) Bills, 2026, introduced as money Bills, carry out the 57th GST Council's decisions: no arrest powers for GST officers, prosecution only above ₹5 crore, no notices below ₹10,000.",
+   "top": true,
+   "title": "Index of Core Industries",
+   "why": "Core sector growth fell to a six-month low of 4.55% in November, from a series high of 11.6% in October.",
    "pts": [
-    "The GST Council sits under Art. 279A (101st Amendment, 2016): the Union has one-third of the votes, States two-thirds.",
-    "A money Bill (Art. 110) is certified by the Speaker; the Rajya Sabha can only recommend changes within 14 days.",
-    "States must amend their SGST Acts too."
+    "Released every month by the **Ministry of Commerce and Industry**.",
+    "The new series has **nine** segments; eight of them slowed in November. Only **refinery products** grew faster (5%).",
+    "**Crude oil** output has fallen for 23 months in a row and **natural gas** for 29 months.",
+    "**Fertilizers** fell 20.4%, the ninth monthly fall, linked to high gas prices after the West Asia war. Natural gas is a key input for fertilizers.",
+    "**Cement** shrank (3.2%) for the first time since August 2024; steel grew 4.6%.",
+    "A 'base effect' means growth looks high or low because of last year's figure."
    ]
   },
   {
-   "sec": "Economy",
+   "sec": "S&T",
    "top": false,
-   "title": "Supplementary Demands for Grants",
-   "why": "Subsidies (fertiliser and food) need ₹41,746 crore more because of gas prices and the weak monsoon; PM Surya Ghar rooftop-solar grants are the largest single item at ₹24,898 crore.",
+   "title": "Gaganyaan: Crew Module Uprighting System",
+   "why": "ISRO completed the functional validation test of the system.",
    "pts": [
-    "Supplementary grants come under Art. 115 when Budget sums fall short; Art. 116 covers votes on account.",
-    "Fertiliser subsidy covers urea (fixed price) and Nutrient Based Subsidy for P and K fertilisers."
+    "After re-entry the crew module makes a low-speed **splashdown** in the sea; it must float upright for the crew's safety.",
+    "The system uses stored **high-pressure gas bottles**, primary and secondary **floats**, and flow control valves.",
+    "The test inflated three secondary floats of 400 litres each at the same time, in the flight sequence."
+   ]
+  },
+  {
+   "sec": "S&T",
+   "top": false,
+   "title": "Battery Pack Aadhaar (AIS-227)",
+   "why": "A whitepaper by Mercedes-Benz Research and Development India and TERI on recycling lithium-ion batteries.",
+   "pts": [
+    "Only **5 of about 36 kilotonnes** of lithium-ion batteries that reached end of life in 2025 went to formal recycling.",
+    "India's lithium-ion demand may rise from 16 GWh (2023) to nearly **248 GWh by 2035**.",
+    "**AIS-227** proposes a unique identification number, read through a **QR code**, for every EV and industrial battery pack above **2 kWh**.",
+    "It would track a pack through manufacture, swapping, replacement and recycling.",
+    "The Automotive Research Association of India is revising the draft standard."
    ]
   },
   {
    "sec": "S&T",
    "top": false,
    "title": "Pit viper antivenom and the 'Big Four' snakes",
-   "why": "Guwahati's IASST made an equine antivenom against two green pit vipers of Mizoram and Meghalaya that beat the standard polyvalent antivenom in mice.",
+   "why": "The Institute of Advanced Study in Science and Technology, Guwahati, made an antivenom against two green pit vipers.",
    "pts": [
-    "India has about 58,000 snakebite deaths a year and 63 venomous species.",
-    "Polyvalent antivenom targets the 'Big Four' (Russell's viper, common krait, Indian cobra, saw-scaled viper), with venom mostly from Tamil Nadu's Irula cooperative.",
-    "The WHO aims to halve snakebite deaths by 2030."
+    "The **Big Four**: Russell's viper, common krait, Indian cobra and saw-scaled viper. Existing **polyvalent antivenom** works mainly against these.",
+    "India has about **58,000** snakebite deaths a year and **63** venomous snake species.",
+    "The new antivenom targets the **red-tailed bamboo pit viper** and **Pope's pit viper** of Mizoram and Meghalaya. It is made from the blood plasma of immunised **horses**.",
+    "Most venom for Indian antivenom comes from snakes caught in **Tamil Nadu**, so it works less well in other regions.",
+    "The WHO's target year for reducing the snakebite problem is **2030**."
+   ]
+  },
+  {
+   "sec": "IR",
+   "top": false,
+   "title": "UN Secretary-General: how the choice is made",
+   "why": "After 11 inconclusive straw polls, the Security Council recommended Catherine Pollard as interim Secretary-General for two months from January 1, 2027.",
+   "pts": [
+    "In a **straw poll** a candidate needs at least **9 'encourage'** votes and **no 'discourage'** vote from any of the five permanent members.",
+    "The Security Council sends only one name to the **General Assembly**, which makes the appointment.",
+    "Leading candidates: Rebeca Grynspan (Costa Rica) and Lana Nusseibeh (UAE).",
+    "India is not on the Council now; it is a candidate for a non-permanent seat for **2028-29**, to be elected in June 2027."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "top": false,
+   "title": "GST Bills and Supplementary Demands",
+   "why": "On the first day of the Winter Session the Finance Minister introduced three GST Bills and the first Supplementary Demands for 2026-27.",
+   "pts": [
+    "The **CGST, IGST and UTGST (Amendment) Bills, 2026** came as **Money Bills**, following the 57th GST Council meeting.",
+    "Changes: GST officers lose the **power of arrest**; prosecution only above **₹5 crore**; no tax notice below ₹10,000.",
+    "States must amend their own State GST laws for the changes to apply.",
+    "**Supplementary Demands**: extra net spending of ₹1.1 lakh crore, of which ₹41,746.44 crore is for fertilizer and food subsidies.",
+    "The largest share goes to the renewable energy ministry for **PM Surya Ghar Muft Bijli Yojana**, the rooftop solar subsidy scheme.",
+    "Supplementary grants come under **Art. 115**; a Money Bill is defined in **Art. 110** (background)."
    ]
   },
   {
    "sec": "Culture",
    "top": false,
-   "title": "Strategic culture: Kautilya to Colachel",
-   "why": "Shashi Tharoor argues that India's conquests came from fragmentation and weak cavalry, not a missing military tradition.",
+   "title": "Kautilya's Arthashastra and India's military history",
+   "why": "An article argues that India was conquered because of political division, not for lack of strategic thought.",
    "pts": [
-    "Arthashastra: Matsya Nyaya, the Mandala theory of allies and rivals, the Shadgunya six-fold policy, and the treasury (Kosha) as the base of power.",
-    "The Cholas challenged Srivijaya by sea; Marthanda Varma of Travancore beat the Dutch at Colachel (1741)."
+    "**Arthashastra**: **Matsya Nyaya** (big fish eat small), the **Mandala** theory of rival and allied States, and **Shadgunya**, the six-fold foreign policy.",
+    "Kautilya put the treasury (**Kosha**) before the army (**Danda**). The ruler who seeks conquest is the **Vijigishu**.",
+    "Other texts: Kamandaka's **Nitisara** and the **Dhanurveda**.",
+    "The **Cholas** had a blue-water navy and challenged **Srivijaya** in Southeast Asia.",
+    "**Marthanda Varma** of Travancore defeated the Dutch at **Colachel** in **1741**. **Kanhoji Angre** led the Maratha navy."
    ]
   }
  ],
@@ -118,25 +152,44 @@
   {
    "gs": "GS-III",
    "title": "Should agriculture move to the Concurrent List?",
-   "why": "An op-ed argues that climate change, FTAs and food security need Union involvement, as the Swaminathan-led National Commission on Farmers recommended.",
+   "why": "An op-ed argues that climate change, trade agreements and food security need a larger Union role.",
    "kw": [
     "cooperative federalism",
     "national agriculture market",
     "food security as sovereignty",
-    "Swaminathan Commission",
-    "State Advised Price"
+    "National Commission on Farmers",
+    "decentralised governance"
    ],
    "pts": [
-    "Agriculture is Entry 14 of the State List.",
-    "Forests and education moved to the Concurrent List by the 42nd Amendment (1976).",
-    "Under Art. 254 a Union law prevails on a Concurrent subject.",
-    "Sugarcane shows a shared model: the Union fixes the FRP, States may add a State Advised Price."
+    "About **46%** of India's workforce depends on farming and allied work.",
+    "The **National Commission on Farmers** (M.S. Swaminathan) recommended moving agriculture to the Concurrent List.",
+    "Precedent: **forests** were under the States before **1976** and are now on the Concurrent List.",
+    "Model to copy: for **sugarcane** the Union fixes a price and States may add a **State Advised Price**.",
+    "Caution: farming differs widely by region, so production decisions should stay with the States."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "Tribal demands after the Maoist decline",
+   "why": "An op-ed on the Adivasi march to the Chhattisgarh Assembly on December 15.",
+   "kw": [
+    "PESA and Forest Rights Act",
+    "jal, jangal, zameen",
+    "autonomy and dignity",
+    "development versus consent",
+    "democratic protest"
+   ],
+   "pts": [
+    "The 15-point charter asks for the 32% Scheduled Tribe quota, PESA and Forest Rights Act implementation, and rehabilitation of people displaced by **Salwa Judum** violence.",
+    "The author's point: these are the same grievances the Maoists used, so ending the insurgency does not end the causes.",
+    "Development projects are designed by the government; the demands are about land, forests and self-rule.",
+    "A peaceful mass movement cannot be handled with counter-insurgency methods."
    ]
   },
   {
    "gs": "GS-II",
    "title": "Supreme Court appointments",
-   "why": "The President appointed Justice A.K. Mishra (CJ, Punjab and Haryana HC) and ASG K.M. Nataraj to the SC, taking it to full strength. The Collegium cleared Mishra after four inconclusive meetings, superseding 23 senior judges without saying why. Allahabad HC now has 5 judges on the SC; J&K, Orissa and Meghalaya have none.",
+   "why": "The President appointed Justice Ashwani Kumar Mishra and senior advocate K.M. Nataraj, taking the court to its full strength of 38.",
    "kw": [
     "Collegium opacity",
     "seniority versus merit",
@@ -145,21 +198,23 @@
     "direct elevation from the Bar"
    ],
    "pts": [
-    "SC judges are appointed by the President under Art. 124(2) after consulting the Collegium (CJI plus 4 seniormost judges), built by the Second (1993) and Third (1998) Judges cases; the NJAC was struck down in 2015.",
-    "By seniority both are in line to be CJI (2033-34).",
-    "Direct elevation from the Bar is rare."
+    "The Collegium cleared Justice Mishra on December 16 after several unresolved meetings, without giving reasons.",
+    "Two MPs said he was recommended over 23 other judges.",
+    "The **Allahabad High Court** now has five judges on the Supreme Court; several High Courts, such as Orissa, Meghalaya and Uttarakhand, have none.",
+    "Mr. Nataraj is a rare case of a serving Additional Solicitor General going directly to the Bench."
    ]
   }
  ],
  "quick": [
-  "Dec 22 is National Mathematics Day (Ramanujan's birthday, declared 2011); India is 3rd in maths papers after China and the US.",
-  "Gauhati HC ordered ₹1 lakh compensation for a mother and son held 33 days without production before a magistrate in 24 hours (Art. 22).",
-  "US Senate passed the CHIP Security, AI Overwatch and MATCH Acts to keep advanced chips from China; the EU and Netherlands (ASML) object.",
-  "ISRO tested Gaganyaan's Crew Module Uprighting System; the Coast Guard commissioned ICGS Aparajit (Goa Shipyard).",
-  "China reported its first MERS-CoV cases since 2015; the virus comes from camels.",
-  "Lebanon arrested its ex-army chief over the 2020 Beirut port blast (ammonium nitrate; 220 dead).",
-  "Only 14% of India's used lithium-ion batteries are formally recycled; AIS-227 proposes a 'Battery Aadhaar' QR code for packs above 2 kWh.",
-  "Karnataka gave statutory status to its yellow-and-red flag (Gandaberunda emblem) and State song by Kuvempu; the flag flies below the Tricolour."
+  "**National Mathematics Day**: December 22, Srinivasa Ramanujan's birthday, announced in 2011. India is third in mathematics papers, after China and the US.",
+  "**Gangasagar Mela**: on Sagar island, West Bengal, where the Ganga meets the Bay of Bengal; held at Makar Sankranti, near the Kapil Muni temple.",
+  "**Art. 22**: the Gauhati High Court ordered ₹1 lakh each for a mother and son who were not produced before a magistrate within 24 hours.",
+  "**MERS-CoV**: China reported its first cases since 2015; the virus spreads from **camels**.",
+  "**ICGS Aparajit**: a fast patrol vessel of the Coast Guard, built by Goa Shipyard.",
+  "**Karnataka** gave legal status to its State flag, the **Gandaberunda** emblem and the State song by Kuvempu; the State flag ranks below the National Flag.",
+  "**MCX Natural Gas Lite** futures are linked to the **Henry Hub** benchmark of the US.",
+  "**SEBI** warned that platforms selling fractional ownership of real estate fall outside its **REIT Regulations, 2014**.",
+  "**AlphaFold** predicts the 3D structure of proteins; Demis Hassabis and John Jumper shared the **2024 Chemistry Nobel** for it."
  ],
  "recall": [
   {
