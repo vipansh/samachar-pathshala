@@ -203,24 +203,44 @@
  ],
  "recall": [
   {
-   "q": "What is the gharial's IUCN status, and which river is its main home?",
+   "q": "Gharial: what is its IUCN status, and which river is its main home?",
    "a": "Critically Endangered; the Chambal."
   },
   {
-   "q": "What does tax buoyancy measure?",
-   "a": "Growth in tax revenue divided by growth in nominal GDP."
+   "q": "True or false: an OCI cardholder can vote in Indian elections.",
+   "a": "False. An OCI card is a lifelong visa, not citizenship; the rights are listed in Sec 7B of the Citizenship Act, 1955."
+  },
+  {
+   "q": "What does tax buoyancy measure, and what was it in the first half of 2026-27?",
+   "a": "Growth in tax revenue divided by growth in nominal GDP; only 0.5."
   },
   {
    "q": "What does Press Note 3 of 2020 require?",
-   "a": "Prior government approval for investment from countries sharing a land border with India."
+   "a": "Prior government approval for investment from countries that share a land border with India."
   },
   {
-   "q": "Which is the only one of the 10 PESA States without notified rules?",
+   "q": "Why did a House panel ask ISRO for a new satellite to watch farm fires?",
+   "a": "Farmers burn stubble in small patches or after dark, which present satellites miss."
+  },
+  {
+   "q": "True or false: the Union government declares a drought.",
+   "a": "False. The State declares it, using the Union's Manual for Drought Management; NDVI shows vegetation health."
+  },
+  {
+   "q": "Which is the only one of the 10 PESA States that has not notified rules?",
    "a": "Odisha."
   },
   {
-   "q": "What does NDVI show, and who declares a drought?",
-   "a": "The health of vegetation, from satellites; the State government declares drought."
+   "q": "How many professions does the NCAHP Act, 2021 cover?",
+   "a": "56 allied and healthcare professions, in 10 categories."
+  },
+  {
+   "q": "Which law bans manual scavenging, and what did the Supreme Court fix as compensation for a sewer death?",
+   "a": "The 2013 Act on manual scavengers; ₹30 lakh."
+  },
+  {
+   "q": "True or false: the Constitution (130th Amendment) Bill removes a Minister only after conviction.",
+   "a": "False. It applies after 30 days in custody on a serious charge; no conviction is needed."
   }
  ]
 }

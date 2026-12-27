@@ -80,6 +80,13 @@ summary{cursor:pointer;min-height:32px}
 details p{margin:3px 0 4px;color:var(--acc);font-weight:600}
 .note{font-size:12px;color:var(--mute);margin-top:14px}
 .key,.plan,.fc,.missed{display:none}
+details.rc{border:1.5px solid var(--ink);border-radius:8px;padding:10px 14px;margin:14px 0 6px}
+details.rc>summary{font-weight:700;font-size:16px;cursor:pointer}
+details.rc>summary small{font-weight:400;color:var(--mute);margin-left:8px;font-size:13px}
+details.rc h4{font:600 13px/1.4 Inter,sans-serif;color:var(--mute);margin:14px 0 2px}
+details.rc details ul{margin:4px 0 6px;padding-left:20px;font-size:15px}
+details.rc details .tag{margin-right:6px}
+.rcf{font-size:14px;color:var(--mute);margin:10px 0 2px}
 @media print{
   @page{size:A4;margin:7mm}
   #days,#exam,.tabs,#notes,.note{display:none!important}
@@ -121,7 +128,20 @@ const today=local(new Date());
 // Exam dates (UPSC calendar). Update each year.
 const EXAMS=[{name:'Prelims 2027',date:'2027-05-23'},{name:'Mains 2027',date:'2027-08-20'}];
 
-function render(day){
+function recallBox(day,old){
+  const qs=day.recall||[];if(!qs.length&&!old)return'';
+  const when=day.recall_from?new Date(day.recall_from+'T00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}):'';
+  const ul=p=>`<ul>${(p||[]).map(x=>`<li>${hl(x)}</li>`).join('')}</ul>`;
+  const tp=old?(old.prelims||[]).map(i=>`<details><summary><span class="tag">${esc(i.sec)}</span> ${esc(i.title)}</summary>${ul(i.pts)}</details>`).join(''):'';
+  const tm=old?(old.mains||[]).map(i=>`<details><summary><span class="tag">${esc(i.gs)}</span> ${esc(i.title)}: name the keywords</summary><p class="kw">${(i.kw||[]).map(k=>`<span>${esc(k)}</span>`).join('')}</p>${ul(i.pts)}</details>`).join(''):'';
+  const n=old?(old.prelims||[]).length+(old.mains||[]).length:0;
+  return `<details class="rc"><summary>Start here: recall ${esc(when)} from memory<small>${n?n+' topics, ':''}${qs.length} questions</small></summary>
+    ${n?`<h4>Step 1. For each topic, say aloud what you remember. Then tap to check.</h4>${tp}${tm}`:''}
+    <h4>${n?'Step 2. ':''}Answer, then tap to check.</h4>${qs.map(r=>`<details><summary>${esc(r.q)}</summary><p>${esc(r.a)}</p></details>`).join('')}
+    ${day.recall_from?`<p class="rcf">Missed some? <a href="#d${day.recall_from.replaceAll('-','')}" onclick="show('${day.recall_from}');return false">Open the ${esc(when)} page</a> and read only those topics again.</p>`:''}
+  </details><ol class="key">${qs.map(r=>`<li>${esc(r.q)} <i>Ans: ${esc(r.a)}</i></li>`).join('')}</ol>`;
+}
+function render(day,old){
   const fig=i=>i.fig?`<figure class="fig"><img src="${esc(i.fig.src)}" alt="${esc(i.fig.caption||'')}" loading="lazy"><figcaption>${esc(i.fig.caption||'')}</figcaption></figure>`:'';
   const ul=p=>`<ul>${(p||[]).map(x=>`<li>${hl(x)}</li>`).join('')}</ul>`;
   const pre=(day.prelims||[]).map(i=>`<article class="it ${i.top?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.top?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${ul(i.pts)}${fig(i)}</article>`).join('');
@@ -129,11 +149,11 @@ function render(day){
   $('#page').innerHTML=`
   <div class="meta"><span><b>${esc(nice(day.date))}</b></span><span>${esc(day.paper)}</span><span>Revise on: <b>${esc(nice(plus(day.date,3)))}</b> (day 4)</span></div>
   <p class="take">${esc(day.takeaway)}</p>
+  ${recallBox(day,old)}
   <section class="grid">
     ${pre?`<h2 class="sech">Prelims facts<small>shaded = most likely to be asked</small></h2>${pre}`:''}
     ${mn?`<h2 class="sech">Mains pointers<small>keywords and points</small></h2>${mn}`:''}
     <div class="box"><h2>Quick facts</h2><ul>${day.quick.map(q=>`<li>${hl(q)}</li>`).join('')}</ul></div>
-    <div class="box"><h2>Day-4 recall test${day.recall_from?`: news of ${esc(new Date(day.recall_from+'T00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}))}`:''}</h2>${day.recall.map(r=>`<details><summary>${esc(r.q)}</summary><p>${esc(r.a)}</p></details>`).join('')}<ol class="key">${day.recall.map(r=>`<li>${esc(r.q)} <i>Ans: ${esc(r.a)}</i></li>`).join('')}</ol></div>
   </section>
   <p class="note">Prelims facts are picked the way UPSC has used news from 2012 to 2026: a named scheme, body, law, place, species, technology or term whose facts stay true a year later. Issues and debates go under Mains pointers.</p>`;
   document.title=`UPSC one-pager · ${short(day.date)}`;
@@ -144,7 +164,9 @@ async function show(date){
   cur=date;
   document.querySelectorAll('#days button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===date));
   if(location.hash.slice(1)!=='d'+date.replaceAll('-',''))history.replaceState(null,'','#d'+date.replaceAll('-',''));
-  try{const r=await fetch(`days/${date}.json`);render(await r.json())}
+  try{const day=await (await fetch(`days/${date}.json`)).json();let old=null;
+    if(day.recall_from){try{old=await (await fetch(`days/${day.recall_from}.json`)).json()}catch(e){}}
+    if(cur===date)render(day,old);window.scrollTo(0,0)}
   catch(e){$('#page').innerHTML='<p>Could not load this day.</p>'}
 }
 
