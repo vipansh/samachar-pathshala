@@ -75,6 +75,8 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 
 <div class="upd">
 
+**27 Dec 2026.** The State committee under Minister Ramvichar Netam held its first meeting: 32% ST reservation will apply in recruitment under the Supreme Court's interim order of May 1, 2023; a PESA task force chaired by the Chief Minister and an implementation committee under the Chief Secretary were set up. Explainer facts: the Samaj is an umbrella of 42 groups; the 2012 roster (ST 32%, SC 12%, OBC 14%, total 58%) was struck down in 2022; other demands include a separate Adivasi religious code in the Census and exemption from the Uniform Civil Code.
+
 **26 Dec 2026.** Chief Minister Vishnu Deo Sai says the Sarva Adivasi Samaj did not intend to vandalise the Assembly and wants a probe. In Odisha, the State Law Commission recommends a Uniform Civil Code that exempts tribal communities because customary law has constitutional protection.
 
 **25 Dec 2026.** PM Modi told NDA MPs his government is committed to tribal welfare. Chhattisgarh's Leader of the Opposition Charan Das Mahant asked for a special Assembly session on tribal rights. Eklavya schools have 7,028 vacant teaching posts. Correction: the 2012 PESA question above was wrongly marked 'all three' in the earlier version of this note.

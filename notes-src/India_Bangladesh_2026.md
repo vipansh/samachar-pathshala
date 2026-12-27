@@ -73,6 +73,8 @@ In the news 18–26 Dec 2026 (Ganga Water Treaty lapses; extradition demand; Awa
 
 <div class="upd">
 
+**27 Dec 2026.** Ms. Hasina said in a written address that she is returning even at risk to her life. Dhaka sent a team under the International Crimes Tribunal's Chief Prosecutor to Jessore to arrest her on entry. About 15,000 supporters gathered in Faridpur; more than a dozen districts were cut off from Dhaka, and travellers avoided the Padma Bridge.
+
 **26 Dec 2026.** The Awami League says Ms. Hasina will enter at Benapole on December 28 and calls supporters to Sharsha, Jessore; Dhaka calls it illegal. About 10,000 troops, including 135 Border Guard Bangladesh platoons, are deployed. Editorial "Ties in turmoil": over 26 deaths in a month; PM Tarique Rahman's India visit was cancelled twice; most of 50 bilateral mechanisms are on hold; border trade is disrupted. It urges India to act on criminal requests, including the accused in the killing of Sharif Osman bin Hadi held in West Bengal.
 
 **25 Dec 2026.** Bangladesh signs for Chinese J-10CE fighter jets.
