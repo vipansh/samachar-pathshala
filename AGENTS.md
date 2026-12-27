@@ -7,14 +7,14 @@ You are continuing a UPSC preparation project for one user. Read this file first
 - Every day they send a newspaper PDF (usually The Hindu, Delhi). They want **one memorable page**, dated, that they can revise in a few minutes. They revise each page again on **day 4**.
 - The recall test on each day's page must quiz the **4-day-old paper**, not that day's news.
 - For stories that repeat over 3–4 or more days they want a **topic note** (HTML only, no PDF or Markdown copies) that merges 7–15 days of news into one revision page, written to the Prelims/Mains question pattern from the 15-year PYQ analysis.
-- Everything should be written **as UPSC asks it**: the static mechanism behind the news, with the years similar questions were asked, not a plain summary. Charts from the paper may be added when they help; photos never.
+- The daily page is **short notes in points**: Prelims facts about named things, and Mains pointers with keywords. They said (27 Dec 2026) that the earlier pages picked the wrong topics (articles linked to a subject, not things UPSC can ask) and that the 'UPSC angle' and 'hook' lines were not useful, so those are gone. Charts from the paper may be added when they help; photos never.
 - Everything is pushed to this GitHub repo so the site at `docs/` stays current and any future AI can pick the project up.
 
 ## Where things live
 
 | Thing | Path |
 |---|---|
-| Daily page viewer | `docs/one-pager/index.html` (renders `ask` lines and `fig` images; do not change unless asked) |
+| Daily page viewer | `docs/one-pager/index.html` (renders `prelims`, `mains`, `quick`, `recall` and `fig` images; do not change unless asked) |
 | One file per day | `docs/one-pager/days/YYYY-MM-DD.json` (schema in the skill) |
 | Day list, newest first | `docs/one-pager/days/index.json` |
 | Figures cropped from the paper (charts only) | `docs/one-pager/figs/YYYY-MM-DD-<name>.png`, referenced by an item's `fig` |
@@ -29,8 +29,8 @@ You are continuing a UPSC preparation project for one user. Read this file first
 ## Rules that matter
 
 1. **Only what the paper says.** Never invent news. Static background may be added only when you are certain it is correct; the user asked that outside facts be distinguishable from the paper's own lines.
-2. **One screen page.** Budget 10–12 items, 7–9 quick facts, 5 recall questions, about 1,400–1,650 words including the `ask` lines. The user reads online; no daily PDF is needed any more. Keep print to 2 A4 pages at most (`tools/print_pdf.py`).
-3. **Pick and write items by the PYQ pattern.** Every item carries `ask`: one line saying how Prelims would frame it (the static mechanism, with the years similar questions were asked, found with `tools/pyq_find.py`) and which Mains GS paper and question line it feeds. Skip party politics, crime, sport and lifestyle unless there is a testable fact. When the paper carries a chart or data graphic on the topic, crop it (`pdftoppm` + PIL) into `docs/one-pager/figs/` and attach it as `fig: {src, caption}` with the paper and date in the caption; photos are never used.
+2. **One screen page.** Budget 9–11 Prelims items in points, 2–4 Mains pointers with keywords, 7–9 quick facts, 5 recall questions, about 1,200–1,500 words. The user reads online; no daily PDF. Keep print to 2 A4 pages at most (`tools/print_pdf.py`).
+3. **Pick topics by the named-thing test, not by headline.** The full rules are in the skill under "How to pick topics". In short: a Prelims item is a named scheme, body, law, report, treaty, place, species, technology or term whose facts stay true a year later; match the exam's subject mix (news-linked questions 2022–26: S&T 22%, Economy 17%, IR 17%, Environment 15%, Polity 13%, Geography 7%); scan briefs and inside pages; crime, State politics, party statements and op-ed arguments are not Prelims items and go under Mains pointers only when they are a live Mains issue. Use `tools/pyq_find.py` to rank and to choose facts, but do not print PYQ years or 'UPSC angle' lines on the page. The pages for 18–25 Dec 2026 were only re-arranged into the new layout from their old content (the papers were not at hand), so they may still miss small items; 26 Dec was re-picked from the paper. When the paper has a chart on a chosen topic, crop it into `docs/one-pager/figs/`, commit the image, and attach it as `fig`.
 4. **Never delete old days.** Add, never remove.
 5. **Day-4 recall:** `recall_from` is the date 3 days before the page's date. Read that file and write questions from it.
 6. **Copyright:** do not store the newspaper PDFs here, and keep quotations short.

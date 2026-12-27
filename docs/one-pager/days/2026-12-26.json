@@ -1,119 +1,232 @@
 {
  "date": "2026-12-26",
  "paper": "The Hindu, Delhi edition",
- "takeaway": "Polity and IR day: Sheikh Hasina's planned return tests India-Bangladesh ties, Britain's carbon border tax begins on January 1, nominated members and custody deaths raise questions of mandate and due process, and India counts the cost of a small merchant fleet.",
+ "takeaway": "Named things first: the Interpol Silver Notice, Britain's carbon border tax, Sagarmala 2.0 and Vizhinjam, the border passes and a new model investment treaty. For Mains: Bangladesh, custody deaths, the civil code and the NRC.",
  "recall_from": "2026-12-23",
- "items": [
+ "prelims": [
   {
    "sec": "IR",
-   "pri": "High",
-   "title": "Sheikh Hasina to return by land on December 28",
-   "news": "The Awami League says Ms. Hasina will cross at Petrapole-Benapole; Dhaka calls this illegal and wants extradition. The International Crimes Tribunal sentenced her to death in November 2025. The editorial says ties are 'derailed': most of 50 bilateral mechanisms are stalled and the Ganga Water Treaty has lapsed.",
-   "static": "The India-Bangladesh Extradition Treaty (2013, eased in 2016) lets a State refuse 'political' offences, but murder is excluded from that shield. Under the Extradition Act, 1962 the Centre takes the final decision. Bangladesh is India's longest land border (4,096 km). The 100th Amendment (2015) settled the enclaves.",
-   "ask": "Prelims: rivers and crossings, as with the Teesta (2017) and Maitri Setu on the Feni (2026, where the towns were swapped). Mains GS-II: asylum, extradition and neighbourhood policy.",
-   "hook": "Petrapole is ours, Benapole is theirs."
+   "top": true,
+   "title": "Interpol Silver Notice",
+   "why": "India's Narcotics Control Bureau obtained one against an alleged drug trafficker.",
+   "pts": [
+    "A **Silver Notice** helps find and track **assets** (money, property) linked to serious crime across countries.",
+    "A **Red Notice** asks police worldwide to locate and provisionally arrest a wanted person. It is not an arrest warrant.",
+    "The Narcotics Control Bureau works under the Home Ministry and enforces the NDPS Act, 1985 (background).",
+    "Interpol is based in **Lyon**, France. India's contact point for Interpol is the **CBI** (background)."
+   ]
   },
   {
    "sec": "Environment",
-   "pri": "High",
-   "title": "UK carbon border tax starts January 1",
-   "news": "The UK's CBAM will deduct what an exporter has paid under India's Carbon Credit Trading Scheme, one of 29 schemes it lists. India sold $761 million of covered goods in 2025 (iron, steel, aluminium, fertilizers, hydrogen, cement). The authors want full recognition.",
-   "static": "The CCTS (2023) rests on the Energy Conservation (Amendment) Act, 2022. It sets emission-intensity targets per unit of output, not an absolute cap like the EU and UK trading systems. Common but differentiated responsibilities is in the UNFCCC (1992) and the Paris Agreement (2015).",
-   "ask": "Prelims: intensity target versus cap; Article 6 of the Paris Agreement covers both carbon markets and non-market approaches (2025). Mains GS-III: is a border carbon tax climate action or protectionism?",
-   "hook": "India caps intensity, Britain caps emissions."
+   "top": true,
+   "title": "UK carbon border tax and India's carbon market",
+   "why": "The UK's Carbon Border Adjustment Mechanism (CBAM) starts on January 1, 2027.",
+   "pts": [
+    "Covered goods: **iron, steel, aluminium, fertilizers, hydrogen and cement**. India exported $761 million of these to the UK in 2025.",
+    "Levy = emissions embedded in the product × the UK carbon price, **minus** the carbon price already paid at home.",
+    "India's **Carbon Credit Trading Scheme (CCTS)** is one of 29 foreign schemes the UK accepts for this deduction.",
+    "CCTS sets **emission-intensity** targets (per unit of output). The EU and UK systems set an **absolute cap**.",
+    "**Common but differentiated responsibilities (CBDR)** is in the UNFCCC and the Paris Agreement.",
+    "Share of cumulative CO2 emissions, 1751-2017: EU-28 22%, India 3%."
+   ]
   },
   {
    "sec": "Economy",
-   "pri": "High",
-   "title": "India's maritime wake-up call",
-   "news": "India owns 1.2% of world shipping and builds 0.5% of the global order book, but was the top ship recycler in 2025 (35.4%). Almost three-fourths of its transhipment cargo is handled abroad, about 45% of it at Colombo. Sagarmala 2.0 (December 9) has ₹8,872.85 crore over 10 years.",
-   "static": "Transhipment means moving containers between a large mother ship and smaller feeder ships. Vizhinjam (Kerala) is India's first deep-water transhipment port. Alang-Sosiya (Gujarat) is the ship-breaking hub; the Recycling of Ships Act, 2019 follows the Hong Kong Convention.",
-   "ask": "Prelims: Vizhinjam reduces dependence on foreign transhipment ports (2026); Sagarmala's aims (2026); who must cross Hormuz (2026: Bahrain and Qatar). Mains GS-III: shipping as economic security.",
-   "hook": "First in breaking ships, 0.5% in building them."
-  },
-  {
-   "sec": "Polity",
-   "pri": "High",
-   "title": "'Encounter' killings: what the law requires",
-   "news": "Seven accused have died in police firing in West Bengal since July, many already in custody. The editorial wants the Calcutta High Court to use Article 226 to enforce judicial inquiries under Section 196(2) of the BNSS. The Sirpurkar Commission had rejected the self-defence claim in the 2019 Hyderabad case.",
-   "static": "PUCL v. State of Maharashtra (2014) laid down 16 guidelines: an FIR, an independent investigation, a magisterial inquiry and information to the NHRC or State commission. Article 21 allows loss of life only by procedure established by law. Human rights commissions rest on the Protection of Human Rights Act, 1993.",
-   "ask": "Prelims: the NHRC is statutory, not constitutional (2023); police versus judicial custody (2021). Mains GS-II: 'instant justice' and the rule of law.",
-   "hook": "PUCL 2014: every encounter needs an FIR."
+   "top": true,
+   "title": "Shipping and ports: Sagarmala 2.0, Vizhinjam, Alang",
+   "why": "A business-page review of how the West Asia war exposed India's small merchant fleet.",
+   "pts": [
+    "**Sagarmala 2.0** (unveiled December 9): ₹8,872.85 crore over 10 years; aims to add about 160 MTPA of port capacity by 2036.",
+    "**Vizhinjam** (Kerala) is India's first deep-water **transhipment** port. About three-fourths of India's transhipment cargo still goes abroad, 45% of it via **Colombo**.",
+    "India was the world's largest **ship recycler** in 2025 (35.4%); the hub is **Alang-Sosiya**, Gujarat.",
+    "India owns 1.2% of world shipping; its yards hold 0.5% of the global order book.",
+    "**Bharat Container Shipping Line**: planned first national container carrier (MoU by Shipping Corporation, CONCOR and three port authorities).",
+    "**Bharat Maritime Insurance Pool** (May 12): ₹13,906.50 crore capacity for war-risk cover.",
+    "Inland waterway cargo rose from 18 million tonnes (2013-14) to 146 million tonnes (2024-25)."
+   ]
   },
   {
    "sec": "Geography",
-   "pri": "High",
-   "title": "Roads to the LAC: build from the border inwards",
-   "news": "A former National Security Council official wants border roads started at the passes and the BRO moved under the PMO. The Arunachal Frontier Highway (NH 913, Bomdila to Vijaynagar) has slipped from March 2027 to March 2029. Nine bridges on the Darbuk-Shyok-Daulat Beg Oldie road now carry 70 tonnes.",
-   "static": "The BRO (1960) is under the Defence Ministry. The Atal Tunnel lies under Rohtang Pass (Himachal Pradesh); the Sela Tunnel serves Tawang (Arunachal Pradesh); Zoji La links Kashmir and Ladakh. Pakistan ceded the Shaksgam Valley to China in 1963, which India rejects. Daulat Beg Oldie is near the Karakoram Pass.",
-   "ask": "Prelims: match passes and tunnels to States; locate Shaksgam. Treat this as map work; no direct question appears in 2012-26. Mains GS-III: border infrastructure versus ecology.",
-   "hook": "Atal-Rohtang, Sela-Tawang, Zoji La-Ladakh."
+   "top": true,
+   "title": "Border roads: passes, tunnels and the LAC",
+   "why": "An article argues for building border roads from the passes inwards.",
+   "pts": [
+    "**Atal Tunnel**: under **Rohtang Pass**, Himachal Pradesh. **Sela Tunnel**: all-weather link to **Tawang**, Arunachal Pradesh.",
+    "**Zoji La** connects Kashmir with Ladakh.",
+    "**Arunachal Frontier Highway** (NH 913): Bomdila to Vijaynagar, along the Tibet border; deadline moved to March 2029.",
+    "**Darbuk-Shyok-Daulat Beg Oldie** road, Ladakh: leads towards the **Karakoram Pass**.",
+    "**Shaksgam Valley**: in Pakistan-occupied Jammu and Kashmir, where China has built roads.",
+    "The **Border Roads Organisation** is under the Defence Ministry. It uses the New Austrian Tunnelling Method in the Himalayas."
+   ]
   },
   {
-   "sec": "Polity",
-   "pri": "High",
-   "title": "Ladakh: nominated members may tip the hill councils",
-   "news": "The Congress won 50 of 97 seats in Ladakh's hill councils. The Lieutenant-Governor then nominated 13 members to five councils, which first meet on December 28.",
-   "static": "The councils rest on the Ladakh Autonomous Hill Development Councils Act, 1997, not on the Sixth Schedule, which covers only Assam, Meghalaya, Tripura and Mizoram (Article 244(2)). Ladakh is a Union Territory without a legislature. A Chief Executive Councillor heads each council.",
-   "ask": "Prelims: the four Sixth Schedule States (2026 wrongly placed them in the Fifth); both Schedules protect Scheduled Tribes (2015). Mains GS-II: nomination versus the popular mandate, as in J&K.",
-   "hook": "Hill council by statute, not by Schedule."
-  },
-  {
-   "sec": "Polity",
-   "pri": "High",
-   "title": "Record 154 private members' Bills in one sitting",
-   "news": "Lok Sabha MPs introduced 154 on December 24, beating 145 on December 3, 2021. One, by Naresh Mhaskey (Shiv Sena), would repeal the Places of Worship Act, 1991.",
-   "static": "A private member is any MP who is not a Minister. Only 14 such Bills have become law, the last in 1970. The 1991 Act freezes a place of worship's religious character as on August 15, 1947 and exempts Ayodhya. The Ayodhya judgment (M. Siddiq, 2019) tied the Act to secularism, a basic feature.",
-   "ask": "Prelims: a private member is not a 'nominated member', and such Bills have passed before (2017). Mains GS-II: why few succeed; secularism and the 1991 Act.",
-   "hook": "14 passed, none since 1970."
-  },
-  {
-   "sec": "Polity",
-   "pri": "High",
-   "title": "NRC for Manipur: which cut-off year?",
-   "news": "The BJP promised a National Register of Citizens in Manipur. Its ally, the Naga People's Front, wants agreement on the cut-off first; the State Home Minister says 1951. The Census is deferred there. Assam's 2019 list left out over 19 lakh of 3.29 crore applicants.",
-   "static": "Section 14A of the Citizenship Act, 1955 and the 2003 Rules provide for a national register. The first NRC was made in 1951. Assam's cut-off is March 24, 1971, from the Assam Accord (1985) and Section 6A, which the Supreme Court upheld in 2024.",
-   "ask": "Prelims: a foreigner granted citizenship can lose it (2021); Aadhaar does not prove citizenship (2018). Mains GS-II: documents, due process and ethnic trust.",
-   "hook": "Assam 1971, Manipur wants 1951."
-  },
-  {
-   "sec": "Polity",
-   "pri": "High",
-   "title": "Odisha panel recommends a Uniform Civil Code",
-   "news": "The Odisha Law Commission (Justice Biswanath Rath) proposes compulsory registration of marriages and live-in relationships and equal inheritance, with tribal communities exempt.",
-   "static": "Article 44, a Directive Principle, asks the State to secure a uniform civil code; Article 37 makes it non-enforceable. Marriage and succession are in Entry 5 of the Concurrent List, so States can legislate. Uttarakhand passed a code in 2024; Goa follows a Portuguese-era civil code.",
-   "ask": "Prelims: the UCC is a Directive Principle but not a Gandhian one (2012). Mains GS-I and II: uniformity versus diversity.",
-   "hook": "44 asks, 37 says no court can force it."
+   "sec": "Economy",
+   "top": true,
+   "title": "Model Bilateral Investment Treaty",
+   "why": "The Cabinet approved a new model text to replace the 2015 one.",
+   "pts": [
+    "A **BIT** is an agreement between two countries to protect each other's investors.",
+    "The new model aims at stronger investor protection and **faster dispute resolution**.",
+    "It gives foreign investors certain guarantees when disputes arise."
+   ]
   },
   {
    "sec": "S&T",
-   "pri": "High",
-   "title": "LLMjacking: stealing access to AI models",
-   "news": "Hackers steal API keys or cloud logins and run AI at the victim's cost. One Mumbai firm's monthly bill reportedly rose from ₹1 lakh to ₹3.15 crore.",
-   "static": "An API key is a digital password that lets one program use another. Infostealer malware harvests such secrets. Earlier 'cryptojacking' stole computing power to mine cryptocurrency. Hacking is punished under Sections 43 and 66 of the IT Act, 2000. The IndiaAI Mission funds shared computing and Indian models.",
-   "ask": "Prelims: what LLMs do and that their output is not unbiased (2026). Mains GS-III: new cyber threats; short-lived keys and spending limits as safeguards.",
-   "hook": "Cryptojacking mined coins, LLMjacking burns tokens."
+   "top": false,
+   "title": "DRDO's autonomous underwater vehicle (HEAUV)",
+   "why": "The High Endurance Autonomous Underwater Vehicle completed deep-dive trials in the Arabian Sea.",
+   "pts": [
+    "It navigates by itself, with an Indian-made autopilot and **sonar** that detects targets and maps the seabed.",
+    "Labs: **NSTL** and **NPOL** (naval labs of DRDO) and **CAIR** (artificial intelligence and robotics); built with the Navy and Cochin Shipyard.",
+    "Do not confuse it with **Matsya-6000**, a crewed submersible for three under the Deep Ocean Mission (background)."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "top": false,
+   "title": "Ladakh hill councils and the Sixth Schedule",
+   "why": "The Lieutenant-Governor nominated 13 members before the councils' first meetings on December 28.",
+   "pts": [
+    "Ladakh's hill councils have **100 elected constituencies and 21 nominated seats**; nominated members can vote.",
+    "A **Chief Executive Councillor** heads each council.",
+    "The councils are created by a 1997 law, **not by the Sixth Schedule** (background).",
+    "Sixth Schedule States: **Assam, Meghalaya, Tripura, Mizoram**, under Art. 244(2) (background).",
+    "Ladakh is a Union Territory **without a legislature** (background)."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "top": false,
+   "title": "Private members' Bills and the Places of Worship Act",
+   "why": "MPs introduced a record 154 private members' Bills in the Lok Sabha on December 24; one seeks to repeal the 1991 Act.",
+   "pts": [
+    "A **private member** is any MP who is not a Minister. Few such Bills become law; most are withdrawn or lapse.",
+    "Previous record: 145 Bills on December 3, 2021.",
+    "**Places of Worship (Special Provisions) Act, 1991**: keeps the religious character of a place as it was on **August 15, 1947**.",
+    "The **Ayodhya** dispute was kept outside the Act."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "top": false,
+   "title": "Article 142: 'complete justice'",
+   "why": "The Supreme Court used it to order the appointment of a Scheduled Caste woman as a district judge in Delhi.",
+   "pts": [
+    "**Art. 142** lets the Supreme Court pass any order needed to do complete justice in a case before it.",
+    "Only the Supreme Court has this power; High Courts do not (background).",
+    "District judges are appointed under **Art. 233** by the Governor in consultation with the High Court (background)."
+   ]
   },
   {
    "sec": "S&T",
-   "pri": "Med",
-   "title": "DRDO's underwater drone completes deep dives",
-   "news": "The High Endurance Autonomous Underwater Vehicle finished three days of trials in the Arabian Sea, finding targets and mapping the seabed with Indian sonar. NSTL, NPOL, CAIR, the Navy and Cochin Shipyard took part.",
-   "static": "An autonomous vehicle steers itself; a remotely operated one is controlled through a cable. Sonar uses sound because radio waves fade quickly in sea water. NSTL is in Visakhapatnam, NPOL in Kochi and CAIR in Bengaluru.",
-   "ask": "Prelims: do not confuse it with Matsya-6000, a crewed submersible for three under the Deep Ocean Mission of the Earth Sciences Ministry (2026). Mains GS-III: indigenous defence technology.",
-   "hook": "HEAUV has no crew, Matsya carries three."
+   "top": false,
+   "title": "Assisted reproduction and surrogacy laws",
+   "why": "Karnataka ordered inspections of fertility clinics after an illegal egg-harvesting racket in Telangana.",
+   "pts": [
+    "Two laws apply: the **Assisted Reproductive Technology (Regulation) Act, 2021** and the **Surrogacy (Regulation) Act, 2021**.",
+    "They cover ART clinics, ART banks (which store eggs and sperm), IVF centres and surrogacy clinics, all of which must be registered.",
+    "An **oocyte** is an egg cell. Paying women to donate eggs through brokers is illegal.",
+    "Only **altruistic** surrogacy is allowed; commercial surrogacy is banned (background)."
+   ]
+  },
+  {
+   "sec": "S&T",
+   "top": false,
+   "title": "LLMjacking and India's own AI models",
+   "why": "A report on hackers stealing access to AI models and computing power.",
+   "pts": [
+    "**LLMjacking**: stealing **API keys** or cloud logins to run large language models at the victim's cost.",
+    "Infostealer malware collects passwords and keys from infected computers; they are sold on dark-web markets.",
+    "Earlier, hackers stole computing power to mine cryptocurrency (**cryptojacking**).",
+    "**Sarvam AI** was chosen under the **IndiaAI Mission** to build a sovereign (Indian) large language model."
+   ]
+  }
+ ],
+ "mains": [
+  {
+   "gs": "GS-II",
+   "title": "India-Bangladesh ties and Sheikh Hasina's return",
+   "why": "Ms. Hasina plans to enter Bangladesh at Benapole on December 28; Dhaka wants extradition instead.",
+   "kw": [
+    "neighbourhood first",
+    "non-interference",
+    "extradition versus political asylum",
+    "fair trial",
+    "water diplomacy"
+   ],
+   "pts": [
+    "She has been in India since **August 5, 2024**. Bangladesh's **International Crimes Tribunal** sentenced her to death in November 2025.",
+    "Crossing: **Petrapole** (India) and **Benapole** (Bangladesh).",
+    "Costs to India: the **Ganga Water Treaty** has lapsed, most of 50 bilateral mechanisms are stalled, border trade is disrupted.",
+    "The editorial's way forward: talks on her safe return, fair treatment by Dhaka, no appearance of interference by Delhi, and renewal of the Ganga treaty."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "Custodial 'encounter' deaths",
+   "why": "Seven accused have died in police firing in West Bengal since July; several were already in custody.",
+   "kw": [
+    "rule of law",
+    "due process (Art. 21)",
+    "instant justice",
+    "custodial accountability",
+    "judicial inquiry"
+   ],
+   "pts": [
+    "The law requires a **judicial inquiry** into a death in custody: **Sec 196(2) of the BNSS**.",
+    "A High Court can enforce this under **Art. 226**.",
+    "Precedent: the **Sirpurkar Commission** rejected the police's self-defence claim in the 2019 Hyderabad case and recommended prosecution of 10 personnel.",
+    "State Human Rights Commissions can call for case reports; in Uttar Pradesh none of 74 completed magisterial inquiries (by 2020) went against the police.",
+    "Root causes named by the editorial: slow trials and public approval of 'instant' justice."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "Uniform Civil Code: Odisha's proposal",
+   "why": "The Odisha Law Commission recommended a State code on marriage, divorce and inheritance.",
+   "kw": [
+    "Art. 44",
+    "gender justice",
+    "legal pluralism",
+    "customary law",
+    "consensus building"
+   ],
+   "pts": [
+    "Proposals: compulsory registration of all marriages and of live-in relationships; equal rights in inheritance.",
+    "**Tribal communities are exempt** because their customary laws have constitutional protection.",
+    "Children born of live-in relationships get the same protection.",
+    "**Art. 44** is a Directive Principle and cannot be enforced in court (background)."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "NRC in Manipur",
+   "why": "The BJP announced a National Register of Citizens for Manipur; its ally, the Naga People's Front, wants consensus first.",
+   "kw": [
+    "cut-off year",
+    "documentary proof of citizenship",
+    "ethnic trust",
+    "illegal migration",
+    "due process"
+   ],
+   "pts": [
+    "Manipur's Assembly passed resolutions for an NRC in 2022, 2024 and 2026; the State Home Minister proposes **1951** as the base year.",
+    "The first NRC was compiled with the **1951 Census**, for administrative use and not to decide citizenship.",
+    "Assam's NRC, updated in **2019** on the Supreme Court's directions, left out over 19 lakh of 3.29 crore applicants.",
+    "Manipur became a State in **1972**. Census 2027 is deferred there."
+   ]
   }
  ],
  "quick": [
-  "Model Bilateral Investment Treaty: the Cabinet approved a new text replacing the 2015 one, with stronger protection and faster dispute resolution.",
-  "Article 142: the SC ordered the appointment of a Scheduled Caste woman as a Delhi district judge to do 'complete justice' (Article asked in 2019).",
-  "Meghalaya: at least eight died in an illegal rat-hole coal mine in East Jaintia Hills; the NGT banned rat-hole mining in 2014.",
-  "J&K: under Section 24 of the 2019 Act, members take oath before the L-G or his appointee; Congress wants the five nominees' oath held back.",
-  "The JPCs on simultaneous elections (129th Amendment Bill, 2024) and the Viksit Bharat Shiksha Adhishthan Bill may get time till the Budget Session's last day.",
-  "CAG on MGNREGA in Uttar Pradesh (2019-24), as cited by the Congress: only 2-7% of households seeking work got the full 100 days.",
-  "An Interpol Silver Notice traces criminal assets; a Red Notice seeks a person's arrest. India's NCB obtained a Silver Notice in a drug case.",
-  "The Public Accounts Committee (22 members: 15 Lok Sabha, 7 Rajya Sabha; size asked in 2013) wants an independent highway toll regulator like AERA for airports.",
-  "Lachit Borphukan, the Ahom general of the Battle of Saraighat (1671), now gives his name to the CRPF centre at Neemuch, Madhya Pradesh."
+  "**Lachit Borphukan**: 17th-century **Ahom** general; the CRPF centre at Neemuch (Madhya Pradesh) now carries his name.",
+  "**Sashastra Seema Bal** marked its 63rd Raising Day; it guards the Nepal and Bhutan borders (background).",
+  "**Public Accounts Committee** wants an independent toll regulator for National Highways, like AERA for airports, and FASTag-linked refunds.",
+  "**Windfall tax** on fuel exports is the Special Additional Excise Duty (**SAED**); the oil industry wants it removed.",
+  "**Rat-hole coal mining**: at least eight workers died in an illegal mine in East Jaintia Hills, Meghalaya.",
+  "**Good Governance Day** is December 25, the birth anniversary of Atal Bihari Vajpayee.",
+  "The JPCs on simultaneous elections (Constitution (129th Amendment) Bill, 2024) and the Viksit Bharat Shiksha Adhishthan Bill may get more time.",
+  "**Global Capability Centres**: about 2,100 in India, employing 2.3-2.4 million people.",
+  "Places: **Gedaref** (eastern Sudan, near Ethiopia); Taiwan cited the **UN Convention on the Law of the Sea** against a Chinese drill."
  ],
  "recall": [
   {
