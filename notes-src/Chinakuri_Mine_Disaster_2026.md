@@ -73,6 +73,8 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 <div class="upd">
 
+**28 Dec 2026.** Editorial 'Hazardous dive': a Parliamentary Standing Committee flagged staff shortages in the Directorate General of Mines Safety. It lists earlier disasters: about 30 dead in Meghalaya (February 2026), nine in Dima Hasao, Assam (January 2025), and the Silkyara (2023) and Srisailam (2025) tunnel collapses.
+
 **27 Dec 2026.** Eastern Coalfields handed cheques of ₹25 lakh each to the families of 10 victims; 42 are confirmed dead and about 20 remain missing. In Meghalaya, rescuers used drones at the Thangsko rat-hole mine; police filed a case under the Mines and Minerals (Development and Regulation) Act and the Explosive Substances Act, and a High Court-appointed panel on illegal coal trade sought a report.
 
 **26 Dec 2026.** Dewatering starts with one submersible pump; a second was due on December 26. All 36 recovered bodies are identified by DNA and handed over; six of 42 located remain inside. Separately, at least eight workers from Assam died in an explosion in an illegal rat-hole mine at Thangkso, East Jaintia Hills, Meghalaya, on December 24. The NGT banned rat-hole mining in 2014 (background, not from the paper).

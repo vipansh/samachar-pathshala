@@ -75,6 +75,8 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 
 <div class="upd">
 
+**28 Dec 2026.** The Lok Sabha debates tribal rights on December 28 under Rule 193 (short-duration discussion, no motion or vote). 10.46 lakh Forest Rights Act claims were pending on October 31. The Congress also raised the Great Nicobar project, where the Tribal Council says it is being pressed to give up an ancestral village near Galathea Bay.
+
 **27 Dec 2026.** The State committee under Minister Ramvichar Netam held its first meeting: 32% ST reservation will apply in recruitment under the Supreme Court's interim order of May 1, 2023; a PESA task force chaired by the Chief Minister and an implementation committee under the Chief Secretary were set up. Explainer facts: the Samaj is an umbrella of 42 groups; the 2012 roster (ST 32%, SC 12%, OBC 14%, total 58%) was struck down in 2022; other demands include a separate Adivasi religious code in the Census and exemption from the Uniform Civil Code.
 
 **26 Dec 2026.** Chief Minister Vishnu Deo Sai says the Sarva Adivasi Samaj did not intend to vandalise the Assembly and wants a probe. In Odisha, the State Law Commission recommends a Uniform Civil Code that exempts tribal communities because customary law has constitutional protection.

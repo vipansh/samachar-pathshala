@@ -75,6 +75,8 @@ How many of the statements given above are correct?
 
 <div class="upd">
 
+**28 Dec 2026.** The Congress alleged that voters from Bihar are being enrolled in Uttar Pradesh across 20 border constituencies, citing a newspaper investigation, and sought an impartial probe; an article also cited alleged arbitrary deletions during the revision as a cause of distrust.
+
 **26 Dec 2026.** Karnataka's State Election Commission will use the post-SIR Assembly rolls (published October 27) as the mother roll for taluk and zilla panchayat elections, with no fresh enumeration. Draft lists come on January 18, 2027 and final lists on February 2. Local body polls are run by the State Election Commission (Art. 243K), not the ECI (background).
 
 **25 Dec 2026.** Delhi: 47.56 lakh electors were marked absent, shifted, dead or duplicate (ASDD) and left out of the draft roll. After the SC's directions of Dec 16 they can submit enumeration forms until December 31; only 857 had done so by Dec 23, 265 of them from people marked 'dead'. About 75% of Form 6 and 58% of Form 7 applications were accepted. Final roll: February 1, 2027.

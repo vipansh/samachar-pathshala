@@ -43,7 +43,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "note": "Chinakuri_Mine_Disaster_2026.md"
   },
@@ -102,7 +103,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-28"
    ],
    "note": "Winter_Session_2026.md"
   },
@@ -155,7 +157,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "note": "Chhattisgarh_Tribal_Rights_2026.md"
   },
@@ -299,7 +302,8 @@
     "2026-12-21",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "note": "India_Bangladesh_2026.md"
   },
@@ -313,7 +317,8 @@
   {
    "topic": "Shipping and ports",
    "days": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-28"
    ],
    "note": null
   },
@@ -321,7 +326,8 @@
    "topic": "Encounter killings and custody deaths",
    "days": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "note": null
   },
@@ -365,7 +371,8 @@
    "topic": "Rat-hole mining, Meghalaya",
    "days": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "note": null
   },
@@ -401,6 +408,34 @@
    "topic": "Indian Sign Language",
    "days": [
     "2026-12-27"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Great Nicobar project",
+   "days": [
+    "2026-12-28"
+   ],
+   "note": null
+  },
+  {
+   "topic": "India-US trade deal",
+   "days": [
+    "2026-12-28"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Reservation and Article 16",
+   "days": [
+    "2026-12-28"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Outer solar system missions",
+   "days": [
+    "2026-12-28"
    ],
    "note": null
   }
