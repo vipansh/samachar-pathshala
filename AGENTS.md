@@ -47,3 +47,11 @@ You are continuing a UPSC preparation project for one user. Read this file first
 ## Open items
 
 - A duplicate "Question text" tab remains in the Claude Sheets copy of the analysis; the user has not said whether to delete it.
+
+## When to write a topic note (decided 28 Dec 2026)
+
+The user does not want to be asked. When a story has run 3 or more days without a note, decide yourself:
+- Run `tools/pyq_find.py` on the concept behind it. Write a note if the concept is a high-yield type (a law or scheme with parameters, a body, a constitutional safeguard, a treaty) or has past questions.
+- If an existing note already covers the concept, add a section there and point the topic to it in `topics.json` (rat-hole mining went into the Chinakuri mine note).
+- If there is no statutory or constitutional hook and no past question (coaching regulation, 28 Dec), write no note; keep it in the daily pages.
+Then say in the reply what was decided and why.

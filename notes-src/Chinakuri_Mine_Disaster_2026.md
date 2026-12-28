@@ -23,6 +23,8 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 - **Disaster management hooks:** Disaster Management Act, 2005 (amended 2025); NDRF; the 1958 Chinakuri blast (175 dead) led to India's first National Conference on Safety in Mines. Deaths in coal mines rose from 28 (2022) to 54 (2025); Coal India averaged 196 a year in 1975-79.
 - **Workers:** the Occupational Safety, Health and Working Conditions Code, 2020 subsumes the Mines Act once notified; contract labour under the 1970 Act; ILO Convention 176 (mine safety, 1995) is **not ratified** by India.
 
+- **Rat-hole mining (Meghalaya):** coal is dug by hand through narrow tunnels, mostly in the **East Jaintia Hills**. The **National Green Tribunal banned it in 2014**; it continues illegally because cement and power plants buy the coal. The NGT is a **statutory** body under the 2010 Act (asked in 2012 and 2018). Illegal mining is prosecuted under the **Mines and Minerals (Development and Regulation) Act, 1957**. Meghalaya is a **Sixth Schedule** State, where land is largely held by communities and individuals, which is why regulation is weak (background).
+
 ## 2. How UPSC has asked this (2012–2026)
 
 <div class="pyq">
@@ -73,7 +75,7 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 <div class="upd">
 
-**28 Dec 2026.** Editorial 'Hazardous dive': a Parliamentary Standing Committee flagged staff shortages in the Directorate General of Mines Safety. It lists earlier disasters: about 30 dead in Meghalaya (February 2026), nine in Dima Hasao, Assam (January 2025), and the Silkyara (2023) and Srisailam (2025) tunnel collapses.
+**28 Dec 2026.** Rat-hole mining is now tracked in this note (see section 1). Editorial 'Hazardous dive': a Parliamentary Standing Committee flagged staff shortages in the Directorate General of Mines Safety. It lists earlier disasters: about 30 dead in Meghalaya (February 2026), nine in Dima Hasao, Assam (January 2025), and the Silkyara (2023) and Srisailam (2025) tunnel collapses.
 
 **27 Dec 2026.** Eastern Coalfields handed cheques of ₹25 lakh each to the families of 10 victims; 42 are confirmed dead and about 20 remain missing. In Meghalaya, rescuers used drones at the Thangsko rat-hole mine; police filed a case under the Mines and Minerals (Development and Regulation) Act and the Explosive Substances Act, and a High Court-appointed panel on illegal coal trade sought a report.
 
