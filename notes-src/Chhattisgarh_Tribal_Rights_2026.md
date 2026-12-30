@@ -75,6 +75,8 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 
 <div class="upd">
 
+**30 Dec 2026.** Both Houses debated tribal rights. The Opposition walked out of the Rajya Sabha over the Tribal Affairs Minister's words; the Lok Sabha Speaker cited Article 105 and Rule 353 against unsubstantiated allegations. MPs noted that over 120 communities have joined the ST list since 2011 while reserved seats will follow the 2011 Census. Mr. Kharge said tribal reservation in Chhattisgarh fell from 32% to 20%.
+
 **28 Dec 2026.** The Lok Sabha debates tribal rights on December 28 under Rule 193 (short-duration discussion, no motion or vote). 10.46 lakh Forest Rights Act claims were pending on October 31. The Congress also raised the Great Nicobar project, where the Tribal Council says it is being pressed to give up an ancestral village near Galathea Bay.
 
 **27 Dec 2026.** The State committee under Minister Ramvichar Netam held its first meeting: 32% ST reservation will apply in recruitment under the Supreme Court's interim order of May 1, 2023; a PESA task force chaired by the Chief Minister and an implementation committee under the Chief Secretary were set up. Explainer facts: the Samaj is an umbrella of 42 groups; the 2012 roster (ST 32%, SC 12%, OBC 14%, total 58%) was struck down in 2022; other demands include a separate Adivasi religious code in the Census and exemption from the Uniform Civil Code.

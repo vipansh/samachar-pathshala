@@ -75,6 +75,8 @@ How many of the statements given above are correct?
 
 <div class="upd">
 
+**30 Dec 2026.** Jharkhand's final roll: 44.86 lakh names removed, 10.67 lakh added, 2.30 crore electors (2.65 crore before the revision); appeals lie within 15 days. In Delhi, voters dropped as 'absent, shifted, dead or duplicate' can refile forms until December 31, but many did not know. An MP said some Uttar Pradesh voters are listed 14 times.
+
 **28 Dec 2026.** The Congress alleged that voters from Bihar are being enrolled in Uttar Pradesh across 20 border constituencies, citing a newspaper investigation, and sought an impartial probe; an article also cited alleged arbitrary deletions during the revision as a cause of distrust.
 
 **26 Dec 2026.** Karnataka's State Election Commission will use the post-SIR Assembly rolls (published October 27) as the mother roll for taluk and zilla panchayat elections, with no fresh enumeration. Draft lists come on January 18, 2027 and final lists on February 2. Local body polls are run by the State Election Commission (Art. 243K), not the ECI (background).

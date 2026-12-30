@@ -55,3 +55,22 @@ The user does not want to be asked. When a story has run 3 or more days without 
 - If an existing note already covers the concept, add a section there and point the topic to it in `topics.json` (rat-hole mining went into the Chinakuri mine note).
 - If there is no statutory or constitutional hook and no past question (coaching regulation, 28 Dec), write no note; keep it in the daily pages.
 Then say in the reply what was decided and why.
+
+## Pick by question form, not by subject (30 Dec 2026, after the user's second complaint)
+
+The user said the pages still mapped articles to subjects. From 30 Dec the method is:
+
+1. For each story ask: **which past question has this same form?** The 184 news-linked questions of 2022–26 (`pyq-analysis/data/final.json`, fields `News event` and `Topic`) show how UPSC converts news:
+   - a **law or Bill** → the constitutional or Centre-State point under it (Model Prisons Act → prisons are a State subject, 2023; Meitei order → who declares an ST, 2024; mining ruling → minor minerals, 2019 and 2025)
+   - a **report, index or guideline** → its publisher, method and numbers (WHO air quality limits, 2022; poverty index, 2026)
+   - a **global body or scheme** → what it is and its parameters (SAF feedstocks, 2024; Montreal Convention, 2026)
+   - a **government scheme** → Ministry, outlay, targets
+   - a **place in the news** → what it borders or links (asked every year)
+   - a **term in the news** → its definition (CBDC, NFT, LLM)
+   - an **economic event** → the mechanism (G-Secs, RBI income, credit-deposit ratio)
+   - a **defence or space system** → its type
+   - **species, site, sport** (chess was asked in 2023 and 2025)
+2. Run `tools/pyq_find.py` for each candidate. Keep an item only if the same concept or the same form was asked. Otherwise drop it or make it a quick fact.
+3. Write the points that such a question tests, including the **trap** UPSC used (the false statement), not a summary of the article.
+4. New optional fields on a Prelims item: `kind` (the question form, shown as the tag in place of the subject; `sec` now only sets the colour) and `pyq` (a short grey note such as "Asked: 2019, 2025" or "Same form: 2024").
+5. Rank `top` by strength of the past-question match, not by how big the story is.

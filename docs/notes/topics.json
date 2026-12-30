@@ -56,7 +56,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-25",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "note": "Delimitation_and_Womens_Reservation_2026.md"
   },
@@ -79,7 +80,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-30"
    ],
    "note": "SIR_Electoral_Rolls_2026.md"
   },
@@ -104,7 +106,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-30"
    ],
    "note": "Winter_Session_2026.md"
   },
@@ -125,7 +128,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "note": "El_Nino_Drought_2026.md"
   },
@@ -144,7 +148,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-30"
    ],
    "note": "Bank_Cyber_Attacks_2026.md"
   },
@@ -158,7 +163,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-30"
    ],
    "note": "Chhattisgarh_Tribal_Rights_2026.md"
   },
@@ -290,9 +296,10 @@
    "topic": "Ladakh talks and Sixth Schedule",
    "days": [
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-30"
    ],
-   "note": null
+   "note": "Fifth_Sixth_Schedule_Ladakh_2026.md"
   },
   {
    "topic": "India-Bangladesh: Hasina and Ganga treaty",
@@ -303,7 +310,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-30"
    ],
    "note": "India_Bangladesh_2026.md"
   },
@@ -318,7 +326,8 @@
    "topic": "Shipping and ports",
    "days": [
     "2026-12-26",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-30"
    ],
    "note": null
   },
@@ -326,7 +335,8 @@
    "topic": "Encounter killings and custody deaths",
    "days": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "note": "Police_Custody_Deaths_2026.md"
   },
@@ -347,7 +357,8 @@
   {
    "topic": "Uniform Civil Code",
    "days": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-30"
    ],
    "note": null
   },
@@ -362,7 +373,8 @@
   {
    "topic": "AI security and LLMjacking",
    "days": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-30"
    ],
    "note": null
   },
@@ -371,7 +383,8 @@
    "days": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-30"
    ],
    "note": "Chinakuri_Mine_Disaster_2026.md"
   },
@@ -399,7 +412,8 @@
   {
    "topic": "Exam integrity (CLAT, NEET)",
    "days": [
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "note": null
   },
@@ -435,6 +449,76 @@
    "topic": "Outer solar system missions",
    "days": [
     "2026-12-28"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Sustainable aviation fuel and CORSIA",
+   "days": [
+    "2026-12-30"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Air quality standards",
+   "days": [
+    "2026-12-30"
+   ],
+   "note": null
+  },
+  {
+   "topic": "SC and ST lists (Articles 341, 342)",
+   "days": [
+    "2026-12-30"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Illegal mining and minor minerals",
+   "days": [
+    "2026-12-30"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Poverty lines and MPI",
+   "days": [
+    "2026-12-30"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Prison reform and Tihar",
+   "days": [
+    "2026-12-30"
+   ],
+   "note": null
+  },
+  {
+   "topic": "GI Act amendment",
+   "days": [
+    "2026-12-30"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Mahanadi water dispute",
+   "days": [
+    "2026-12-30"
+   ],
+   "note": null
+  },
+  {
+   "topic": "US strikes on Cuba",
+   "days": [
+    "2026-12-30"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Theatre commands",
+   "days": [
+    "2026-12-30"
    ],
    "note": null
   }

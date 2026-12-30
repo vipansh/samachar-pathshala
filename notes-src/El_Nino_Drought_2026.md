@@ -76,6 +76,8 @@ In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; 
 
 <div class="upd">
 
+**30 Dec 2026.** Tamil Nadu declared all 38 districts drought-hit after a weak northeast monsoon (₹3,000 crore relief, ₹3,000 crore for rural jobs). Maharashtra: 325 talukas, about 91% of its area. Karnataka: 226 of 240 taluks; northeast monsoon rain 48% short; it asked the Centre to release disaster funds. The WMO calls this El Niño the strongest since 1950; a study expects a colder, drier, less windy January and worse air in north India.
+
 **25 Dec 2026.** Centre raises guaranteed work from 125 to 175 days in drought areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. A Congress MP seeks ₹30,221 crore for Maharashtra (33 districts, 1.48 crore farmers). Peru mudslide toll reaches 61.
 
 **24 Dec 2026.** Tamil Nadu declares 24 of 38 districts drought-hit and releases ₹1,000 crore.
