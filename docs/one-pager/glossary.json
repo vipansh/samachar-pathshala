@@ -580,5 +580,150 @@
 "Article 368": {
 "f": "Constitution of India",
 "t": "The procedure to amend the Constitution: a special majority of each House, and for federal provisions also ratification by half the States."
+},
+"ISRO": {
+"f": "Indian Space Research Organisation",
+"t": "India's space agency, formed in 1969. It works under the Department of Space, which reports to the Prime Minister. Headquarters: Bengaluru."
+},
+"IN-SPACe": {
+"f": "Indian National Space Promotion and Authorisation Centre",
+"t": "An autonomous body in the Department of Space (2020) that promotes, authorises and supervises private space activity. Based in Ahmedabad."
+},
+"NSIL": {
+"f": "NewSpace India Limited",
+"t": "A government company under the Department of Space, set up in 2019. It sells launches and satellite services and transfers ISRO's technology to industry.",
+"a": [
+"NewSpace India"
+]
+},
+"NavIC": {
+"f": "Navigation with Indian Constellation",
+"t": "India's regional satellite navigation system, earlier called IRNSS. It covers India and about 1,500 km around it. At least four working satellites are needed for a position fix.",
+"a": [
+"IRNSS"
+]
+},
+"PSLV": {
+"f": "Polar Satellite Launch Vehicle",
+"t": "ISRO's four-stage workhorse rocket, mainly for polar and low earth orbits. It launched Chandrayaan-1 and the Mars Orbiter Mission."
+},
+"GSLV": {
+"f": "Geosynchronous Satellite Launch Vehicle",
+"t": "ISRO's three-stage rocket with a cryogenic upper stage, for heavier satellites to high orbits."
+},
+"LVM-3": {
+"f": "Launch Vehicle Mark-3",
+"t": "ISRO's heaviest rocket. It launched Chandrayaan-3 and is chosen for the Gaganyaan crewed flight.",
+"a": [
+"LVM3"
+]
+},
+"Kármán line": {
+"f": "",
+"t": "The boundary taken as the start of space: 100 km above sea level. The air does not stop there; it only gets very thin."
+},
+"Western disturbance": {
+"f": "",
+"t": "A storm born near the Mediterranean and carried to India by the westerly jet stream in winter. It brings rain to the north-west plains and snow to the Himalaya.",
+"a": [
+"western disturbance",
+"western disturbances",
+"Western disturbances"
+]
+},
+"ICIMOD": {
+"f": "International Centre for Integrated Mountain Development",
+"t": "A body for the Hindu Kush Himalaya, set up in 1983 in Kathmandu. Members: Afghanistan, Bangladesh, Bhutan, China, India, Myanmar, Nepal and Pakistan."
+},
+"IIP": {
+"f": "Index of Industrial Production",
+"t": "A monthly index of the volume of industrial output, by the National Statistics Office. Base year 2022-23 since June 2026.",
+"a": [
+"Index of Industrial Production"
+]
+},
+"MoSPI": {
+"f": "Ministry of Statistics and Programme Implementation",
+"t": "The ministry that runs the National Statistics Office. It releases GDP, retail inflation, the IIP and the labour force survey."
+},
+"National Statistics Office": {
+"f": "",
+"t": "The statistical wing of the Statistics Ministry, formed in 2019 by merging the Central Statistics Office and the National Sample Survey Office.",
+"a": [
+"NSO"
+]
+},
+"PMI": {
+"f": "Purchasing Managers' Index",
+"t": "A monthly private survey of companies. Above 50 means activity is growing; below 50 means it is shrinking."
+},
+"RSF": {
+"f": "Rapid Support Forces",
+"t": "A Sudanese paramilitary force that grew out of the Janjaweed militias of Darfur. It has been at war with Sudan's army since April 2023.",
+"a": [
+"Rapid Support Forces"
+]
+},
+"SDG": {
+"f": "Sustainable Development Goals",
+"t": "17 goals with 169 targets, adopted by the UN in 2015, to be met by 2030.",
+"a": [
+"SDGs",
+"Sustainable Development Goals"
+]
+},
+"NBFCs": {
+"f": "Non-banking financial companies",
+"t": "Companies that lend and invest but are not banks. They cannot take demand deposits or issue cheques drawn on themselves, and their deposits are not insured. Most are registered with the RBI.",
+"a": [
+"NBFC"
+]
+},
+"IBC": {
+"f": "Insolvency and Bankruptcy Code, 2016",
+"t": "One law for resolving failed companies. Lenders take control through a committee of creditors; the process must end within 330 days, or the company is liquidated. The National Company Law Tribunal hears company cases."
+},
+"UDAN": {
+"f": "Ude Desh ka Aam Nagrik",
+"t": "The regional air connectivity scheme (2016) of the Civil Aviation Ministry. Fares on part of the seats are capped, and airlines get viability gap funding for three years."
+},
+"Viability gap funding": {
+"f": "",
+"t": "A grant that makes a useful but loss-making project worth running for a private firm.",
+"a": [
+"viability gap funding",
+"VGF"
+]
+},
+"PM SHRI": {
+"f": "PM Schools for Rising India",
+"t": "A centrally sponsored scheme (2022) to upgrade over 14,500 existing schools as models of the National Education Policy, 2020."
+},
+"Geomagnetic storm": {
+"f": "",
+"t": "A disturbance of the Earth's magnetic field caused by a burst of particles from the Sun. It can upset satellites, radio and power grids, and causes auroras.",
+"a": [
+"geomagnetic storm"
+]
+},
+"Monroe Doctrine": {
+"f": "",
+"t": "A US policy of 1823: European powers must not interfere in the Americas. Later used to justify US interventions there."
+},
+"Second Administrative Reforms Commission": {
+"f": "",
+"t": "Set up in 2005 under Veerappa Moily. It gave 15 reports, on ethics in governance, the right to information, local governance and more."
+},
+"Article 48": {
+"f": "Constitution of India",
+"t": "A Directive Principle: organise agriculture and animal husbandry on modern and scientific lines, and in particular preserve and improve breeds and prohibit the slaughter of cows, calves and other milch and draught cattle. It is not enforceable in court."
+},
+"Article 171": {
+"f": "Constitution of India",
+"t": "Composition of State Legislative Councils: at least 40 members and at most one-third of the Assembly's strength.\n- One-third elected by MLAs\n- One-third by local bodies\n- One-twelfth by graduates\n- One-twelfth by teachers\n- The rest (about one-sixth) nominated by the Governor\nParliament can change this by law."
+},
+"Article 142": {
+"f": "Constitution of India",
+"t": "The Supreme Court can pass any order needed to do complete justice in a case before it. High Courts do not have this power."
 }
 }

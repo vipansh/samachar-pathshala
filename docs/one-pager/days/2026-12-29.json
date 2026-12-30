@@ -1,0 +1,498 @@
+{
+ "date": "2026-12-29",
+ "paper": "The Hindu, Delhi edition",
+ "takeaway": "What is new, and the fixed facts under it: NavIC back to four satellites, western disturbances over Kashmir, the new industrial production index, the Motor Vehicles Bill, and Sudan's quarrel with Ethiopia.",
+ "recall_from": "2026-12-26",
+ "prelims": [
+  {
+   "sec": "S&T",
+   "kind": "Space bodies",
+   "top": true,
+   "title": "NavIC, and who does what in India's space sector",
+   "why": "New: NVS-03 brought NavIC back to its working minimum; rocket-making is being handed to industry.",
+   "pts": [
+    "**NVS-03** (October 30, 2026, on **GSLV-F18**) took **NavIC** back to **four** working satellites, the least needed to fix a position on its own.",
+    "**ISRO** does research and missions. **IN-SPACe** promotes and authorises private companies. **NSIL** is the government company that sells and transfers ISRO's technology.",
+    "Plan: ISRO stops building rockets and routine satellites. **PSLV** and **LVM-3** go to industry.",
+    "New launch site: **Kulasekarapattinam**, Tamil Nadu (about ₹986 crore).",
+    "**PSLV-C62** failed on January 12, 2026, after a PSLV failure in 2025."
+   ],
+   "more": [
+    "## NavIC",
+    "- Navigation with Indian Constellation, earlier called IRNSS. Designed for 7 satellites: 3 geostationary and 4 geosynchronous.",
+    "- Covers India and about 1,500 km beyond its borders. It is regional, not global.",
+    "- Second-generation (NVS) satellites carry an Indian atomic clock and add the L1 signal, which ordinary phones can use.",
+    "## Other navigation systems",
+    "- Global: GPS (US), GLONASS (Russia), Galileo (European Union), BeiDou (China).",
+    "- Regional: NavIC (India), QZSS (Japan).",
+    "- GAGAN is different: it corrects GPS signals over India for aircraft.",
+    "## The bodies",
+    "- **Department of Space**: directly under the Prime Minister.",
+    "- **IN-SPACe**: set up in 2020; an autonomous, single-window body in the Department of Space; based in Ahmedabad.",
+    "- **NSIL**: a government company set up in 2019; ISRO's commercial arm.",
+    "- **Indian Space Policy, 2023**: opened the whole range of space activity to private firms.",
+    "## Rockets",
+    "- **PSLV**: four stages, solid and liquid by turns; the workhorse for polar orbits.",
+    "- **GSLV**: three stages with a cryogenic upper stage; for heavier satellites to high orbits.",
+    "- **LVM-3**: the heaviest; launched Chandrayaan-3; chosen for Gaganyaan.",
+    "- **SSLV**: small satellites at short notice. Kulasekarapattinam is meant mainly for it: a rocket can fly straight south from there without turning to avoid Sri Lanka.",
+    "## Traps",
+    "- NavIC covers about 1,500 km beyond India, not 5,500 km (the 2018 trap).",
+    "- IN-SPACe is not a company; NSIL is.",
+    "## For Mains",
+    "Keywords: space economy versus space programme, anchor customer, technology transfer, loss of institutional knowledge, public returns on public money, underspending by the Department of Space."
+   ],
+   "pyq": "Asked 2018, 2023: navigation systems",
+   "pyqs": [
+    {
+     "id": "2018-61",
+     "why": "Only statement 1 is right. The system covers about 1,500 km beyond India, not 5,500, and it is regional, not global."
+    },
+    {
+     "id": "2023-57",
+     "why": "Japan has its own system, QZSS. Australia, Canada and Israel do not."
+    }
+   ]
+  },
+  {
+   "sec": "Geography",
+   "kind": "Climate",
+   "top": true,
+   "title": "Western disturbances and Kashmir's record December snow",
+   "why": "New: a run of western disturbances gave Srinagar its heaviest December snowfall in a decade; Sonamarg got over 10 feet.",
+   "pts": [
+    "A **western disturbance** is a storm from the **Mediterranean** region, carried east by the **subtropical westerly jet stream**. It brings winter rain and snow to north-west India.",
+    "It helps the **rabi** crop, mainly wheat, and refills the snow that feeds Himalayan rivers.",
+    "**ICIMOD**: snow stayed on the ground for less time than normal across the Hindu Kush Himalaya for the **fourth year running**.",
+    "Tunnels in the news: **Z-Morh** (to Sonamarg), **Navyug** and **Jawahar** (Banihal to Qazigund, through the **Pir Panjal**).",
+    "The **Udhampur-Srinagar-Baramulla** rail link kept working when the roads closed."
+   ],
+   "more": [
+    "## How it works",
+    "- It is an extratropical storm: it forms where cold and warm air meet, not over a warm tropical sea.",
+    "- It picks up moisture from the Mediterranean, the Caspian and the Black Sea, then from the Arabian Sea.",
+    "- The Himalaya force the air up: snow on the hills, light rain on the plains.",
+    "- Most active from December to March, several a month.",
+    "## Good and bad",
+    "- Good: rain for wheat, apple orchards and glaciers.",
+    "- Bad: avalanches, hail on standing crops, and dense fog and cold waves once the storm has passed.",
+    "- When one meets monsoon air, it can cause floods, as in Uttarakhand in 2013.",
+    "## Tunnels and rail",
+    "- **Zoji La tunnel**: being built between Sonamarg and Drass to keep the Srinagar-Leh road open all year.",
+    "- **Z-Morh (Sonamarg) tunnel**: opened in January 2025, in Ganderbal district.",
+    "- **Chenab bridge**, on the Kashmir rail link: the world's highest railway arch bridge; opened in June 2025.",
+    "## ICIMOD",
+    "Based in Kathmandu. Eight members: Afghanistan, Bangladesh, Bhutan, China, India, Myanmar, Nepal and Pakistan.",
+    "## Traps",
+    "- A western disturbance is not a tropical cyclone and has no eye.",
+    "- Tamil Nadu's winter rain comes from the northeast monsoon, not from western disturbances.",
+    "## For Mains",
+    "Keywords: snow drought, cascading risk, climate-resilient infrastructure, avalanche zoning, rail as a lifeline, local volunteers."
+   ],
+   "pyq": "Asked 2015: north-west India's winter rain",
+   "pyqs": [
+    {
+     "id": "2015-66",
+     "why": "Statement 2 is right: the winter rain comes with the westerlies. Statement 1 is wrong because the westerlies blow between about 30° and 60° in each hemisphere, not from 30° N to 60° S."
+    }
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Index",
+   "top": true,
+   "title": "Index of Industrial Production: the new series",
+   "why": "New: industrial growth fell to 2.8% in November, a 13-month low, from 14.2% in October.",
+   "pts": [
+    "The **IIP** is released every month by the **National Statistics Office**, in the Statistics Ministry (MoSPI).",
+    "New series since June 2026: base year **2022-23** in place of 2011-12.",
+    "Four sectors by weight: **manufacturing 76.1%**, mining 11.1%, **electricity and gas supply** 10.9%, **water supply, sewerage and waste** 2.0%. Gas and water are the new entries.",
+    "In November, mining shrank 4.7%; it has shrunk in nine of the last 12 months.",
+    "**Base effect**: growth looks low because the same month last year was high (7%), as the festive season moved."
+   ],
+   "more": [
+    "## What it measures",
+    "The change in the volume of industrial output, not its value and not profit. It is a quick monthly signal; the Annual Survey of Industries gives the detailed yearly picture.",
+    "## Two ways to slice it",
+    "- **By sector**: mining, manufacturing, electricity and gas, water and waste.",
+    "- **By use**: primary goods, capital goods, intermediate goods, infrastructure goods, consumer durables, consumer non-durables.",
+    "- Capital goods hint at investment. Consumer goods hint at demand; both consumer groups shrank in November.",
+    "## What changed in the new series",
+    "- Minor minerals, rare earth minerals, gas supply, and water and waste services were added.",
+    "- Electricity from renewable and non-renewable sources is shown separately.",
+    "- Values are now adjusted for prices with an output producer price index, not the Wholesale Price Index.",
+    "## Do not mix it up",
+    "- **Index of Core Industries**: released by the Office of the Economic Adviser, Commerce and Industry Ministry. It covers only basic industries such as coal, steel, cement and electricity.",
+    "- **PMI**: a private survey of purchasing managers. Above 50 means growth.",
+    "## Traps",
+    "- IIP is not released by the RBI or the Commerce Ministry.",
+    "- Agriculture, construction and most services are outside it.",
+    "## For Mains",
+    "Keywords: base effect, capacity utilisation, consumption demand, investment cycle, reliable statistics."
+   ],
+   "pyq": "Asked 2012, 2015: core industries",
+   "pyqs": [
+    {
+     "id": "2015-8",
+     "why": "Electricity had the highest weight in the series used in 2015. In the 2011-12 series that followed, refinery products had the highest."
+    },
+    {
+     "id": "2012-89",
+     "why": "Cement, fertilizers, natural gas and refinery products are core industries. Textiles are not."
+    }
+   ]
+  },
+  {
+   "sec": "Polity",
+   "kind": "Law",
+   "top": true,
+   "title": "Motor Vehicles (Amendment) Bill, 2026",
+   "why": "New: introduced in the Lok Sabha on December 28 and sent to a Standing Committee.",
+   "pts": [
+    "**Points system**: traffic offences add points to a licence; too many points mean suspension or cancellation.",
+    "Speeding: warning up to **20%** over the limit, fine up to **50%**, double fine above that.",
+    "Age **16** and above may ride low-power electric two-wheelers (up to 1,500 watts and 40 km/h). Drivers of **75** and above must pass a driving test to renew.",
+    "Motor vehicles are in the **Concurrent List**; **national highways** are in the **Union List**.",
+    "Road deaths in 2025: about **1.85 lakh**. Two-wheeler users were **47.7%**, and 67% of those had no helmet."
+   ],
+   "more": [
+    "## Who controls what",
+    "- **Concurrent List, Entry 35**: mechanically propelled vehicles and the principles for taxing them. So Parliament made the Motor Vehicles Act, 1988, and States run licensing and enforcement.",
+    "- **State List**: taxes on vehicles, other roads, police.",
+    "- **Union List, Entry 23**: national highways.",
+    "## The 2019 amendment",
+    "- Higher fines, protection for **Good Samaritans** who help victims, a National Road Safety Board, compulsory recall of faulty vehicles.",
+    "- Cashless treatment in the **golden hour**, the first hour after a crash.",
+    "## Also in the 2026 Bill",
+    "- Registration valid for 15 years from purchase, then renewable.",
+    "- A private vehicle can stay in another State for five years before re-registration; it is one year now.",
+    "- Claims tribunals can give interim relief to victims.",
+    "## Global goals",
+    "- UN Decade of Action for Road Safety, 2021-30: halve road deaths and injuries by 2030.",
+    "- **Stockholm Declaration** (2020) set the same target.",
+    "- WHO: a correctly worn helmet cuts the risk of death in a crash by more than six times.",
+    "## Traps",
+    "- 'Road Accidents in India' is published by the Road Transport Ministry, not by the National Crime Records Bureau.",
+    "## For Mains",
+    "Keywords: enforcement gap, safe-system approach, graded penalties, cooperative federalism, black spots, behaviour change."
+   ]
+  },
+  {
+   "sec": "Geography",
+   "kind": "Places",
+   "top": true,
+   "title": "Sudan, Ethiopia and the Horn of Africa",
+   "why": "New: Sudan declared Ethiopia an 'aggressor state', accusing it of letting RSF fighters attack from its soil.",
+   "pts": [
+    "Sudan's civil war (since April **2023**) is between the army and the paramilitary **Rapid Support Forces (RSF)**.",
+    "**Gedaref**, where the fighting is, lies in eastern Sudan on the Ethiopian border.",
+    "Sudan's neighbours: Egypt, Libya, Chad, the Central African Republic, South Sudan, Ethiopia, Eritrea. It has a **Red Sea** coast.",
+    "**Ethiopia** is **landlocked**. The **Blue Nile** starts at its **Lake Tana** and meets the **White Nile** at **Khartoum**."
+   ],
+   "more": [
+    "## On the map",
+    "- **Horn of Africa**: Ethiopia, Eritrea, Djibouti and Somalia.",
+    "- **Bab-el-Mandeb**: the strait between Djibouti and Eritrea on one side and Yemen on the other; it joins the Red Sea to the Gulf of Aden.",
+    "- **Port Sudan** is Sudan's main port.",
+    "- Ethiopia lost its coast when Eritrea became independent in 1993.",
+    "## The Nile",
+    "- **White Nile**: from the Lake Victoria region.",
+    "- **Blue Nile**: from Lake Tana; gives most of the Nile's water in the flood season.",
+    "- **Grand Ethiopian Renaissance Dam**: on the Blue Nile near the Sudan border; Africa's largest hydropower dam; opened in 2025. Egypt and Sudan fear for their share of water.",
+    "## Names to place",
+    "- **Darfur**: western Sudan, the RSF's stronghold.",
+    "- **Tigray, Amhara, Oromia**: regions of Ethiopia.",
+    "- **Al-Fashaga**: farmland disputed between Sudan and Ethiopia, in Gedaref.",
+    "## India's link",
+    "Operation Kaveri (2023) brought Indians home from Sudan.",
+    "## Traps",
+    "- South Sudan (2011) is a separate country with no coast.",
+    "- Lake Turkana is mainly in Kenya, not in South Sudan.",
+    "## For Mains",
+    "Keywords: proxy war, humanitarian corridor, Red Sea security, transboundary rivers, failure of regional mediation."
+   ],
+   "pyq": "Asked 2022, 2023, 2024",
+   "pyqs": [
+    {
+     "id": "2024-87",
+     "why": "Sudan's pair is right: the army is fighting a paramilitary force. Argentina's is right too. Turkey never left NATO."
+    },
+    {
+     "id": "2023-97",
+     "why": "None is right. Donbas is in Ukraine, Kachin in Myanmar and Tigray in Ethiopia."
+    },
+    {
+     "id": "2022-88",
+     "why": "Anatolia is in Turkey and Amhara in Ethiopia. Cabo Delgado is in Mozambique and Catalonia in Spain."
+    }
+   ]
+  },
+  {
+   "sec": "S&T",
+   "kind": "Space term",
+   "top": false,
+   "title": "Very-low earth orbit",
+   "why": "New: Chinese institutes listed 136 research questions on running satellites at 100 to 350 km.",
+   "pts": [
+    "**Very-low earth orbit**: roughly below **450 km**. There is no agreed definition. Space is taken to begin at 100 km, the **Kármán line**.",
+    "Gains: stronger signals, direct links to mobile phones, sharper pictures.",
+    "Costs: **drag** pulls satellites down; single **oxygen atoms** damage surfaces and solar panels; cameras see a narrower strip.",
+    "A **geomagnetic storm** heats and swells the upper air. In 2022 it brought down **38 of 49** new Starlink satellites.",
+    "Satellites that burn up leave **aluminium oxides**, which can harm the **ozone layer**."
+   ],
+   "more": [
+    "## Orbits to remember",
+    "- **Low earth orbit**: up to 2,000 km. The International Space Station is at about 400 km; one round takes about 90 minutes.",
+    "- **Medium earth orbit**: 2,000 to 35,786 km. GPS satellites are at about 20,200 km.",
+    "- **Geostationary orbit**: 35,786 km above the equator; one round takes a day, so the satellite seems fixed. Used for TV and weather.",
+    "- **Sun-synchronous polar orbit**: about 600 to 800 km; crosses a place at the same local time each day. Used for earth observation.",
+    "## Space debris",
+    "- **Kessler syndrome**: one collision makes fragments that cause more collisions.",
+    "- In very-low orbit, drag clears debris within months or a few years. In higher orbits it stays for decades.",
+    "- India's aim: debris-free space missions by 2030.",
+    "## Traps",
+    "- Every geostationary satellite is geosynchronous, but not the other way round.",
+    "- A satellite in low orbit moves faster than one in high orbit.",
+    "## For Mains",
+    "Keywords: mega-constellations, orbital crowding, space sustainability, dual-use technology."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "kind": "Constitution",
+   "top": false,
+   "title": "Cow-protection laws and Article 48",
+   "why": "New: Karnataka's 2026 Bill eases the 2020 law; an article says it still ignores what cattle cost a farmer.",
+   "pts": [
+    "**Article 48** (Directive Principle): run farming and animal husbandry on modern lines, improve breeds, and prohibit the slaughter of cows, calves and other milch and draught cattle.",
+    "**Preservation of stock** is a **State List** subject, so laws differ from State to State.",
+    "**Mirzapur Moti Kureshi case (2005)**: a seven-judge Bench upheld a total ban as a reasonable restriction under **Article 19(6)**.",
+    "Limits differ: buffaloes are outside the ban in Uttar Pradesh; the age limit is 16 years in Maharashtra and Gujarat, 10 in Tamil Nadu."
+   ],
+   "more": [
+    "## Where it comes from",
+    "Article 48 was a compromise in the Constituent Assembly: some members wanted a Fundamental Right for the cow. It was placed among the Directive Principles and worded around farming.",
+    "## Directive Principles in brief",
+    "- Part IV, Articles 36 to 51; the idea came from the Irish Constitution.",
+    "- Not enforceable in court, but fundamental in governing the country (Article 37).",
+    "- Article 48A (environment and wildlife) was added by the 42nd Amendment, 1976.",
+    "- Article 51A(g): a citizen's duty of compassion for living creatures.",
+    "## The cases",
+    "- **M.H. Quareshi (1958)**: a ban on cows was valid; a total ban on bulls and bullocks no longer useful was not.",
+    "- **Mirzapur (2005)**: overturned that part.",
+    "## The economics",
+    "- Farmers sell animals that no longer earn; a strict ban pushes this trade underground.",
+    "- Cattle in Karnataka fell from 108 lakh (1992) to 84.6 lakh (2019).",
+    "- **Rashtriya Gokul Mission** (2014) works to conserve indigenous breeds.",
+    "## Traps",
+    "- Article 48 does not name buffaloes.",
+    "- Prevention of cruelty to animals is in the Concurrent List; preservation of stock is in the State List.",
+    "## For Mains",
+    "Keywords: Directive Principles versus right to trade, farmer distress, cow vigilantism, indigenous breeds, evidence-based law."
+   ],
+   "pyq": "Asked 2025: indigenous cattle",
+   "pyqs": [
+    {
+     "id": "2025-30",
+     "why": "Both are right. The Rashtriya Gokul Mission conserves indigenous cattle and buffaloes, and small farmers own most low-yielding animals."
+    }
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Index",
+   "top": false,
+   "title": "SDG India Index and SDG budgeting",
+   "why": "New: NITI Aayog and the CAG gave States one method for linking budgets to the goals (September 2026).",
+   "pts": [
+    "**SDG India Index**: by **NITI Aayog** since 2018; it ranks States. India's score rose from **57** (2018) to **71** (2023-24).",
+    "**SDG budgeting**: each scheme is tagged to the target it serves, so a budget shows results, not only departments.",
+    "**17 goals and 169 targets**, to be met by **2030**.",
+    "States ahead: Haryana, Odisha, Meghalaya, West Bengal."
+   ],
+   "more": [
+    "## The goals",
+    "- Adopted by the UN General Assembly in September 2015 as the 2030 Agenda; in force from January 2016.",
+    "- They followed the eight Millennium Development Goals (2000-2015).",
+    "- They are not legally binding. Countries present Voluntary National Reviews at the UN's High-Level Political Forum.",
+    "## Who does what in India",
+    "- **NITI Aayog**: overall coordination and the India Index.",
+    "- **Statistics Ministry**: the National Indicator Framework, which supplies the data.",
+    "- **UNDP**: technical support.",
+    "## Reading the index",
+    "- Aspirant (0-49), Performer (50-64), Front Runner (65-99), Achiever (100).",
+    "- Kerala and Uttarakhand led in 2023-24.",
+    "## Related budgets",
+    "- **Gender budget**: with the Union Budget since 2005-06.",
+    "- **Outcome budget**: links money to results.",
+    "## Traps",
+    "- The India Index is by NITI Aayog. The global SDG Index is by the Sustainable Development Solutions Network.",
+    "## For Mains",
+    "Keywords: outcome-based budgeting, localisation of the goals, cooperative and competitive federalism, audit of performance, incremental budgeting."
+   ],
+   "pyq": "Asked 2016: deadline and origin",
+   "pyqs": [
+    {
+     "id": "2016-98",
+     "why": "The deadline is 2030, so 2 is right. The goals grew out of the Rio+20 conference of 2012, not the Club of Rome, so 1 is wrong."
+    }
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Mechanism",
+   "top": false,
+   "title": "Why gold and silver fell in 2026",
+   "why": "New: gold is about 30% and silver over 60% below their January 2026 peaks.",
+   "pts": [
+    "Gold pays no interest. When **US bond yields** rise, holding gold means giving up more income (**opportunity cost**), so its price falls.",
+    "Gold is priced in dollars. A **stronger dollar** makes it dearer for others, so demand drops.",
+    "India raised import duty on precious metals from **6% to 15%** in May, which cut demand at home.",
+    "**Central banks** still bought 675 tonnes in nine months, up 6%."
+   ],
+   "more": [
+    "## The chain",
+    "The US Federal Reserve keeps rates high, bond yields rise, money moves to dollar assets, the dollar strengthens, and gold and emerging-market currencies weaken. The rupee closed at 93.51 a dollar on December 28.",
+    "## Why people hold gold",
+    "- **Safe haven**: demand jumps in wars and crises.",
+    "- **Hedge against inflation**: it keeps value when money loses it.",
+    "- Central banks buy it to depend less on the dollar.",
+    "## Gold and India",
+    "- India imports nearly all its gold, so heavy buying widens the current account deficit.",
+    "- A higher duty cuts official imports but makes smuggling pay.",
+    "- Gold is a part of the foreign exchange reserves, along with foreign currency assets, SDRs and the reserve position in the IMF.",
+    "## Traps",
+    "- Bond prices and bond yields move in opposite directions.",
+    "- Silver swings more than gold because it is also an industrial metal (solar panels, electronics).",
+    "## For Mains",
+    "Keywords: safe-haven demand, capital flight, imported inflation, de-dollarisation, current account deficit."
+   ],
+   "pyq": "Asked 2021, 2022: effect of the US Fed",
+   "pyqs": [
+    {
+     "id": "2021-6",
+     "why": "All three move Indian bond yields. US rates matter because foreign investors compare returns."
+    },
+    {
+     "id": "2022-61",
+     "why": "Higher US rates pull money out and raise the cost of foreign loans, so 1 and 2 are right. Devaluation increases currency risk, so 3 is wrong."
+    }
+   ]
+  }
+ ],
+ "mains": [
+  {
+   "gs": "GS-II",
+   "title": "The US strikes on Cuba",
+   "why": "An editorial and a news analysis on the attack of December 28.",
+   "kw": [
+    "sovereign equality",
+    "use of force and the UN Charter",
+    "Monroe Doctrine",
+    "economic blockade",
+    "regime change",
+    "strategic autonomy"
+   ],
+   "pts": [
+    "First openly acknowledged US attack on Cuba since the war of **1898**. The **Bay of Pigs** (1961) was run through exiles.",
+    "The **Monroe Doctrine** (1823) treated the Americas as a US sphere; today's version is called the 'Donroe Doctrine'.",
+    "After the **missile crisis of 1962** the US promised not to invade. The near-total embargo dates from the same year.",
+    "The UN General Assembly has voted against the embargo every year since 1992.",
+    "India voiced deep concern and asked for restraint, respect for sovereignty and a return to dialogue."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "Do graduates need an extra vote?",
+   "why": "An article on seats in State Legislative Councils.",
+   "kw": [
+    "plural voting",
+    "political equality",
+    "bicameralism in States",
+    "Second Administrative Reforms Commission",
+    "representation of expertise"
+   ],
+   "pts": [
+    "**Article 171**: one-third of members elected by MLAs, one-third by local bodies, **one-twelfth by graduates**, **one-twelfth by teachers**; about one-sixth nominated by the Governor.",
+    "Case against: a graduate who teaches can vote three times; the first Lok Sabha was already 58% graduates; no other profession has seats.",
+    "A candidate for a graduate seat need not be a graduate (Supreme Court, 1972).",
+    "The **Second Administrative Reforms Commission** (2007) asked for both quotas to go. Parliament can change the composition by an ordinary law.",
+    "Six States have a Council: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh."
+   ]
+  },
+  {
+   "gs": "GS-III",
+   "title": "Health and education as job creators",
+   "why": "An economics explainer using the input-output table.",
+   "kw": [
+    "employment multiplier",
+    "labour-intensive services",
+    "wage share",
+    "import leakage",
+    "propensity to consume",
+    "human capital"
+   ],
+   "pts": [
+    "**₹1 crore** of public spending creates about **14 jobs** in education and **17** in health.",
+    "Wages take **72%** of education spending and **41%** of health spending, far above the economy's average.",
+    "Little leaks into imports, and wage earners spend more of what they earn, so the money circulates at home.",
+    "Contrast: corporate investment was 10.3% of GDP in 2024-25 against 17.3% in 2007-08, despite tax cuts.",
+    "Use it to argue that social spending is investment, not a subsidy."
+   ]
+  }
+ ],
+ "quick": [
+  "**UN**: Catherine Pollard of Guyana is caretaker Secretary-General from January 1 to February 28, 2027, the first woman to hold the post.",
+  "**Money Bills**: the Rajya Sabha 'returned' the three GST Bills to the Lok Sabha. It cannot reject or amend a Money Bill; it can only suggest changes.",
+  "**IBC**: 1,367 of the 1,885 insolvency cases running in March 2026 had crossed the 330-day limit.",
+  "**UDAN**: 18 airports have no scheduled flights, and 191 routes stopped after their three years of viability gap funding ended.",
+  "**Under-recovery**: the gap between the market price and the subsidised price. It is ₹339.40 on each household LPG cylinder.",
+  "**NBFCs**: the RBI cancelled the registration of eight over digital lending violations.",
+  "**PM SHRI**: 13,692 schools selected so far.",
+  "**Petrapole** is South Asia's largest land port and handles nearly 30% of India-Bangladesh land trade. Under the 2013 extradition treaty, either side can refuse if the offence is of a 'political character'.",
+  "**Light**: candela measures the source, lux the light falling on a surface. Light acts as both wave and particle; its particle is the photon.",
+  "**Ladakh**: five of the eight hill councils now have a Chief Executive Councillor."
+ ],
+ "recall": [
+  {
+   "q": "What does an Interpol Silver Notice track, and what does a Red Notice ask for?",
+   "a": "Silver: assets linked to crime. Red: locate and provisionally arrest a wanted person."
+  },
+  {
+   "q": "True or false: a Red Notice is an international arrest warrant.",
+   "a": "False. It is a request to police worldwide; each country decides what to do."
+  },
+  {
+   "q": "How is the UK carbon border levy worked out?",
+   "a": "Emissions in the product multiplied by the UK carbon price, minus the carbon price already paid at home."
+  },
+  {
+   "q": "True or false: India's Carbon Credit Trading Scheme sets an absolute cap on emissions.",
+   "a": "False. It sets emission-intensity targets, per unit of output. The EU and UK systems use an absolute cap."
+  },
+  {
+   "q": "Name India's first deep-water transhipment port and its main ship-recycling hub.",
+   "a": "Vizhinjam (Kerala) and Alang-Sosiya (Gujarat)."
+  },
+  {
+   "q": "The Atal Tunnel runs under which pass, and the Sela Tunnel gives all-weather access to which town?",
+   "a": "Rohtang Pass (Himachal Pradesh); Tawang (Arunachal Pradesh)."
+  },
+  {
+   "q": "What is a Bilateral Investment Treaty, and what does India's new model aim at?",
+   "a": "An agreement between two countries to protect each other's investors; stronger protection and faster dispute resolution."
+  },
+  {
+   "q": "True or false: Ladakh's hill councils were created under the Sixth Schedule.",
+   "a": "False. They come from a 1997 law. The Sixth Schedule covers Assam, Meghalaya, Tripura and Mizoram."
+  },
+  {
+   "q": "The Places of Worship Act, 1991 freezes the character of a place as on which date, and which dispute was kept out?",
+   "a": "August 15, 1947; the Ayodhya dispute."
+  },
+  {
+   "q": "Which Article lets a court do 'complete justice', and which court has the power?",
+   "a": "Article 142; only the Supreme Court."
+  }
+ ]
+}
