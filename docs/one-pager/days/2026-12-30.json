@@ -40,6 +40,12 @@
     "- Feedstock is wide: even corn grain and sewage sludge qualify (the 2024 question).",
     "## For Mains",
     "Keywords: hard-to-abate sector, drop-in fuel, feedstock security, green premium, farm-residue income, offsetting versus reduction."
+   ],
+   "pyqs": [
+    {
+     "id": "2024-46",
+     "why": "All four qualify. Farm residue, wood waste and sewage sludge are waste feedstock; corn grain counts through the alcohol-to-jet route."
+    }
    ]
   },
   {
@@ -74,12 +80,22 @@
     "- Registration is not compulsory, but an unregistered GI cannot be enforced.",
     "## For Mains",
     "Keywords: rural livelihoods, premium pricing, few authorised users, quality control after registration, biopiracy, 'one district one product'."
+   ],
+   "pyqs": [
+    {
+     "id": "2018-26",
+     "why": "GIs are covered by the WTO's TRIPS agreement, so the 1999 Act was India's way of meeting a WTO obligation."
+    },
+    {
+     "id": "2015-99",
+     "why": "Banaras brocades and the Tirupati laddu are registered GIs; daal-bati-churma is not. The source text of this old paper has lost the numbers 1, 2, 3 before the three items."
+    }
    ]
   },
   {
    "sec": "Geography",
    "kind": "Places",
-   "pyq": "Places asked every year",
+   "pyq": "Places: asked 2026",
    "top": true,
    "title": "Cuba and the Caribbean",
    "why": "New: the US bombed Havana; Cuba cut diplomatic ties; the UN Security Council met.",
@@ -104,6 +120,12 @@
     "Links the Persian Gulf with the Gulf of Oman. Iran is to the north; Oman and the UAE to the south. Ships of Kuwait, Bahrain, Qatar, Iraq, the UAE, Saudi Arabia and Iran must pass through it to reach the open sea (asked in 2026).",
     "## For Mains",
     "Keywords: sovereignty and territorial integrity, use of force without Security Council approval, Monroe Doctrine, strategic autonomy, the Global South."
+   ],
+   "pyqs": [
+    {
+     "id": "2026-40",
+     "why": "Bahrain and Qatar lie inside the Persian Gulf, so their ships must pass Hormuz. Syria is on the Mediterranean and Egypt on the Mediterranean and the Red Sea."
+    }
    ]
   },
   {
@@ -134,6 +156,12 @@
     "- The National Commissions for SCs (Article 338) and STs (Article 338A) are separate constitutional bodies.",
     "## For Mains",
     "Keywords: proportional representation, under-counting, census delay, political empowerment against tokenism, sub-classification."
+   ],
+   "pyqs": [
+    {
+     "id": "2024-84",
+     "why": "The President notifies the list and only Parliament can change it, so statement 1 is wrong. The lists are State-wise, so statement 2 is right."
+    }
    ]
   },
   {
@@ -168,6 +196,16 @@
     "- The national index has 12 indicators, the global one 10.",
     "## For Mains",
     "Keywords: employment intensity of growth, public provisioning, vulnerability, informality, structural transformation, regional concentration of poverty."
+   ],
+   "pyqs": [
+    {
+     "id": "2026-65",
+     "why": "Maternal health and bank account are in NITI Aayog's index only; they are the two it adds to the global ten. So statement 3 is wrong."
+    },
+    {
+     "id": "2019-24",
+     "why": "Poverty lines differ by State because prices differ."
+    }
    ]
   },
   {
@@ -199,6 +237,12 @@
     "The CAQM orders the stages of the GRAP. The Air Quality Early Warning System forecasts very poor days. The SACHET portal of the National Disaster Management Authority sends alerts.",
     "## For Mains",
     "Keywords: airshed approach, year-round emission cuts versus emergency curbs, clean heating, early warning, climate variability."
+   ],
+   "pyqs": [
+    {
+     "id": "2022-44",
+     "why": "Ozone peaks in sunny weather, not bad weather, so 2 is wrong. It is PM2.5, not PM10, that can enter the blood, so 3 is wrong."
+    }
    ]
   },
   {
@@ -232,7 +276,7 @@
   {
    "sec": "S&T",
    "kind": "Defence system",
-   "pyq": "",
+   "pyq": "Asked 2023: missile types",
    "top": false,
    "title": "Pinaka long-range guided rocket",
    "why": "New: the DRDO test-fired it to its full range at Chandipur, Odisha.",
@@ -253,6 +297,12 @@
     "## Traps",
     "- Pinaka is not a ballistic missile.",
     "- A ballistic missile follows a high arc and falls under gravity; a cruise missile flies low under engine power all the way (asked in 2023)."
+   ],
+   "pyqs": [
+    {
+     "id": "2023-58",
+     "why": "Both statements swap the two types. A ballistic missile is rocket-powered at launch and then coasts; a cruise missile flies under jet power all the way. Agni-V is a ballistic missile; BrahMos is a supersonic cruise missile."
+    }
    ]
   }
  ],

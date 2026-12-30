@@ -151,14 +151,14 @@ function render(day,old){
   const fig=i=>i.fig?`<figure class="fig"><img src="${esc(i.fig.src)}" alt="${esc(i.fig.caption||'')}" loading="lazy"><figcaption>${esc(i.fig.caption||'')}</figcaption></figure>`:'';
   const ul=p=>`<ul>${(p||[]).map(x=>`<li>${hl(x)}</li>`).join('')}</ul>`;
   window.__day=day;
-  const pre=(day.prelims||[]).map((i,ix)=>`<article class="it ${i.top?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.top?'hi':''}">${esc(i.kind||i.sec)}</span>${esc(i.title)}${i.pyq?`<span class="pq">${esc(i.pyq)}</span>`:''}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${ul(i.pts)}${fig(i)}${i.more?`<button class="mo" data-k="p" data-i="${ix}">Revise the full concept</button>`:''}</article>`).join('');
+  const pre=(day.prelims||[]).map((i,ix)=>`<article class="it ${i.top?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.top?'hi':''}">${esc(i.kind||i.sec)}</span>${esc(i.title)}${i.pyq?(i.pyqs&&i.pyqs.length?`<button class="pq" data-q="${esc(i.pyqs.map(p=>p.id).join(','))}" data-w="${esc(JSON.stringify(Object.fromEntries(i.pyqs.map(p=>[p.id,p.why||'']))))}">${esc(i.pyq)}</button>`:`<span class="pq">${esc(i.pyq)}</span>`):''}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${ul(i.pts)}${fig(i)}${i.more?`<button class="mo" data-k="p" data-i="${ix}">Revise the full concept</button>`:''}</article>`).join('');
   const mn=(day.mains||[]).map(i=>`<article class="it mn"><h3><span class="tag">${esc(i.gs)}</span>${esc(i.title)}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${i.kw&&i.kw.length?`<p class="kw">${i.kw.map(k=>`<span>${esc(k)}</span>`).join('')}</p>`:''}${ul(i.pts)}</article>`).join('');
   $('#page').innerHTML=`
   <div class="meta"><span><b>${esc(nice(day.date))}</b></span><span>${esc(day.paper)}</span><span>Revise on: <b>${esc(nice(plus(day.date,3)))}</b> (day 4)</span></div>
   <p class="take">${esc(day.takeaway)}</p>
   ${recallBox(day,old)}
   <section class="grid">
-    ${pre?`<h2 class="sech">Prelims facts<small>shaded = most likely · dotted words open an explanation</small></h2>${pre}`:''}
+    ${pre?`<h2 class="sech">Prelims facts<small>shaded = most likely · dotted words and 'Asked' notes open on tap</small></h2>${pre}`:''}
     ${mn?`<h2 class="sech">Mains pointers<small>keywords and points</small></h2>${mn}`:''}
     <div class="box"><h2>Quick facts</h2><ul>${day.quick.map(q=>`<li>${hl(q)}</li>`).join('')}</ul></div>
   </section>

@@ -22,7 +22,12 @@
 #gp .gl{display:inline-block;margin-top:10px;font-weight:600;color:#1d2bd8}
 #gp .gk{margin-top:14px;font-size:13px;color:#555}
 @media(max-width:700px){#gp aside{top:auto;left:0;width:auto;max-height:76vh;border-radius:16px 16px 0 0;box-shadow:0 -10px 34px rgba(0,0,0,.25)}}
-@media print{.g{border:0}.mo,#gp{display:none!important}}`;
+button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:none;border:0;border-bottom:1.5px dotted #1d2bd8;padding:0 0 1px;cursor:pointer}
+#gp .qb+.qb{border-top:1px solid #ddd;margin-top:18px;padding-top:4px}
+#gp .qo{list-style:none;padding:0;margin:8px 0}#gp .qo li{padding:6px 9px;border:1px solid #e3e3e3;border-radius:6px;margin:5px 0}
+#gp .qo li.ok{background:#e4f5e9;border-color:#58a36c;font-weight:600}
+#gp .qa{margin-top:10px}#gp .qw{color:#333;background:#f6f6f2;padding:8px 10px;border-radius:6px}
+@media print{.g{border:0}button.pq{border:0;color:inherit}.mo,#gp{display:none!important}}`;
   document.head.appendChild(Object.assign(document.createElement('style'), { textContent: css }));
 
   let G = {}, ALIAS = {}, RX = null, RT = null;
@@ -35,7 +40,7 @@
     const names = [];
     for (const k in G) { if (k.startsWith('Article ')) continue; names.push(k); (G[k].a || []).forEach(a => { ALIAS[a] = k; names.push(a); }); }
     names.sort((a, b) => b.length - a.length);
-    const body = '(^|[^A-Za-z0-9])(' + ART + '|' + names.map(rxEsc).join('|') + ')(?![A-Za-z0-9])';
+    const body = '(^|[^A-Za-z0-9])(' + ART + '|20[12]\\d Q\\d{1,3}|' + names.map(rxEsc).join('|') + ')(?![A-Za-z0-9])';
     RX = new RegExp(body, 'g'); RT = new RegExp(body);
   }).catch(() => { });
 
@@ -63,12 +68,14 @@
       let seen = seenBy.get(box); if (!seen) { seen = new Set(); seenBy.set(box, seen); }
       const s = n.nodeValue, out = document.createDocumentFragment(); let last = 0, m, did = false; RX.lastIndex = 0;
       while ((m = RX.exec(s))) {
-        const term = m[2], start = m.index + m[1].length, k = keyOf(term);
-        if (!k || seen.has(k)) continue;
-        seen.add(k);
+        const term = m[2], start = m.index + m[1].length, ref = /^20\d\d Q\d+$/.test(term), k = ref ? null : keyOf(term);
+        if (!ref && (!k || seen.has(k))) continue;
+        if (k) seen.add(k);
         out.append(s.slice(last, start));
         const sp = document.createElement('span');
-        sp.className = 'g'; sp.dataset.g = k; sp.dataset.tip = tip(k); sp.tabIndex = 0; sp.textContent = term;
+        sp.className = 'g'; sp.tabIndex = 0; sp.textContent = term;
+        if (ref) { sp.dataset.q = term.replace(' Q', '-'); sp.dataset.tip = 'See the question and its answer'; }
+        else { sp.dataset.g = k; sp.dataset.tip = tip(k); }
         out.append(sp); last = start + term.length; did = true;
       }
       if (did) { out.append(s.slice(last)); n.replaceWith(out); }
@@ -105,10 +112,34 @@
   function close() { if (panel) panel.hidden = true; }
   function openTerm(k) { const d = G[k]; if (!d) return; open({ key: k, title: k, sub: d.f, html: fmt(d.t), link: d.n ? here + '../notes/' + d.n : null }); }
 
-  document.addEventListener('click', e => { const g = e.target.closest && e.target.closest('.g'); if (g) { e.preventDefault(); e.stopPropagation(); openTerm(g.dataset.g); } });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); if (e.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('g')) openTerm(document.activeElement.dataset.g); });
+  // Past questions: docs/pyq/<year>.json, built by tools/build_pyq.py
+  const yearCache = {};
+  const year = y => yearCache[y] || (yearCache[y] = fetch(here + '../pyq/' + y + '.json').then(r => r.json()).catch(() => ({})));
+  function openPyq(ids, why) {
+    why = why || {};
+    Promise.all(ids.map(id => year(id.split('-')[0]))).then(all => {
+      const html = ids.map((id, i) => {
+        const [y, n] = id.split('-'), q = all[i][n];
+        if (!q) return '<div class="qb"><h5>Prelims ' + esc(y) + ' · Question ' + esc(n) + '</h5><p>This question is not in the data file.</p></div>';
+        const k = 'ABCD'.indexOf(q.a), L = 'abcd';
+        return '<div class="qb"><h5>Prelims ' + esc(y) + ' · Question ' + esc(n) + (q.subj ? ' · ' + esc(q.subj) : '') + '</h5>' +
+          q.s.map(x => '<p>' + esc(x) + '</p>').join('') +
+          (q.o.length ? '<ul class="qo">' + q.o.map((o, j) => '<li' + (j === k ? ' class="ok"' : '') + '>(' + L[j] + ') ' + esc(o) + '</li>').join('') + '</ul>' : '') +
+          '<p class="qa"><b>Answer: (' + (L[k] || '?') + ')</b>' + (q.o[k] ? ' ' + esc(q.o[k]) : '') + '</p>' +
+          (why[id] ? '<p class="qw">' + esc(why[id]) + '</p>' : '') + '</div>';
+      }).join('');
+      open({ title: ids.length > 1 ? 'Past questions' : 'Past question', html });
+    });
+  }
+  document.addEventListener('click', e => {
+    const t = e.target.closest && e.target.closest('.g,button.pq'); if (!t) return;
+    e.preventDefault(); e.stopPropagation();
+    if (t.dataset.q) { let w = {}; try { w = JSON.parse(t.dataset.w || '{}'); } catch (x) { } openPyq(t.dataset.q.split(','), w); }
+    else if (t.dataset.g) openTerm(t.dataset.g);
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); if (e.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('g')) document.activeElement.click(); });
 
   function watch(el) { if (!el) return; const run = () => ready.then(() => apply(el)); new MutationObserver(run).observe(el, { childList: true }); run(); }
-  window.Gloss = { ready, apply, open, close, fmt, watch };
+  window.Gloss = { ready, apply, open, close, fmt, watch, openPyq };
   if (auto) document.addEventListener('DOMContentLoaded', () => ready.then(() => apply(document.body)));
 })();

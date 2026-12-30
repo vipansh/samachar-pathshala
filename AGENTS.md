@@ -77,3 +77,5 @@ The user's correction: "asked before" does not make a topic important now. A top
 8. Item fields: `sec` (colour only), `kind` (the tag: Law, Places, Constitution, Global scheme...), `pyq`, `top`, `title`, `why`, `pts`, `more`.
 
 **Topic notes** use these headings: 1. Facts to remember, 2. Past questions, 3. Practice questions, 4. For Mains answers, Updates, Sources. No 'Why UPSC cares' line, no line saying how the note is organised. `tools/build_note.py` adds `gloss.js` to every note.
+
+**Past questions on tap (30 Dec 2026).** The user asked that the grey "Asked 2024" note open the real question with its options and answer. `tools/build_pyq.py` writes `docs/pyq/<year>.json` from `pyq-analysis/data/master.json`. On a Prelims item add `pyqs`: a list of `{"id": "2024-46", "why": "one line on why that answer is right"}`; the note then becomes a button. Read the question and its `ans` key before writing `why`. In topic notes, any text of the form "2024 Q46" becomes tappable by itself.
