@@ -16,7 +16,8 @@
     "The committee says the Aravalli also includes **foothills, valleys, catchments, aquifers and wildlife corridors**.",
     "It wants a **permanent statutory body** for the Aravalli and a management plan by **ICFRE**, an autonomous body of the Environment Ministry.",
     "The Aravalli is among the oldest mountain systems on Earth, about two billion years old."
-   ]
+   ],
+   "kind": "Places"
   },
   {
    "sec": "Environment",
@@ -28,7 +29,8 @@
     "Seven States identified **8,555.44 hectares** of degraded forest land; 2,806.88 ha were approved; only **110.15 ha** were selected.",
     "Telangana offered the most land (3,897.65 ha) but none was selected. Rajasthan has the most selected (56.15 ha).",
     "Concerns: how a credit is defined, **monoculture** plantations, and indirect diversion of forest land."
-   ]
+   ],
+   "kind": "Scheme"
   },
   {
    "sec": "Environment",
@@ -42,7 +44,8 @@
     "Also: Colombia's **Atrato** river (2016), all rivers of Bangladesh (2019), Spain's **Mar Menor** lagoon (2022).",
     "The **Uttarakhand High Court** declared the Ganga and Yamuna living entities in 2017; the Supreme Court stayed it.",
     "Constitution: **Art. 48A** (State to protect the environment) and **Art. 51A(g)** (citizen's duty)."
-   ]
+   ],
+   "kind": "Term"
   },
   {
    "sec": "Economy",
@@ -55,6 +58,13 @@
     "Target: gasify **100 million tonnes** of coal a year by **2030**.",
     "An earlier ₹8,500-crore scheme approved 10 projects with ₹6,712.11 crore of support.",
     "Syngas is mainly carbon monoxide and hydrogen (background)."
+   ],
+   "kind": "Technology",
+   "pyq": "Asked 2025",
+   "pyqs": [
+    {
+     "id": "2025-45"
+    }
    ]
   },
   {
@@ -69,6 +79,16 @@
     "**Fertilizers** fell 20.4%, the ninth monthly fall, linked to high gas prices after the West Asia war. Natural gas is a key input for fertilizers.",
     "**Cement** shrank (3.2%) for the first time since August 2024; steel grew 4.6%.",
     "A 'base effect' means growth looks high or low because of last year's figure."
+   ],
+   "kind": "Index",
+   "pyq": "Asked 2012, 2015",
+   "pyqs": [
+    {
+     "id": "2015-8"
+    },
+    {
+     "id": "2012-89"
+    }
    ]
   },
   {
@@ -80,6 +100,13 @@
     "After re-entry the crew module makes a low-speed **splashdown** in the sea; it must float upright for the crew's safety.",
     "The system uses stored **high-pressure gas bottles**, primary and secondary **floats**, and flow control valves.",
     "The test inflated three secondary floats of 400 litres each at the same time, in the flight sequence."
+   ],
+   "kind": "Space mission",
+   "pyq": "Asked 2025",
+   "pyqs": [
+    {
+     "id": "2025-83"
+    }
    ]
   },
   {
@@ -93,6 +120,13 @@
     "**AIS-227** proposes a unique identification number, read through a **QR code**, for every EV and industrial battery pack above **2 kWh**.",
     "It would track a pack through manufacture, swapping, replacement and recycling.",
     "The Automotive Research Association of India is revising the draft standard."
+   ],
+   "kind": "Standard",
+   "pyq": "Asked 2025: battery cathodes",
+   "pyqs": [
+    {
+     "id": "2025-43"
+    }
    ]
   },
   {
@@ -106,6 +140,13 @@
     "The new antivenom targets the **red-tailed bamboo pit viper** and **Pope's pit viper** of Mizoram and Meghalaya. It is made from the blood plasma of immunised **horses**.",
     "Most venom for Indian antivenom comes from snakes caught in **Tamil Nadu**, so it works less well in other regions.",
     "The WHO's target year for reducing the snakebite problem is **2030**."
+   ],
+   "kind": "Species",
+   "pyq": "Asked 2019",
+   "pyqs": [
+    {
+     "id": "2019-28"
+    }
    ]
   },
   {
@@ -118,7 +159,8 @@
     "The Security Council sends only one name to the **General Assembly**, which makes the appointment.",
     "Leading candidates: Rebeca Grynspan (Costa Rica) and Lana Nusseibeh (UAE).",
     "India is not on the Council now; it is a candidate for a non-permanent seat for **2028-29**, to be elected in June 2027."
-   ]
+   ],
+   "kind": "Global body"
   },
   {
    "sec": "Polity",
@@ -132,6 +174,16 @@
     "**Supplementary Demands**: extra net spending of ₹1.1 lakh crore, of which ₹41,746.44 crore is for fertilizer and food subsidies.",
     "The largest share goes to the renewable energy ministry for **PM Surya Ghar Muft Bijli Yojana**, the rooftop solar subsidy scheme.",
     "Supplementary grants come under **Art. 115**; a Money Bill is defined in **Art. 110** (background)."
+   ],
+   "kind": "Parliament",
+   "pyq": "Asked 2012, 2023",
+   "pyqs": [
+    {
+     "id": "2023-37"
+    },
+    {
+     "id": "2012-85"
+    }
    ]
   },
   {
@@ -145,6 +197,13 @@
     "Other texts: Kamandaka's **Nitisara** and the **Dhanurveda**.",
     "The **Cholas** had a blue-water navy and challenged **Srivijaya** in Southeast Asia.",
     "**Marthanda Varma** of Travancore defeated the Dutch at **Colachel** in **1741**. **Kanhoji Angre** led the Maratha navy."
+   ],
+   "kind": "History",
+   "pyq": "Asked 2022",
+   "pyqs": [
+    {
+     "id": "2022-60"
+    }
    ]
   }
  ],

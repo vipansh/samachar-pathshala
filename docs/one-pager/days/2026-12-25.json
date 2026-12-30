@@ -14,6 +14,16 @@
     "India's target is 100 GW of nuclear power by 2047.",
     "Atomic energy is Entry 6 of the Union List.",
     "The IAEA (Vienna) runs safeguards."
+   ],
+   "kind": "Law",
+   "pyq": "Asked 2018, 2020: IAEA safeguards",
+   "pyqs": [
+    {
+     "id": "2020-55"
+    },
+    {
+     "id": "2018-33"
+    }
    ]
   },
   {
@@ -26,6 +36,16 @@
     "The rare earths are 17 elements: 15 lanthanides plus scandium and yttrium.",
     "India's source is monazite sand, which also holds thorium.",
     "The National Critical Mineral Mission began in 2025."
+   ],
+   "kind": "Minerals",
+   "pyq": "Asked 2025, 2026",
+   "pyqs": [
+    {
+     "id": "2026-60"
+    },
+    {
+     "id": "2025-81"
+    }
    ]
   },
   {
@@ -38,7 +58,8 @@
     "In 1961 U Thant became acting chief after Dag Hammarskjold's death.",
     "The five-year term is custom, not in the Charter.",
     "António Guterres (Portugal) served from 2017."
-   ]
+   ],
+   "kind": "Global body"
   },
   {
    "sec": "Economy",
@@ -49,6 +70,13 @@
     "CERT-In (Sec 70B, IT Act; MeitY) must be told of incidents within six hours under its 2022 directions.",
     "NCIIPC (Sec 70A) protects critical information infrastructure.",
     "The Indian Cyber Crime Coordination Centre (I4C) under the Home Ministry runs helpline 1930."
+   ],
+   "kind": "Body",
+   "pyq": "Asked 2017: who must report",
+   "pyqs": [
+    {
+     "id": "2017-85"
+    }
    ]
   },
   {
@@ -59,7 +87,8 @@
    "pts": [
     "The Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act replaced the MGNREGA, 2005 and raised the guarantee from 100 to 125 days.",
     "States declare drought; the SDRF and NDRF (Disaster Management Act, 2005) fund relief."
-   ]
+   ],
+   "kind": "Law"
   },
   {
    "sec": "Environment",
@@ -71,6 +100,16 @@
     "It binds haemoglobin far more strongly than oxygen does.",
     "It has no colour or smell.",
     "It is one of the eight pollutants in India's National Air Quality Index, but it does not cause acid rain."
+   ],
+   "kind": "Pollutant",
+   "pyq": "Asked 2019, 2022",
+   "pyqs": [
+    {
+     "id": "2022-100"
+    },
+    {
+     "id": "2019-35"
+    }
    ]
   },
   {
@@ -83,6 +122,13 @@
     "Private banks allow 74% FDI.",
     "The Financial Services Institutions Bureau replaced the Banks Board Bureau in 2022.",
     "Departmental Standing Committees have 31 members: 21 from the Lok Sabha and 10 from the Rajya Sabha."
+   ],
+   "kind": "Banking law",
+   "pyq": "Asked 2022: Banks Board Bureau",
+   "pyqs": [
+    {
+     "id": "2022-64"
+    }
    ]
   }
  ],

@@ -14,6 +14,13 @@
     "A **Red Notice** asks police worldwide to locate and provisionally arrest a wanted person. It is not an arrest warrant.",
     "The Narcotics Control Bureau works under the Home Ministry and enforces the NDPS Act, 1985 (background).",
     "Interpol is based in **Lyon**, France. India's contact point for Interpol is the **CBI** (background)."
+   ],
+   "kind": "Global body",
+   "pyq": "Asked 2026",
+   "pyqs": [
+    {
+     "id": "2026-41"
+    }
    ]
   },
   {
@@ -28,6 +35,16 @@
     "CCTS sets **emission-intensity** targets (per unit of output). The EU and UK systems set an **absolute cap**.",
     "**Common but differentiated responsibilities (CBDR)** is in the UNFCCC and the Paris Agreement.",
     "Share of cumulative CO2 emissions, 1751-2017: EU-28 22%, India 3%."
+   ],
+   "kind": "Carbon market",
+   "pyq": "Asked 2023, 2025: carbon markets",
+   "pyqs": [
+    {
+     "id": "2025-34"
+    },
+    {
+     "id": "2023-23"
+    }
    ]
   },
   {
@@ -43,6 +60,19 @@
     "**Bharat Container Shipping Line**: planned first national container carrier (MoU by Shipping Corporation, CONCOR and three port authorities).",
     "**Bharat Maritime Insurance Pool** (May 12): ₹13,906.50 crore capacity for war-risk cover.",
     "Inland waterway cargo rose from 18 million tonnes (2013-14) to 146 million tonnes (2024-25)."
+   ],
+   "kind": "Scheme",
+   "pyq": "Asked 2023, 2026",
+   "pyqs": [
+    {
+     "id": "2026-25"
+    },
+    {
+     "id": "2026-34"
+    },
+    {
+     "id": "2023-2"
+    }
    ]
   },
   {
@@ -57,7 +87,8 @@
     "**Darbuk-Shyok-Daulat Beg Oldie** road, Ladakh: leads towards the **Karakoram Pass**.",
     "**Shaksgam Valley**: in Pakistan-occupied Jammu and Kashmir, where China has built roads.",
     "The **Border Roads Organisation** is under the Defence Ministry. It uses the New Austrian Tunnelling Method in the Himalayas."
-   ]
+   ],
+   "kind": "Places"
   },
   {
    "sec": "Economy",
@@ -68,7 +99,8 @@
     "A **BIT** is an agreement between two countries to protect each other's investors.",
     "The new model aims at stronger investor protection and **faster dispute resolution**.",
     "It gives foreign investors certain guarantees when disputes arise."
-   ]
+   ],
+   "kind": "Treaty"
   },
   {
    "sec": "S&T",
@@ -79,7 +111,8 @@
     "It navigates by itself, with an Indian-made autopilot and **sonar** that detects targets and maps the seabed.",
     "Labs: **NSTL** and **NPOL** (naval labs of DRDO) and **CAIR** (artificial intelligence and robotics); built with the Navy and Cochin Shipyard.",
     "Do not confuse it with **Matsya-6000**, a crewed submersible for three under the Deep Ocean Mission (background)."
-   ]
+   ],
+   "kind": "Defence system"
   },
   {
    "sec": "Polity",
@@ -92,6 +125,16 @@
     "The councils are created by a 1997 law, **not by the Sixth Schedule** (background).",
     "Sixth Schedule States: **Assam, Meghalaya, Tripura, Mizoram**, under Art. 244(2) (background).",
     "Ladakh is a Union Territory **without a legislature** (background)."
+   ],
+   "kind": "Constitution",
+   "pyq": "Asked 2015, 2026",
+   "pyqs": [
+    {
+     "id": "2026-82"
+    },
+    {
+     "id": "2015-59"
+    }
    ]
   },
   {
@@ -104,6 +147,13 @@
     "Previous record: 145 Bills on December 3, 2021.",
     "**Places of Worship (Special Provisions) Act, 1991**: keeps the religious character of a place as it was on **August 15, 1947**.",
     "The **Ayodhya** dispute was kept outside the Act."
+   ],
+   "kind": "Parliament",
+   "pyq": "Asked 2017",
+   "pyqs": [
+    {
+     "id": "2017-1"
+    }
    ]
   },
   {
@@ -115,6 +165,13 @@
     "**Art. 142** lets the Supreme Court pass any order needed to do complete justice in a case before it.",
     "Only the Supreme Court has this power; High Courts do not (background).",
     "District judges are appointed under **Art. 233** by the Governor in consultation with the High Court (background)."
+   ],
+   "kind": "Constitution",
+   "pyq": "Asked 2019",
+   "pyqs": [
+    {
+     "id": "2019-52"
+    }
    ]
   },
   {
@@ -127,6 +184,16 @@
     "They cover ART clinics, ART banks (which store eggs and sperm), IVF centres and surrogacy clinics, all of which must be registered.",
     "An **oocyte** is an egg cell. Paying women to donate eggs through brokers is illegal.",
     "Only **altruistic** surrogacy is allowed; commercial surrogacy is banned (background)."
+   ],
+   "kind": "Law",
+   "pyq": "Asked 2020, 2021: mitochondrial therapy",
+   "pyqs": [
+    {
+     "id": "2021-66"
+    },
+    {
+     "id": "2020-37"
+    }
    ]
   },
   {
@@ -139,6 +206,13 @@
     "Infostealer malware collects passwords and keys from infected computers; they are sold on dark-web markets.",
     "Earlier, hackers stole computing power to mine cryptocurrency (**cryptojacking**).",
     "**Sarvam AI** was chosen under the **IndiaAI Mission** to build a sovereign (Indian) large language model."
+   ],
+   "kind": "Tech term",
+   "pyq": "Asked 2026: LLMs",
+   "pyqs": [
+    {
+     "id": "2026-67"
+    }
    ]
   }
  ],

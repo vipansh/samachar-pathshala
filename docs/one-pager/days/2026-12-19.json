@@ -11,6 +11,13 @@
    "pts": [
     "Targets for international flights are 1% in 2027, 2% in 2028 and 5% in 2030.",
     "They link to ICAO's CORSIA offset scheme."
+   ],
+   "kind": "Global scheme",
+   "pyq": "Asked 2024: feedstocks",
+   "pyqs": [
+    {
+     "id": "2024-46"
+    }
    ]
   },
   {
@@ -22,6 +29,13 @@
     "'Climate supportive' Tier 1 covers absolute emission avoidance (solar, wind, green hydrogen, EVs) and adaptation; Tier 2 covers lower emission intensity.",
     "'Transition supportive' covers activities with no feasible alternative, such as clean coal.",
     "NITI Aayog puts net zero (2070) at $22.7 trillion."
+   ],
+   "kind": "Term",
+   "pyq": "Asked 2026: sustainability bond",
+   "pyqs": [
+    {
+     "id": "2026-57"
+    }
    ]
   },
   {
@@ -33,6 +47,16 @@
     "The IFC-IOR (Gurugram, Indian Navy) shares maritime data; the EU runs IORIS.",
     "Colombo Security Conclave members: India, Sri Lanka, Maldives, Mauritius, Bangladesh.",
     "MAHASAGAR is India's 2025 Indian Ocean vision."
+   ],
+   "kind": "Groupings",
+   "pyq": "Asked 2015, 2017: Indian Ocean groupings",
+   "pyqs": [
+    {
+     "id": "2017-68"
+    },
+    {
+     "id": "2015-67"
+    }
    ]
   },
   {
@@ -43,7 +67,8 @@
    "pts": [
     "The model is the EFTA TEPA (2024): $100 bn over 15 years from Iceland, Liechtenstein, Norway and Switzerland.",
     "The India–NZ FTA pledges $20 bn."
-   ]
+   ],
+   "kind": "Trade deal"
   },
   {
    "sec": "Economy",
@@ -52,6 +77,13 @@
    "why": "New applications are paused after reaching the 1-crore target, except through utility-led aggregation (ULA). 62.9 lakh systems are installed.",
    "pts": [
     "The MNRE scheme (February 2024) gives up to 300 free units a month via rooftop solar, targeting 1 crore homes by FY2027."
+   ],
+   "kind": "Scheme",
+   "pyq": "Asked 2025",
+   "pyqs": [
+    {
+     "id": "2025-70"
+    }
    ]
   },
   {
@@ -63,6 +95,13 @@
     "SAMPADA is ICMR's Survey for Assessment of Markers of Population Health, Activity, Diet and Anthropometry.",
     "Anaemia Mukt Bharat (2018) uses a 6x6x6 strategy.",
     "B12 comes mainly from animal foods."
+   ],
+   "kind": "Survey",
+   "pyq": "Asked 2023: Anaemia Mukt Bharat",
+   "pyqs": [
+    {
+     "id": "2023-52"
+    }
    ]
   },
   {
@@ -73,6 +112,13 @@
    "pts": [
     "El Niño is the warm phase of ENSO in the central and eastern tropical Pacific, linked to weak Indian monsoons; La Niña is the cool phase.",
     "Late wheat faces terminal heat in February–March."
+   ],
+   "kind": "Climate",
+   "pyq": "Asked 2017: Indian Ocean Dipole",
+   "pyqs": [
+    {
+     "id": "2017-66"
+    }
    ]
   },
   {
@@ -84,6 +130,16 @@
     "Banks were nationalised under the Banking Companies (Acquisition) Acts of 1970 and 1980.",
     "The FDI cap in private banks is 74%.",
     "The President summons Parliament (Art. 85); the gap between sessions cannot exceed 6 months."
+   ],
+   "kind": "Banking law",
+   "pyq": "Asked 2019, 2022: Banks Board Bureau",
+   "pyqs": [
+    {
+     "id": "2022-64"
+    },
+    {
+     "id": "2019-73"
+    }
    ]
   },
   {
@@ -94,6 +150,13 @@
    "pts": [
     "The 106th Amendment (2023) added Art. 330A (Lok Sabha) and 332A (State Assemblies), effective after the next delimitation, for 15 years.",
     "Art. 81 caps the Lok Sabha at 550; seats are frozen on the 1971 census (42nd and 84th Amendments)."
+   ],
+   "kind": "Constitution",
+   "pyq": "Asked 2024",
+   "pyqs": [
+    {
+     "id": "2024-81"
+    }
    ]
   }
  ],

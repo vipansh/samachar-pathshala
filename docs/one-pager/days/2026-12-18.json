@@ -12,6 +12,13 @@
     "Signed 12 Dec 1996 (Deve Gowda–Sheikh Hasina).",
     "Shares the lean-season flow (Jan 1–May 31) at Farakka Barrage.",
     "Farakka diverts water into the Bhagirathi–Hooghly to keep Kolkata port navigable."
+   ],
+   "kind": "Treaty",
+   "pyq": "Asked 2017: Teesta",
+   "pyqs": [
+    {
+     "id": "2017-30"
+    }
    ]
   },
   {
@@ -23,6 +30,19 @@
     "CBAM = EU carbon border levy on steel, aluminium, cement, fertiliser, electricity and hydrogen.",
     "India ended most of its old BITs around 2017.",
     "The interim India–US deal puts a 17% tariff on India (Bangladesh 18%, China 20%, Pakistan 10%)."
+   ],
+   "kind": "Trade deal",
+   "pyq": "EU asked 2024, 2025, 2026",
+   "pyqs": [
+    {
+     "id": "2026-100"
+    },
+    {
+     "id": "2025-90"
+    },
+    {
+     "id": "2024-95"
+    }
    ]
   },
   {
@@ -34,6 +54,13 @@
     "Terra (morning) and Aqua (afternoon) carry MODIS; Suomi-NPP carries VIIRS.",
     "All are polar, sun-synchronous, so they pass over India at fixed times and miss evening fires.",
     "Burnt-area mapping beats fire counts."
+   ],
+   "kind": "Pollution",
+   "pyq": "Asked 2019: gases from burning residue",
+   "pyqs": [
+    {
+     "id": "2019-35"
+    }
    ]
   },
   {
@@ -46,7 +73,8 @@
     "The base entitlement is 125 days.",
     "States may pause work for 60 days in peak farm season.",
     "Sec 7 allows relaxations in calamities."
-   ]
+   ],
+   "kind": "Law"
   },
   {
    "sec": "IR",
@@ -57,7 +85,8 @@
     "UN Charter Art. 97: the General Assembly appoints the SG on the Security Council's recommendation, so the P5 veto applies.",
     "By convention the post rotates by region (Latin America's turn now).",
     "No woman has held it in the UN's 81 years."
-   ]
+   ],
+   "kind": "Global body"
   },
   {
    "sec": "Polity",
@@ -70,6 +99,16 @@
     "Kihoto Hollohan (1992): the Speaker's decision is subject to judicial review.",
     "Art. 190(3)(b) covers resignation of State MLAs.",
     "Shrimanth Patil (2019): a resignation must be voluntary and genuine."
+   ],
+   "kind": "Constitution",
+   "pyq": "Asked 2014, 2022",
+   "pyqs": [
+    {
+     "id": "2022-16"
+    },
+    {
+     "id": "2014-29"
+    }
    ]
   },
   {
@@ -82,7 +121,8 @@
     "India has 48 treaties and 12 arrangements; Sec 3(4) lets a convention stand in.",
     "Principle of specialty: the person is tried only for the agreed offences.",
     "A Red Notice is NOT an arrest warrant; the CBI is India's NCB."
-   ]
+   ],
+   "kind": "Law"
   },
   {
    "sec": "Environment",
@@ -93,7 +133,8 @@
     "A 100-year flood has a 1% chance of happening in any year.",
     "The River Ganga Authorities Order, 2016 (under the EP Act, 1986) had made the floodplain 'construction-free'.",
     "Its Aug 2026 amendment dropped that line, but the SC says it does not permit construction."
-   ]
+   ],
+   "kind": "Rivers"
   },
   {
    "sec": "Environment",
@@ -104,7 +145,8 @@
     "Vellore Citizens' Welfare Forum (1996) brought the polluter-pays and precautionary principles into Indian law.",
     "The Water Act, 1974 also covers seasonally dry watercourses.",
     "CPCB and SPCBs were set up under the Water Act."
-   ]
+   ],
+   "kind": "Rivers"
   }
  ],
  "mains": [

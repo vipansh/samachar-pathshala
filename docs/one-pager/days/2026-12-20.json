@@ -16,6 +16,16 @@
     "It calls for safe navigation in the **Strait of Hormuz**, the **Bab al-Mandeb** (Red Sea) and the **Black Sea**.",
     "It calls AI 'Super Intelligence'.",
     "The **New Delhi Leaders' Declaration (2023)** was adopted by consensus; the African Union joined the G20 there (background)."
+   ],
+   "kind": "Summit",
+   "pyq": "Asked 2022, 2023",
+   "pyqs": [
+    {
+     "id": "2023-100"
+    },
+    {
+     "id": "2022-4"
+    }
    ]
   },
   {
@@ -30,6 +40,16 @@
     "**CBAM annex**: India gets most-favoured-nation treatment, so any relief the EU gives another country also goes to India.",
     "India's **Carbon Credit Trading Scheme** is listed in the EU's draft CBAM framework, so carbon costs paid in India are adjusted.",
     "The EU removes tariffs on nearly 96% of the tariff lines India exports in the **marine** sector."
+   ],
+   "kind": "Trade deal",
+   "pyq": "EU asked 2024, 2026",
+   "pyqs": [
+    {
+     "id": "2026-100"
+    },
+    {
+     "id": "2024-95"
+    }
    ]
   },
   {
@@ -42,6 +62,16 @@
     "The **repo rate** is the rate at which the RBI lends to banks; raising it makes loans costlier and cools inflation.",
     "The MPC has **six members**: three from the RBI and three external; the Governor chairs it and has a casting vote (background).",
     "Inflation target: **4%**, with a band of 2% to 6% (background)."
+   ],
+   "kind": "Monetary policy",
+   "pyq": "Asked 2017, 2020",
+   "pyqs": [
+    {
+     "id": "2017-11"
+    },
+    {
+     "id": "2020-57"
+    }
    ]
   },
   {
@@ -54,6 +84,13 @@
     "Mekedatu is about 100 km from Bengaluru. Tamil Nadu, the lower riparian State, opposes the project.",
     "The **National Board for Wildlife** is chaired by the Prime Minister; its **Standing Committee** by the Environment Minister (background).",
     "Any project inside a sanctuary or national park needs the Standing Committee's nod (background)."
+   ],
+   "kind": "Body",
+   "pyq": "Asked 2020: Cauvery basin",
+   "pyqs": [
+    {
+     "id": "2020-73"
+    }
    ]
   },
   {
@@ -66,6 +103,13 @@
     "The **National Stem Cell Research Regulation Committee** (set up in March by the Department of Health Research) oversees research on minimally manipulated cells.",
     "Cells that are **more than minimally manipulated** are treated as **new drugs** and need approval from the **CDSCO**.",
     "The National Medical Commission's ethics board had also said stem cells should not be used to treat autism."
+   ],
+   "kind": "Regulation",
+   "pyq": "Asked 2020",
+   "pyqs": [
+    {
+     "id": "2020-44"
+    }
    ]
   },
   {
@@ -79,6 +123,16 @@
     "As Earth appeared as a crescent, it grew brighter in **infrared** (1,500 nm and above).",
     "Saturn's moon **Titan** shows the same effect.",
     "NASA's planned **Habitable Worlds Observatory** will look for such signs on rocky exoplanets."
+   ],
+   "kind": "Space term",
+   "pyq": "Asked 2015, 2018",
+   "pyqs": [
+    {
+     "id": "2015-45"
+    },
+    {
+     "id": "2018-58"
+    }
    ]
   },
   {
@@ -90,6 +144,16 @@
     "**SIM binding** (Department of Telecommunications): from **January 1, 2027** a messaging app works only if the SIM of the registered number is in the phone.",
     "It covers apps that identify users by mobile number, such as WhatsApp, Telegram and Signal.",
     "**Post-quantum cryptography (PQC)**: encryption designed to resist attacks by quantum computers. Microsoft moved its PQC deadline from 2029 to the end of 2027."
+   ],
+   "kind": "Tech term",
+   "pyq": "Asked 2025, 2026: quantum",
+   "pyqs": [
+    {
+     "id": "2026-74"
+    },
+    {
+     "id": "2025-47"
+    }
    ]
   },
   {
@@ -102,6 +166,16 @@
     "The **IFSCA** issued Good Delivery Guidelines in October 2026 (traceability, audits, disclosures).",
     "The global benchmark is the **LBMA** (London bullion market) standard.",
     "Indian households and temples hold an estimated **30,000-35,000 tonnes** of gold; recycling it can reduce imports."
+   ],
+   "kind": "Term",
+   "pyq": "Asked 2016, 2023: gold",
+   "pyqs": [
+    {
+     "id": "2016-71"
+    },
+    {
+     "id": "2023-86"
+    }
    ]
   },
   {
@@ -113,6 +187,19 @@
     "**PESA**: the Panchayats (Extension to the Scheduled Areas) Act, **1996**. It gives Gram Sabhas in Fifth Schedule areas a say over land and resources.",
     "**Odisha** has not notified its PESA rules; a draft has existed since 2023. Tribals are 23% of its population.",
     "The **Forest Rights Act, 2006** recognises individual and community rights over forest land."
+   ],
+   "kind": "Law",
+   "pyq": "Asked 2012, 2013, 2021",
+   "pyqs": [
+    {
+     "id": "2013-25"
+    },
+    {
+     "id": "2012-51"
+    },
+    {
+     "id": "2021-84"
+    }
    ]
   },
   {
@@ -125,7 +212,8 @@
     "For children **under 16**: no infinite scrolling, livestreaming, video calls or AI chatbots.",
     "Platforms must file a compliance report every year; foreign platforms serving Indian users are covered.",
     "The **NCPCR** is a statutory body under a 2005 Act (background)."
-   ]
+   ],
+   "kind": "Body"
   }
  ],
  "mains": [

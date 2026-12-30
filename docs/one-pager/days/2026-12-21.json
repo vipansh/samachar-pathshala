@@ -13,6 +13,13 @@
     "The Coal Mines Regulations, 2017 (enforced by DGMS) grade seams by methane per tonne: Degree I up to 1 cubic metre, II up to 10, III above 10.",
     "Methane explodes at 5 to 15% of air; limits are 19% oxygen and 1.25% methane.",
     "The 1958 blast (about 175 dead) led to the first National Conference on Safety in Mines."
+   ],
+   "kind": "Term",
+   "pyq": "Asked 2014: coalbed methane",
+   "pyqs": [
+    {
+     "id": "2014-58"
+    }
    ]
   },
   {
@@ -24,7 +31,8 @@
     "The Periodic Labour Force Survey is run by the National Statistics Office (MoSPI) since 2017-18.",
     "By ILO estimates India ranks 31st of 148 on youth NEET share but 5th on the gender gap.",
     "The rate is U-shaped: highest for the unschooled and for graduates."
-   ]
+   ],
+   "kind": "Survey"
   },
   {
    "sec": "S&T",
@@ -35,6 +43,13 @@
     "Alpha decay sheds 2 protons and 2 neutrons (strong and electromagnetic forces).",
     "Beta decay turns a proton into a neutron or vice versa (weak force).",
     "Both change the element."
+   ],
+   "kind": "Science",
+   "pyq": "Asked 2013: nuclear forces",
+   "pyqs": [
+    {
+     "id": "2013-95"
+    }
    ]
   },
   {
@@ -45,6 +60,13 @@
    "pts": [
     "The International Border (Gujarat to Jammu) is guarded by the BSF, the Line of Control by the Army, and the AGPL runs along Siachen.",
     "A demarche is a formal diplomatic protest."
+   ],
+   "kind": "Border",
+   "pyq": "Asked 2014: Radcliffe line",
+   "pyqs": [
+    {
+     "id": "2014-95"
+    }
    ]
   },
   {
@@ -56,6 +78,13 @@
     "The all-party meeting is a convention.",
     "Each House's Business Advisory Committee (15 members in the Lok Sabha, chaired by the Speaker) allots time.",
     "Question Hour is the first hour; Zero Hour, an Indian innovation, is not in the rules."
+   ],
+   "kind": "Parliament",
+   "pyq": "Asked 2020",
+   "pyqs": [
+    {
+     "id": "2020-20"
+    }
    ]
   }
  ],

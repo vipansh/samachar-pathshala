@@ -16,6 +16,35 @@
     "A **fifth global mass bleaching event** is forecast between December 2026 and May 2027.",
     "In Indian waters, soft corals and giant clams show some bleaching; hard corals are so far protected by the Northeast monsoon.",
     "Method: **photoquadrats**, photographs of one-metre squares of the seafloor taken before, during and after El Niño."
+   ],
+   "kind": "Ecosystem",
+   "pyq": "Asked 2018, 2022",
+   "pyqs": [
+    {
+     "id": "2018-87"
+    },
+    {
+     "id": "2022-49"
+    }
+   ],
+   "more": [
+    "## What a coral is",
+    "A coral is an animal. Tiny polyps live in colonies, build a limestone skeleton, and house algae (zooxanthellae) that feed them and give them colour.",
+    "## Where reefs grow",
+    "- Warm, clear, shallow, salty water, mostly between 30°N and 30°S.",
+    "- Three forms: fringing reef (along a coast), barrier reef (separated by a lagoon), atoll (a ring around a lagoon).",
+    "- India: fringing reefs in the Gulf of Mannar, Palk Bay, Gulf of Kutch and the Andaman and Nicobar Islands; atolls in Lakshadweep.",
+    "## Bleaching",
+    "Heat stress makes the coral expel its algae. It turns white and starves; it can recover if the water cools in time. El Niño years bring mass bleaching. Ocean acidification separately weakens the skeleton.",
+    "## Protection",
+    "- Corals are in Schedule I of the Wild Life (Protection) Act.",
+    "- Biorock: a weak electric current through a steel frame makes minerals settle, on which corals regrow (asked in 2022).",
+    "- The Coral Triangle: Indonesia, Malaysia, Papua New Guinea, the Philippines, the Solomon Islands and Timor-Leste.",
+    "## Traps",
+    "- Corals are animals, not plants.",
+    "- Most reefs are in tropical waters, but cold-water corals exist in the deep sea.",
+    "## For Mains",
+    "Keywords: marine heatwave, blue economy, fishers' livelihoods, natural coastal defence, reef restoration."
    ]
   },
   {
@@ -29,6 +58,33 @@
     "Units now producing: **Micron, Kaynes, CG Semi, CDIL and Suchi Semicon**. They do **assembly, testing and packaging**, not wafer fabrication.",
     "A new packaging plant needs **12-24 months** to win customer approval.",
     "**Edge intelligence**: running AI on or near the device that produces the data, not only in distant data centres."
+   ],
+   "kind": "Scheme",
+   "pyq": "Asked 2026: plant locations",
+   "pyqs": [
+    {
+     "id": "2026-48"
+    }
+   ],
+   "more": [
+    "## How a chip is made",
+    "- **Design**: done by 'fabless' firms; India has about a fifth of the world's chip designers.",
+    "- **Fabrication** (the fab): circuits are etched on silicon wafers. The costliest step.",
+    "- **Assembly, testing and packaging**: wafers are cut, packaged and tested. This is what India's first units do.",
+    "## The programme",
+    "- India Semiconductor Mission (2021), under the Ministry of Electronics and Information Technology.",
+    "- Support of up to half the project cost; a Design Linked Incentive for chip designers.",
+    "## Plants and places",
+    "- Tata with Taiwan's PSMC: fab at **Dholera**, Gujarat (India's first commercial fab).",
+    "- Micron: **Sanand**, Gujarat.",
+    "- Tata: **Jagiroad**, Assam.",
+    "- CG Power and Kaynes: Sanand, Gujarat.",
+    "- The government's own Semi-Conductor Laboratory is at **Mohali**.",
+    "## Traps",
+    "- A packaging unit is not a fab.",
+    "- Taiwan leads advanced fabrication; the 2026 question asked plant-and-place pairs.",
+    "## For Mains",
+    "Keywords: supply-chain resilience, strategic autonomy, water and power needs, skilled talent, design-led growth."
    ]
   },
   {
@@ -43,6 +99,29 @@
     "**TRIPS** is the WTO's agreement on intellectual property.",
     "**Out-of-pocket** spending is **42.7%** of India's health spending (National Health Accounts 2023-24).",
     "The debate followed a consultation by the **DPIIT** on December 18."
+   ],
+   "kind": "Treaty term",
+   "pyq": "Asked 2017: IPR policy",
+   "pyqs": [
+    {
+     "id": "2017-34"
+    }
+   ],
+   "more": [
+    "## Two different protections",
+    "- A **patent** protects the invention for 20 years.",
+    "- **Data exclusivity** protects the clinical-trial data filed with the regulator, even where no patent exists. A generic maker would have to repeat the trials or wait.",
+    "## What TRIPS allows",
+    "- **Compulsory licence**: the government lets another firm make a patented drug. India has issued one, in 2012, for a cancer drug.",
+    "- **Section 3(d)** of the Patents Act refuses patents for minor changes to known drugs ('evergreening'); upheld in the Novartis case (2013).",
+    "- The Doha Declaration (2001) affirmed that TRIPS should not stop countries from protecting public health.",
+    "## Why it is in the news",
+    "Trade partners ask for 'TRIPS-plus' terms such as data exclusivity in free trade talks. India has so far refused.",
+    "## Traps",
+    "- Article 39.3 asks for protection of test data against unfair commercial use. It does not ask for exclusivity.",
+    "- A compulsory licence is legal under TRIPS.",
+    "## For Mains",
+    "Keywords: TRIPS-plus, access to medicines, pharmacy of the Global South, evergreening, balance of innovation and affordability."
    ]
   },
   {
@@ -55,6 +134,35 @@
     "Nearly **99%** of the rare earths in bauxite end up in red mud.",
     "A three-step method (dilute acid, electrochemical reduction, alkaline roasting with acid leaching) recovered **over 70%**.",
     "Rare earths are 17 elements used in magnets, electronics and clean-energy equipment (background)."
+   ],
+   "kind": "Minerals",
+   "pyq": "Asked 2025, 2026: rare earths",
+   "pyqs": [
+    {
+     "id": "2026-60"
+    },
+    {
+     "id": "2025-81"
+    }
+   ],
+   "more": [
+    "## Rare earths",
+    "Seventeen metals: the 15 lanthanides plus scandium and yttrium. They are not scarce, but they are spread thin and hard to separate.",
+    "- Uses: permanent magnets (neodymium, dysprosium) for electric vehicles and wind turbines; screens; catalysts.",
+    "- China dominates mining and, even more, refining.",
+    "## India",
+    "- Main source: **monazite** in the beach sands of Kerala, Tamil Nadu, Odisha and Andhra Pradesh. Monazite also holds thorium.",
+    "- IREL (India) Limited, under the Department of Atomic Energy, processes it.",
+    "- National Critical Mineral Mission (2025).",
+    "## Bauxite to aluminium",
+    "- **Bayer process**: bauxite is treated with caustic soda to get alumina; the leftover is red mud, which is strongly alkaline.",
+    "- **Hall-Héroult process**: alumina is turned into aluminium by electrolysis.",
+    "- Odisha has India's largest bauxite reserves.",
+    "## Traps",
+    "- Lithium and cobalt are critical minerals but not rare earths.",
+    "- Rare earths are not radioactive themselves; monazite is, because of thorium.",
+    "## For Mains",
+    "Keywords: waste to wealth, circular economy, urban mining, supply-chain diversification."
    ]
   },
   {
@@ -68,6 +176,26 @@
     "**DNA barcoding** identifies a species from a short DNA sequence, even from a young or damaged specimen.",
     "The least-studied families live in the **Western Ghats, the eastern Himalaya and the Northeast**.",
     "Earthworms keep soil fertile: their burrows let in air and water, and they break down organic matter."
+   ],
+   "kind": "Species",
+   "pyq": "Asked 2021",
+   "pyqs": [
+    {
+     "id": "2021-28"
+    }
+   ],
+   "more": [
+    "## Why earthworms matter",
+    "- They are **detritivores**: they feed on dead organic matter (asked in 2021).",
+    "- Their burrows let air and water into the soil; their castings are rich in nutrients.",
+    "- Vermicomposting uses them to turn farm and kitchen waste into manure.",
+    "- An earthworm is a hermaphrodite and breathes through its moist skin.",
+    "## DNA barcoding",
+    "A short, standard stretch of DNA works like a barcode for a species. A reference library is needed first, which is the gap the study found.",
+    "## Who documents India's fauna",
+    "The Zoological Survey of India (1916), with headquarters in Kolkata.",
+    "## For Mains",
+    "Keywords: soil health, soil organic carbon, natural farming, taxonomic gap, biodiversity below ground."
    ]
   },
   {
@@ -80,6 +208,25 @@
     "The **ISL Dictionary** (third edition) has **10,000 words**; other words are fingerspelt.",
     "India's first school to teach sign language began in **1887** at Palayamkottai, Tamil Nadu.",
     "Many schools for the deaf now teach bilingually: ISL in class, English for reading and writing."
+   ],
+   "kind": "Census",
+   "more": [
+    "## The Census",
+    "- A Union subject; conducted under the Census Act, 1948, by the Registrar General and Census Commissioner, who is under the **Home Ministry**.",
+    "- First synchronous census: 1881. The 2027 census is the 16th, and the 8th since Independence.",
+    "- First digital census; it will also count castes.",
+    "- Two phases: house-listing in 2026 and population count in February 2027; the reference date is March 1, 2027.",
+    "## Languages",
+    "- The census records each person's mother tongue.",
+    "- The Eighth Schedule lists 22 languages. Indian Sign Language is not one of them.",
+    "## Sign language",
+    "- The Indian Sign Language Research and Training Centre (New Delhi, 2015) prepares the dictionary.",
+    "- The Rights of Persons with Disabilities Act, 2016 covers 21 disabilities, including hearing impairment.",
+    "## Traps",
+    "- The census is not run by the Statistics Ministry.",
+    "- Being recorded as a mother tongue does not make a language official.",
+    "## For Mains",
+    "Keywords: inclusion, accessibility, linguistic identity, evidence for policy."
    ]
   },
   {
@@ -92,6 +239,29 @@
     "The Centre may notify an authority or board to act as **'Commissioner'** for notified railways and public-private partnership projects.",
     "Higher penalties under **Sec 145**: ₹2,000 for taking away items meant for passengers, ₹3,000 for damaging coach fittings.",
     "The Commission of Railway Safety works under the **Civil Aviation Ministry**, not the Railway Ministry (background)."
+   ],
+   "kind": "Law",
+   "pyq": "Asked 2025: National Rail Plan",
+   "pyqs": [
+    {
+     "id": "2025-82"
+    }
+   ],
+   "more": [
+    "## The law",
+    "- Railways Act, 1989. Railways are a Union subject.",
+    "- The Railway Board got statutory backing when the 1905 Railway Board Act was merged into the 1989 Act.",
+    "- The Rail Budget was merged with the Union Budget in 2017.",
+    "## Safety",
+    "- The **Commission of Railway Safety** investigates accidents and clears new lines. It sits under the Civil Aviation Ministry so that it stays independent of the Railways. Headquarters: Lucknow.",
+    "- **Kavach** is India's own automatic train protection system.",
+    "## High-speed rail",
+    "- Mumbai-Ahmedabad corridor: 508 km, built by the National High Speed Rail Corporation with Japanese Shinkansen technology and a Japanese loan.",
+    "- High-speed means above 250 km/h. Vande Bharat trains are semi-high-speed (up to 160-180 km/h).",
+    "## Freight",
+    "Dedicated Freight Corridors: Eastern (Ludhiana to Sonnagar) and Western (Dadri to Jawaharlal Nehru Port).",
+    "## For Mains",
+    "Keywords: modal shift, logistics cost, independent safety regulator, public-private partnership."
    ]
   },
   {
@@ -104,6 +274,30 @@
     "Women in State legislatures could rise from about **400** to about **2,000**.",
     "In Odisha, over 57,000 women serve in panchayats (**54%**), but only 11 won Assembly seats in 2024.",
     "The Act is the **106th Constitutional Amendment**; it reserves **one-third** of seats (background)."
+   ],
+   "kind": "Constitution",
+   "pyq": "Asked 2024",
+   "pyqs": [
+    {
+     "id": "2024-81"
+    },
+    {
+     "id": "2024-71"
+    }
+   ],
+   "more": [
+    "## The 106th Amendment (2023)",
+    "- One-third of seats for women in the Lok Sabha, State Assemblies and the Delhi Assembly.",
+    "- The one-third applies within SC and ST reserved seats too.",
+    "- Not in the Rajya Sabha or Legislative Councils.",
+    "- Starts only after a delimitation based on the first census held after the Act; runs for 15 years; seats rotate after each delimitation.",
+    "## Local bodies",
+    "The 73rd and 74th Amendments already reserve at least one-third of panchayat and municipal seats for women; many States give 50%.",
+    "## Traps",
+    "- There is no separate quota for OBC women.",
+    "- The reservation is not yet in force; the 2024 question tested when it begins.",
+    "## For Mains",
+    "Keywords: descriptive and substantive representation, proxy candidates, pipeline from panchayats, rotation of seats."
    ]
   },
   {
@@ -117,6 +311,25 @@
     "It came after the Adani-Hindenburg controversy.",
     "One FPI can hold at most **10%** of a listed company.",
     "FPIs put a record **₹1.56 lakh crore** into Indian shares in November 2026."
+   ],
+   "kind": "Regulator",
+   "pyq": "Asked 2019: participatory notes",
+   "pyqs": [
+    {
+     "id": "2019-67"
+    }
+   ],
+   "more": [
+    "## Who is an FPI",
+    "A foreign investor holding less than 10% of a company. At 10% or more the holding counts as foreign direct investment.",
+    "## Why disclosure matters",
+    "- **Beneficial owner**: the real person behind layers of funds.",
+    "- **Round-tripping**: Indian money leaving and returning as 'foreign' investment.",
+    "- Listed companies must keep at least 25% public shareholding; hidden related holdings can defeat that rule.",
+    "## Participatory notes",
+    "Instruments issued abroad by registered FPIs to investors who want Indian exposure without registering with SEBI (asked in 2019).",
+    "## For Mains",
+    "Keywords: transparency against ease of investing, regulatory arbitrage, market integrity, tax havens."
    ]
   },
   {
@@ -131,6 +344,30 @@
     "**Tulail** valley (Bandipora, Kashmir) and **Drass** (Ladakh): deadly avalanches.",
     "**East Jaintia Hills**, Meghalaya: illegal rat-hole coal mine blast at Thangsko.",
     "**Middle Vaitarna** dam (Maharashtra): one of Mumbai's main sources of drinking water."
+   ],
+   "kind": "Places",
+   "pyq": "Places: asked 2018, 2019",
+   "pyqs": [
+    {
+     "id": "2019-36"
+    },
+    {
+     "id": "2018-90"
+    }
+   ],
+   "more": [
+    "## Lake Chad",
+    "A shrinking lake in the Sahel shared by **Chad, Cameroon, Niger and Nigeria**.",
+    "## Kerch Strait",
+    "Joins the **Black Sea** with the **Sea of Azov**. Russia annexed Crimea in 2014 and opened the bridge in 2018.",
+    "## Padma",
+    "The main channel of the Ganga in Bangladesh. It meets the Jamuna (the Brahmaputra) and then the Meghna before reaching the Bay of Bengal.",
+    "## Kashmir and Ladakh",
+    "- **Drass**: among the coldest inhabited places in India, on the Srinagar-Leh road beyond the Zoji La.",
+    "- **Tulail** is in the Gurez valley of the Kishanganga river.",
+    "## Others",
+    "- **East Jaintia Hills**: Meghalaya's coal belt.",
+    "- **Vaitarna**: a west-flowing river of Maharashtra that supplies Mumbai."
    ]
   }
  ],

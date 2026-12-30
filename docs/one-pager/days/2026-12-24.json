@@ -15,6 +15,16 @@
     "Main home: the **Chambal** river (National Chambal Sanctuary); also the Girwa, Son and Gandak (background).",
     "The survey (May 24 to June 27) recorded **9,449 hatchlings**.",
     "India's three crocodilians: gharial, mugger and saltwater crocodile (background)."
+   ],
+   "kind": "Species",
+   "pyq": "Asked 2017",
+   "pyqs": [
+    {
+     "id": "2017-67"
+    },
+    {
+     "id": "2017-35"
+    }
    ]
   },
   {
@@ -27,7 +37,8 @@
     "Foreigners, including OCI cardholders, must not join unlawful assemblies (**Sec 189, BNS**) or activities against the interests of the State; entry or stay can be refused.",
     "OCI cardholders may do only what **Sec 7B of the Citizenship Act, 1955** allows.",
     "An OCI card is a lifelong visa, **not citizenship**: no vote, no public office, no farmland (background)."
-   ]
+   ],
+   "kind": "Law"
   },
   {
    "sec": "Economy",
@@ -41,6 +52,16 @@
     "**Implicit price deflator** = nominal GDP ÷ real GDP (background).",
     "**ICOR**: investment needed for one more unit of output; lower is better (background).",
     "Real GDP grew 7.9% in the first half; the RBI expects 7.5% for the year."
+   ],
+   "kind": "Fiscal terms",
+   "pyq": "Asked 2018",
+   "pyqs": [
+    {
+     "id": "2018-9"
+    },
+    {
+     "id": "2018-50"
+    }
    ]
   },
   {
@@ -53,6 +74,16 @@
     "The change: fewer disclosures on beneficial ownership and management control for FDI routed through overseas entities with only **minority** ownership from such countries.",
     "It applies only where the investment already qualifies for exemption from prior approval.",
     "Land-border countries include China, Pakistan, Bangladesh, Nepal, Bhutan, Myanmar and Afghanistan (background)."
+   ],
+   "kind": "Policy",
+   "pyq": "Asked 2020, 2021: what counts as FDI",
+   "pyqs": [
+    {
+     "id": "2020-51"
+    },
+    {
+     "id": "2021-7"
+    }
    ]
   },
   {
@@ -66,6 +97,13 @@
     "It wants **Continuous Emission Monitoring Systems** in all thermal power plants and industries.",
     "The **Graded Response Action Plan** applies in Delhi-NCR on days of poor air quality.",
     "A study estimated that half to two-thirds of Punjab's paddy area may have been burnt this year."
+   ],
+   "kind": "Technology",
+   "pyq": "Asked 2019: gases from burning residue",
+   "pyqs": [
+    {
+     "id": "2019-35"
+    }
    ]
   },
   {
@@ -78,7 +116,8 @@
     "The **Registration Regulations, 2026** create Central and State registers with a unique ID for each professional.",
     "**Art. 47** (a Directive Principle) makes public health a primary duty of the State (background).",
     "Sister regulators: the National Medical Commission (2019) and the commissions for Indian medicine and homoeopathy (2020) (background)."
-   ]
+   ],
+   "kind": "Law"
   },
   {
    "sec": "Polity",
@@ -90,6 +129,16 @@
     "**Odisha** is the only one of the **10 PESA States** that has not notified rules; its draft dates from 2023.",
     "It wants **Gram Sabha consent** enforced for all land acquisition in tribal areas, and a third-party evaluation.",
     "PESA applies to **Fifth Schedule** areas; the nodal ministry is Panchayati Raj."
+   ],
+   "kind": "Law",
+   "pyq": "Asked 2012, 2013",
+   "pyqs": [
+    {
+     "id": "2013-25"
+    },
+    {
+     "id": "2012-51"
+    }
    ]
   },
   {
@@ -102,6 +151,13 @@
     "The **Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013** bans hazardous cleaning (background).",
     "**NAMASTE** funds machines and safety gear for sanitation workers (background).",
     "The Supreme Court raised compensation for a sewer death to **₹30 lakh** in 2023 (background)."
+   ],
+   "kind": "Law",
+   "pyq": "Asked 2016",
+   "pyqs": [
+    {
+     "id": "2016-16"
+    }
    ]
   },
   {
@@ -113,7 +169,8 @@
     "**States** declare drought, using the Union's **Manual for Drought Management**.",
     "Indicators: rainfall deviation, dry spells, **NDVI** (satellite index of vegetation health), **NDWI** (water in vegetation), soil moisture.",
     "Tamil Nadu gets about half its yearly rain from the **Northeast monsoon** (background)."
-   ]
+   ],
+   "kind": "Procedure"
   },
   {
    "sec": "S&T",
@@ -125,7 +182,8 @@
     "The **National Anti-Doping Act, 2022** gave **NADA** statutory status (background).",
     "**WADA**, the world body, is based in Montreal (background).",
     "India is bidding for the **2036 Olympics**."
-   ]
+   ],
+   "kind": "Law"
   }
  ],
  "mains": [

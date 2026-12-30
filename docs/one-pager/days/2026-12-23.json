@@ -16,6 +16,16 @@
     "The India-Myanmar border is **1,643 km** long (background).",
     "**Free Movement Regime**: visa-free travel up to 16 km was ended in 2024 and replaced by a border pass for 10 km (background).",
     "The **Kaladan** project links **Sittwe** port in Myanmar to Mizoram (background)."
+   ],
+   "kind": "Border",
+   "pyq": "Asked 2026: Kaladan, border bridges",
+   "pyqs": [
+    {
+     "id": "2026-91"
+    },
+    {
+     "id": "2026-86"
+    }
    ]
   },
   {
@@ -29,7 +39,8 @@
     "Write-offs: ₹1.69 lakh crore (2021-22) to **₹1.36 lakh crore** (2025-26), led by public sector banks. Private banks' write-offs are rising.",
     "Recoveries from written-off loans rose from ₹32,909 crore to **₹54,200 crore**, about 40% of the year's write-offs.",
     "A loan becomes a non-performing asset when it is overdue for **90 days** (background)."
-   ]
+   ],
+   "kind": "Banking terms"
   },
   {
    "sec": "Geography",
@@ -41,6 +52,13 @@
     "**El Niño** is the warming of the central and eastern Pacific; it usually weakens India's monsoon (background).",
     "The **Central Water Commission** reports weekly on **178 reservoirs**; on December 10 they held 105.7 BCM against a normal 135.6 BCM.",
     "124 reservoirs were below 75% full; southern States were about 50% below normal."
+   ],
+   "kind": "Climate",
+   "pyq": "Asked 2017: Indian Ocean Dipole",
+   "pyqs": [
+    {
+     "id": "2017-66"
+    }
    ]
   },
   {
@@ -53,6 +71,13 @@
     "The **Siang** is the main stem of the Brahmaputra in Arunachal Pradesh; it is the **Tsangpo** in Tibet (background).",
     "The storage dam is proposed as a buffer against China's dam at the **Great Bend** (background).",
     "India and China share only hydrological data; there is **no water-sharing treaty** (background)."
+   ],
+   "kind": "Project",
+   "pyq": "Asked 2016: Brahmaputra's tributaries",
+   "pyqs": [
+    {
+     "id": "2016-28"
+    }
    ]
   },
   {
@@ -65,6 +90,13 @@
     "More than **60%** of components are Indian; the engine is imported.",
     "**70 aircraft** are on order; they will replace the **PC-7** trainers.",
     "Cadet training on it is to start by January 2028."
+   ],
+   "kind": "Defence system",
+   "pyq": "Asked 2024: aircraft types",
+   "pyqs": [
+    {
+     "id": "2024-35"
+    }
    ]
   },
   {
@@ -78,6 +110,13 @@
     "Profit test: average operating profit of **₹3 crore** over three years, or 75% of the offer to qualified institutional buyers.",
     "Minimum application ₹1 lakh (was ₹2 lakh); minimum allottees **500** (was 200).",
     "A **DRHP** is the draft offer document a company files with SEBI before an IPO."
+   ],
+   "kind": "Regulator",
+   "pyq": "Asked 2019: participatory notes",
+   "pyqs": [
+    {
+     "id": "2019-67"
+    }
    ]
   },
   {
@@ -90,6 +129,16 @@
     "**Net import bill** = imports of crude, products and LNG minus exports of petroleum products; it rose 50% to $13.8 billion.",
     "**PPAC** is the data arm of the Petroleum Ministry.",
     "The rupee closed at **₹92.40** a dollar; a weaker rupee makes oil and gas imports costlier."
+   ],
+   "kind": "Economy data",
+   "pyq": "Asked 2020, 2025",
+   "pyqs": [
+    {
+     "id": "2020-53"
+    },
+    {
+     "id": "2025-60"
+    }
    ]
   },
   {
@@ -102,6 +151,13 @@
     "The largest part, ₹41,746.44 crore, is for higher subsidies. Urea stays at **₹266 for a 45-kg bag**.",
     "No money can be drawn from the Consolidated Fund without an **Appropriation Act**, Art. 114 (background).",
     "Supplementary grants are covered by **Art. 115** (background)."
+   ],
+   "kind": "Parliament",
+   "pyq": "Asked 2012",
+   "pyqs": [
+    {
+     "id": "2012-85"
+    }
    ]
   },
   {
@@ -114,7 +170,8 @@
     "None covers a person's 'dignity'.",
     "Ambedkar (1948): constitutional morality 'has to be cultivated'.",
     "The CBFC is a statutory body under the Act."
-   ]
+   ],
+   "kind": "Constitution"
   }
  ],
  "mains": [
