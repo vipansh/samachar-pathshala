@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-30",
+ "paper": "The Hindu, Delhi edition",
+ "takeaway": "Each item today is one that UPSC has asked in the same form before: aviation fuel and CORSIA, air quality limits, who can add to the ST list, minor minerals, and poverty lines.",
+ "recall_from": "2026-12-27",
+ "prelims": [
+  {
+   "sec": "S&T",
+   "kind": "Global scheme",
+   "pyq": "Asked: 2024",
+   "top": true,
+   "title": "Sustainable aviation fuel (SAF) and CORSIA",
+   "why": "A draft framework sets SAF blending targets for international flights from India.",
+   "pts": [
+    "**SAF** is jet fuel made from renewable or waste feedstock: used cooking oil, fats, plant oils, municipal solid waste, waste gases, farm and forestry residues. It needs **no change** to aircraft or airports.",
+    "Targets for **international flights only**: **1% in 2027**, 2% in 2028, 3% in 2029, **5% in 2030**; 20% by 2040 is indicative. **Domestic flights are exempt.**",
+    "**CORSIA** is the **ICAO** scheme (adopted 2016): airlines offset growth in CO2 above **85% of 2019 levels**. Its mandatory phase starts in **January 2027**.",
+    "ICAO is a UN specialised agency based in **Montreal**, set up under the Chicago Convention, 1944 (background).",
+    "In 2024 UPSC asked which feedstocks count; corn grain and sewage sludge count too (background)."
+   ]
+  },
+  {
+   "sec": "Environment",
+   "kind": "Standards",
+   "pyq": "Asked: 2022",
+   "top": true,
+   "title": "Air quality: WHO limits, India's limits and the winter trap",
+   "why": "Delhi met the WHO standard on only three days in 2026; a study links El Niño winters to worse air.",
+   "pts": [
+    "**WHO guideline (2021)** for **PM2.5**: **15** micrograms per cubic metre over 24 hours, **5** as the annual mean. It is not legally binding.",
+    "**India's standard** for PM2.5 is looser: **60** over 24 hours, **40** annual (background).",
+    "**Boundary layer height**: the height up to which pollutants mix. Cold air lowers it, so pollution stays near the ground.",
+    "An **El Niño January** in north India is colder, less windy and drier. Burning biomass for heat is about **20%** of Delhi's winter pollution.",
+    "**CAQM** is a statutory commission for Delhi and adjoining areas (2021 Act); it runs the **Graded Response Action Plan**."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "kind": "Constitution",
+   "pyq": "Asked: 2024",
+   "top": true,
+   "title": "Who can add a community to the SC or ST list",
+   "why": "Over 120 communities have joined the ST list since 2011, but reserved seats will still follow the 2011 Census.",
+   "pts": [
+    "**Articles 341 (SC) and 342 (ST)**: the **President** notifies the first list for a State after consulting the Governor. Any later change needs a **law of Parliament** (background).",
+    "**The Governor cannot declare** a community a Scheduled Tribe. This was the false statement in 2024.",
+    "The lists are **State-wise**: a tribe scheduled in one State need not be so in another.",
+    "Seats for SCs and STs are reserved in proportion to population (**Articles 330 and 332**), so new additions since 2011 will not be counted."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Centre-State law",
+   "pyq": "Asked: 2019, 2025",
+   "top": true,
+   "title": "Minor minerals and illegal mining",
+   "why": "A House panel said reporting illegal mining and acting on it is mainly the States' job.",
+   "pts": [
+    "**62,960** illegal-mining cases were found in 12 States in 2025-26; **99.6%** involved **minor minerals**: sand, stone and gravel.",
+    "Under the **MMDR Act, 1957**: the **Centre notifies** which minerals are 'minor'; **States make the rules** for granting them and for stopping illegal mining (background).",
+    "UPSC's trap in 2019 and 2025: a statement that States have no rule-making power over minor minerals. It is **false**.",
+    "**Mining Surveillance System**: satellite-based alerts; 422 of 1,157 alerts still await checking by States.",
+    "**Indian Bureau of Mines**: under the Ministry of Mines, at Nagpur (background)."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Index and report",
+   "pyq": "Asked: 2026",
+   "top": true,
+   "title": "Poverty lines and the poverty index",
+   "why": "An article examines the World Bank's October 2026 brief on India.",
+   "pts": [
+    "**$3 a day** (2021 purchasing power parity) is the World Bank's **extreme poverty** line: India fell from **27.1%** (2011-12) to **2.6%** (2023-24).",
+    "**$4.20** is the line for lower-middle-income countries: 57.7% to 16.1%. At **$8.30** (upper-middle-income), about 80% of Indians are poor.",
+    "**NITI Aayog's multidimensional poverty**: 29.17% (2013-14) to **11.28%** (2022-23).",
+    "The national index has **12 indicators**: the global 10 plus **maternal health** and **bank account**; both use the **Alkire-Foster** method (background, asked in 2026).",
+    "Data come from the Household Consumption Expenditure Survey, which uses the **Modified Mixed Reference Period**."
+   ]
+  },
+  {
+   "sec": "Polity",
+   "kind": "Parliament",
+   "pyq": "Same form: 2024, 2025",
+   "top": false,
+   "title": "Freedom of speech in Parliament: Article 105",
+   "why": "The Speaker pulled up the Leader of the Opposition for allegations made without notice.",
+   "pts": [
+    "**Article 105**: MPs have freedom of speech in Parliament, **subject to the Constitution and the rules of the House**; no court can act on anything said or any vote given there. **Article 194** does the same for State legislatures.",
+    "**Rule 353** (Lok Sabha): no defamatory allegation against a person without **prior notice** to the Speaker and the Minister.",
+    "The Chair can **expunge** words from the record.",
+    "**Zero Hour** is not mentioned in the rules of procedure (background).",
+    "Limit: Parliament cannot discuss a judge's conduct except on a removal motion (**Article 121**, background)."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Banking terms",
+   "pyq": "Same form: 2024, 2025",
+   "top": false,
+   "title": "CASA, certificates of deposit and the credit-deposit ratio",
+   "why": "From the RBI's report 'Trend and Progress of Banking in India 2025-26'.",
+   "pts": [
+    "**Households** supply **58.3%** of bank deposits.",
+    "**CASA**: current account and savings account deposits, the cheapest money for a bank; they grew 10.2%.",
+    "**Certificate of deposit**: a short-term, tradable instrument that **banks** issue to raise funds. A commercial paper is issued by companies (background).",
+    "**Credit-deposit ratio**: loans given per ₹100 of deposits; it rose to **82.1%** because loans (15.4%) grew faster than deposits.",
+    "The report is a **statutory** annual publication of the RBI under the Banking Regulation Act, 1949 (background)."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Law",
+   "pyq": "Asked: 2015, 2018",
+   "top": false,
+   "title": "Geographical Indications: the 2026 amendment",
+   "why": "The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill.",
+   "pts": [
+    "All GIs get **higher protection**: no use of a GI name even with words such as **'kind', 'type' or 'style'**. Under the WTO's TRIPS agreement this level is compulsory only for wines and spirits (background).",
+    "The Union and State governments can **enforce rights on behalf of producers**; a voluntary certification system is added.",
+    "The **GI Act, 1999** was passed to meet **WTO (TRIPS)** obligations (asked in 2018).",
+    "A GI is registered for **10 years** and can be renewed; the GI Registry is in **Chennai** (background)."
+   ]
+  },
+  {
+   "sec": "Geography",
+   "kind": "Rivers",
+   "pyq": "Same form: 2017",
+   "top": false,
+   "title": "Mahanadi and inter-State river disputes",
+   "why": "Odisha and Chhattisgarh said they trust the Mahanadi Water Disputes Tribunal; the Opposition wants the lean-season flow made public.",
+   "pts": [
+    "**Article 262**: Parliament may provide for deciding inter-State river disputes and may **bar the Supreme Court's jurisdiction** over them.",
+    "The law is the **Inter-State River Water Disputes Act, 1956**; the Centre sets up a tribunal when a State asks (background).",
+    "**Mahanadi**: rises near **Sihawa** in Chhattisgarh, flows through Odisha to the **Bay of Bengal**; **Hirakud** dam is on it (background).",
+    "Tributaries: Seonath, Hasdeo, Mand and Ib on the left; Ong and Tel on the right (background)."
+   ]
+  },
+  {
+   "sec": "Geography",
+   "kind": "Places",
+   "pyq": "Asked every year",
+   "top": false,
+   "title": "Places in the news",
+   "why": "Locations named in today's reports.",
+   "pts": [
+    "**Cuba**: US air strikes on **Havana**; Cuba cut diplomatic ties. It is the largest island of the Caribbean, across the **Strait of Florida** from the US (background).",
+    "**Strait of Hormuz**: an Indian sailor died in a drone attack; the ship went to **Khor Fakkan** (UAE). The strait links the Persian Gulf with the **Gulf of Oman**; **Iran** is to its north, **Oman** to its south (background).",
+    "**Majuli** (Assam): the world's largest **river island**, in the Brahmaputra; 109 bird species counted.",
+    "**Kamjong** (Manipur, on the Myanmar border): seven Naga civilians killed in an ambush.",
+    "**Petrapole-Benapole**: the India-Bangladesh land crossing where Sheikh Hasina was turned back."
+   ]
+  }
+ ],
+ "mains": [
+  {
+   "gs": "GS-III",
+   "title": "Poverty has fallen; is the gain secure?",
+   "why": "An article on the World Bank's numbers.",
+   "kw": [
+    "employment intensity of growth",
+    "public provisioning",
+    "consumption after transfers",
+    "vulnerability",
+    "informality",
+    "structural transformation"
+   ],
+   "pts": [
+    "Three channels cut poverty: jobs and income, consumption, and public provisioning (food, housing, health).",
+    "Caution on the numbers: the 2011-12 and 2022-24 surveys differ in design and there is no bridge survey; free food is counted as consumption.",
+    "Crossing a line is not security: many households sit just above it; informal, low-paid work persists.",
+    "Poverty is concentrated in central and eastern States; caste and gender gaps remain.",
+    "Way forward: labour-intensive manufacturing, farm productivity, skills, paid work for women."
+   ]
+  },
+  {
+   "gs": "GS-III",
+   "title": "Theatre commands need joint logistics",
+   "why": "An article by a former brigadier of operational logistics.",
+   "kw": [
+    "jointness",
+    "Joint Logistics Nodes",
+    "dispersed stockpiles",
+    "redundancy",
+    "Chief of Defence Staff",
+    "supply-chain resilience"
+   ],
+   "pts": [
+    "Each service built its own supply system; theatre commands will fail unless these are interoperable.",
+    "Done so far: **Joint Logistics Nodes** at Mumbai, Guwahati and Port Blair (2021); common ammunition storage; a tri-services inventory application is being built.",
+    "Lesson from Ukraine: long-range rockets destroyed depots close to the front, so stocks must be dispersed.",
+    "Five needs: a joint logistics doctrine, dispersed reserves, one digital inventory, forward repair, and realistic tests with railways, ports and industry."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "Prison overcrowding and moving Tihar",
+   "why": "Delhi plans to shift Tihar Jail; a CAG report found its prisons at nearly double capacity.",
+   "kw": [
+    "undertrial prisoners",
+    "bail and surety",
+    "secondary prisonisation",
+    "Nelson Mandela Rules",
+    "Model Prison Manual",
+    "rehabilitation and reintegration"
+   ],
+   "pts": [
+    "**Prisons are a State subject** (Entry 4, State List); UPSC asked this in 2023.",
+    "Undertrials are about **90%** of Delhi's prisoners; 100 stayed in jail up to 670 days after getting bail because they could not furnish sureties.",
+    "New jails have not ended overcrowding: capacity grew from 1,273 (1958) to 10,026, yet some wards hold six times their capacity.",
+    "A distant prison cuts family visits and access to courts; the UN's **Nelson Mandela Rules** ask that prisoners be kept close to home.",
+    "Fix the causes: needless arrests, long pre-trial detention, weak legal aid."
+   ]
+  }
+ ],
+ "quick": [
+  "**ICCPR**: India cited the International Covenant on Civil and Political Rights, which Bangladesh joined in 2000, to say a citizen cannot be refused return to her own country.",
+  "**Pinaka**: the DRDO test-fired a long-range guided version at Chandipur, Odisha. Pinaka is a multi-barrel rocket launcher system.",
+  "**PM E-DRIVE**: ₹1,177 crore cleared for 11,864 public EV chargers; the scheme keeps ₹2,000 crore for charging stations and is run by the Ministry of Heavy Industries.",
+  "**Crypto (virtual digital assets)**: no single law yet; gains are taxed at 30% with no set-off of losses, plus 1% tax deducted at source. A House panel wants the taxes reviewed.",
+  "**Chess**: V. Pranav won the World Rapid title in Istanbul; Anand (2017) is the only Indian man to have won it before. D. Gukesh lost the classical world title to Javokhir Sindarov.",
+  "**Parliament passed** the Railways (Amendment) Bill (high-speed rail) and the National Anti-Doping (Amendment) Bill, which follows the revised World Anti-Doping Agency code from January 1.",
+  "**GST**: three amendment Bills remove officers' power of arrest and bar notices for amounts under ₹10,000; a faceless system for central GST is likely from April 2027.",
+  "**Right to be forgotten**: the Delhi High Court called it a part of informational privacy under Article 21.",
+  "**Drought**: Tamil Nadu declared all 38 districts drought-hit after a weak northeast monsoon; Karnataka has 226 of 240 taluks affected. The State declares a drought.",
+  "**Assam Rifles** guards the India-Myanmar border; a Naga body wants it replaced there after the Kamjong killings."
+ ],
+ "recall": [
+  {
+   "q": "Name any four of the reef areas covered by India's coral survey.",
+   "a": "Gulf of Mannar, Gulf of Kutch, Malvan, Goa, the Andamans and Lakshadweep."
+  },
+  {
+   "q": "True or false: corals cover about a quarter of the ocean.",
+   "a": "False. They cover less than 1% of the ocean but support about a quarter of marine life."
+  },
+  {
+   "q": "What is the outlay of Semicon 2.0, and what work do India's running chip units do?",
+   "a": "₹1.275 lakh crore; assembly, testing and packaging, not wafer fabrication."
+  },
+  {
+   "q": "True or false: Article 39.3 of TRIPS requires data exclusivity.",
+   "a": "False. It requires data protection. Data exclusivity goes further and blocks approval of generics for a fixed period."
+  },
+  {
+   "q": "What is red mud, and how much of bauxite's rare earths end up in it?",
+   "a": "The waste left when alumina is made from bauxite; nearly 99%."
+  },
+  {
+   "q": "How many earthworm species does India have, and what share is found only in India?",
+   "a": "497; nearly three-fourths."
+  },
+  {
+   "q": "True or false: the Commission of Railway Safety works under the Railway Ministry.",
+   "a": "False. It works under the Civil Aviation Ministry."
+  },
+  {
+   "q": "SEBI's Additional Disclosure Framework applied to which foreign portfolio investors?",
+   "a": "Those with over 50% of their Indian equity in one corporate group, or Indian equity above ₹50,000 crore."
+  },
+  {
+   "q": "The Kerch Bridge links which two places?",
+   "a": "Mainland Russia and Crimea."
+  },
+  {
+   "q": "Which constitutional amendment reserves seats for women in legislatures, and how many?",
+   "a": "The 106th; one-third of seats."
+  }
+ ]
+}

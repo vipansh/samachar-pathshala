@@ -64,6 +64,7 @@ mark{background:#fff08a;color:inherit;padding:0 2px;border-radius:2px}
 .it ul{margin:4px 0 0;padding-left:20px;font-size:15.5px;line-height:1.5}
 .it li{margin:4px 0}
 .sech{font:700 12px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:26px 0 6px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.pq{font:500 11px/1.2 Inter,sans-serif;color:var(--mute);margin-left:auto;padding-left:8px;white-space:nowrap}
 .sech small{font-weight:400;text-transform:none;letter-spacing:0;margin-left:6px}
 .kw{margin:4px 0 2px}
 .kw span{display:inline-block;font-size:13px;border:1px solid #c9cdf5;background:#f1f2ff;color:#1a2399;border-radius:4px;padding:1px 7px;margin:2px 4px 2px 0}
@@ -99,7 +100,7 @@ details.rc details .tag{margin-right:6px}
   .take{font-size:10.5pt;margin:2px 0 5px}
   .grid{columns:3;column-gap:9px}
   .it{padding:3px 0 4px}.it p{margin:2px 0}.box li{margin:1px 0}.it h3{gap:6px;margin-bottom:0}.it ul{font-size:7.4pt;padding-left:11px;line-height:1.28;margin:1px 0 0}.it li{margin:1px 0}.why{font-size:7pt;margin:1px 0}.sech{font-size:7.5pt;margin:6px 0 2px;padding-bottom:2px;border-bottom-width:1px;column-span:all}.kw{margin:1px 0}.kw span{font-size:6.8pt;padding:0 3px;margin:1px 2px 1px 0}
-  .it h3{font-size:8.6pt}.tag{font-size:6.5pt;padding:2px 4px}
+  .it h3{font-size:8.6pt}.pq{font-size:6.2pt}.tag{font-size:6.5pt;padding:2px 4px}
   .fig{display:none}
   .box{padding:4px 7px;margin:5px 0}
   .box h2{font-size:9.5pt;margin-bottom:1px}
@@ -132,7 +133,7 @@ function recallBox(day,old){
   const qs=day.recall||[];if(!qs.length&&!old)return'';
   const when=day.recall_from?new Date(day.recall_from+'T00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}):'';
   const ul=p=>`<ul>${(p||[]).map(x=>`<li>${hl(x)}</li>`).join('')}</ul>`;
-  const tp=old?(old.prelims||[]).map(i=>`<details><summary><span class="tag">${esc(i.sec)}</span> ${esc(i.title)}</summary>${ul(i.pts)}</details>`).join(''):'';
+  const tp=old?(old.prelims||[]).map(i=>`<details><summary><span class="tag">${esc(i.kind||i.sec)}</span> ${esc(i.title)}</summary>${ul(i.pts)}</details>`).join(''):'';
   const tm=old?(old.mains||[]).map(i=>`<details><summary><span class="tag">${esc(i.gs)}</span> ${esc(i.title)}: name the keywords</summary><p class="kw">${(i.kw||[]).map(k=>`<span>${esc(k)}</span>`).join('')}</p>${ul(i.pts)}</details>`).join(''):'';
   const n=old?(old.prelims||[]).length+(old.mains||[]).length:0;
   return `<details class="rc"><summary>Start here: recall ${esc(when)} from memory<small>${n?n+' topics, ':''}${qs.length} questions</small></summary>
@@ -144,14 +145,14 @@ function recallBox(day,old){
 function render(day,old){
   const fig=i=>i.fig?`<figure class="fig"><img src="${esc(i.fig.src)}" alt="${esc(i.fig.caption||'')}" loading="lazy"><figcaption>${esc(i.fig.caption||'')}</figcaption></figure>`:'';
   const ul=p=>`<ul>${(p||[]).map(x=>`<li>${hl(x)}</li>`).join('')}</ul>`;
-  const pre=(day.prelims||[]).map(i=>`<article class="it ${i.top?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.top?'hi':''}">${esc(i.sec)}</span>${esc(i.title)}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${ul(i.pts)}${fig(i)}</article>`).join('');
+  const pre=(day.prelims||[]).map(i=>`<article class="it ${i.top?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.top?'hi':''}">${esc(i.kind||i.sec)}</span>${esc(i.title)}${i.pyq?`<span class="pq">${esc(i.pyq)}</span>`:''}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${ul(i.pts)}${fig(i)}</article>`).join('');
   const mn=(day.mains||[]).map(i=>`<article class="it mn"><h3><span class="tag">${esc(i.gs)}</span>${esc(i.title)}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${i.kw&&i.kw.length?`<p class="kw">${i.kw.map(k=>`<span>${esc(k)}</span>`).join('')}</p>`:''}${ul(i.pts)}</article>`).join('');
   $('#page').innerHTML=`
   <div class="meta"><span><b>${esc(nice(day.date))}</b></span><span>${esc(day.paper)}</span><span>Revise on: <b>${esc(nice(plus(day.date,3)))}</b> (day 4)</span></div>
   <p class="take">${esc(day.takeaway)}</p>
   ${recallBox(day,old)}
   <section class="grid">
-    ${pre?`<h2 class="sech">Prelims facts<small>shaded = most likely to be asked</small></h2>${pre}`:''}
+    ${pre?`<h2 class="sech">Prelims facts<small>shaded = most likely to be asked · grey years = when UPSC asked it</small></h2>${pre}`:''}
     ${mn?`<h2 class="sech">Mains pointers<small>keywords and points</small></h2>${mn}`:''}
     <div class="box"><h2>Quick facts</h2><ul>${day.quick.map(q=>`<li>${hl(q)}</li>`).join('')}</ul></div>
   </section>
