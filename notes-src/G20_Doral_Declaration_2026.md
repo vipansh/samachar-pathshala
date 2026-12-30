@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 18–22 Dec 2026 (21st summit at Trump National Doral, Dec 14–15; 19 of 21 endorse; Brazil out, South Africa not invited; UN SG deadlock on the sidelines) · Organised by what Prelims asks about G20 and summits
+In the news 18–22 Dec 2026 (21st summit at Trump National Doral, Dec 14–15; 19 of 21 endorse; Brazil out, South Africa not invited; UN SG deadlock on the sidelines)
 
 </div>
 
@@ -10,11 +10,9 @@ In the news 18–22 Dec 2026 (21st summit at Trump National Doral, Dec 14–15; 
 
 **The news in one line:** Under the US presidency the G20 adopted a 'back-to-basics' declaration on growth, deregulation, energy abundance and 'Super Intelligence'; it left out climate change for the first time since 2008 and named no war. **Brazil** refused to endorse it and **South Africa** was not invited, so it is not a consensus text. PM Modi endorsed it and tabled ten proposals (G20 DEEP, FAIR, FAST, Clean Cooking Partnership, AI compute access).
 
-**Why UPSC cares:** G20 is asked by *membership* (2020) and by its *instruments* (Common Framework, 2022; the CCAC trap, 2017); summits by *host, theme and firsts* (BRICS Kazan 2025; AI summits 2025, 2026; India–Africa 2016). Expect 2027 to ask members, the next hosts, or a declaration statement.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **G20 basics:** founded 1999 (finance ministers, after the Asian crisis); leaders' summits since **2008 (Washington)**; **21 members**: 19 countries + EU + **African Union (joined 2023, New Delhi)**; no permanent secretariat; the **Troika** (previous, current, next presidencies: South Africa, US, UK); two tracks, Finance and Sherpa; engagement groups (B20, T20, W20, Y20, L20, C20, S20, U20, Startup20 created by India). Members include Argentina, Mexico, Turkey, South Africa, Saudi Arabia, Indonesia, Australia, South Korea, Japan (PYQ 2020); *not* Spain (permanent guest), Malaysia, New Zealand, Singapore, Iran, Vietnam.
 - **Presidency order:** India 2023 (New Delhi Declaration, AU admitted), Brazil 2024 (Rio: Global Alliance Against Hunger and Poverty), South Africa 2025 (Johannesburg, first in Africa; US boycotted), **US 2026 (Miami)**, **UK 2027**, Korea 2028, Mexico 2029, Saudi Arabia 2030.
@@ -23,7 +21,7 @@ In the news 18–22 Dec 2026 (21st summit at Trump National Doral, Dec 14–15; 
 - **UN Secretary-General link (22 Dec):** after 11 straw polls the Security Council recommended **Catherine Pollard as interim SG** for two months from 1 Jan 2027; a candidate needs 9 "encourage" votes and no P5 "discourage"; the General Assembly appoints on the Council's recommendation (**Art. 97**, UN Charter). India seeks a non-permanent seat for 2028-29 (election June 2027).
 - **Contrast cards:** G7 (no secretariat, 7 + EU; Kananaskis 2025, Evian 2026); BRICS (11 members after Indonesia, 2025; India chairs 2026); Quad; the AI summit series (Bletchley 2023, Seoul 2024, Paris 2025, **New Delhi AI Impact Summit Feb 2026**, PYQ 2026).
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -38,7 +36,7 @@ In the news 18–22 Dec 2026 (21st summit at Trump National Doral, Dec 14–15; 
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -56,7 +54,7 @@ In the news 18–22 Dec 2026 (21st summit at Trump National Doral, Dec 14–15; 
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>consensus deficit</span><span>'back to basics' G20</span><span>energy sovereignty vs climate</span><span>Super Intelligence footnote</span><span>food weaponisation</span><span>Common Framework on debt</span><span>Global South voice (AU, India's proposals)</span><span>plurilateral minilaterals (ACITI)</span></div>
 

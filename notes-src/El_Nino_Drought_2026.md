@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; reservoirs low; Tamil Nadu drought; 175 days of work) · Organised by the climate mechanism and the relief system behind it
+In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; reservoirs low; Tamil Nadu drought; 175 days of work)
 
 </div>
 
@@ -10,11 +10,9 @@ In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; 
 
 **The news in one line:** The WMO says this is the strongest El Niño since records began in 1950 and that it will peak in January. India's 2026 monsoon ended 13% below normal, the weakest since 2015. Reservoirs, Rabi sowing and rural work are all hit.
 
-**Why UPSC cares:** the monsoon is a steady Geography topic. The Indian Ocean Dipole (2017) and Ocean Mean Temperature (2020) were both asked as *monsoon forecasting* tools. Other drivers, such as ENSO itself and the MJO, have not yet had their own question.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **El Niño:** warming of the central and eastern equatorial **Pacific**. Trade winds weaken and rain shifts east. India's monsoon tends to weaken, while the coast of **Peru** gets heavy rain (a rain-triggered mudslide killed 61 there this week). **La Niña** is the cool phase and usually helps the monsoon.
 - **Indian Ocean Dipole:** the temperature difference between the **western** and **eastern Indian Ocean**. A *positive* IOD (warm west) can offset El Niño.
@@ -32,7 +30,7 @@ In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; 
 | Rice output 2026-27 (World Bank) | down 4.6% |
 | Extra subsidies sought | ₹41,746 crore, partly from the weak monsoon |
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -46,7 +44,7 @@ In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; 
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -61,7 +59,7 @@ In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; 
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>ENSO and IOD</span><span>terminal heat</span><span>SDRF and NDRF</span><span>drought manual, NDVI</span><span>groundwater dependence</span><span>crop diversification</span><span>VB-G RAM G, 175 days</span><span>urban water security</span></div>
 

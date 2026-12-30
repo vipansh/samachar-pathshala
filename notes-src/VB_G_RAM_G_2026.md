@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 18–26 Dec 2026 (work fell in drought-hit panchayats; 25 days of work on average; 50 extra days in drought areas) · Organised as old law against new law, because that is how a scheme question is framed
+In the news 18–26 Dec 2026 (work fell in drought-hit panchayats; 25 days of work on average; 50 extra days in drought areas)
 
 </div>
 
@@ -10,13 +10,9 @@ In the news 18–26 Dec 2026 (work fell in drought-hit panchayats; 25 days of wo
 
 **The news in one line:** One year after the **Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act** replaced the MGNREGA, studies say work on the ground has fallen in drought-hit areas, and the Centre has added **50 days** of work in notified drought areas.
 
-**Why UPSC cares:** Schemes and their parameters are a high-yield type. In the 2012–2026 set the old scheme appears only once, as a wrong option (2019), so a new law with new numbers is fresh ground. The likely form is a statement question that swaps old and new figures.
-
 </div>
 
-## 1. What UPSC would actually test
-
-*The 50 extra days, the studies and the section numbers are from the paper. The rest is standard background on the two laws (see Sources).*
+## 1. Facts to remember
 
 | Point | MGNREGA, 2005 | VB-G RAM G Act, 2025 |
 |---|---|---|
@@ -32,7 +28,7 @@ In the news 18–26 Dec 2026 (work fell in drought-hit panchayats; 25 days of wo
 - **MGNREGA basics still asked as contrast:** notified on February 2, 2006; at least one-third of workers to be women; work within 5 km of the village.
 - **New law's dates:** passed in December 2025; the President assented on December 20, 2025.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -43,7 +39,7 @@ In the news 18–26 Dec 2026 (work fell in drought-hit panchayats; 25 days of wo
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -58,7 +54,7 @@ In the news 18–26 Dec 2026 (work fell in drought-hit panchayats; 25 days of wo
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>demand-driven versus normative allocation</span><span>fiscal federalism</span><span>rights-based law</span><span>distress migration</span><span>counter-cyclical safety net</span><span>farm labour availability</span><span>social audit</span></div>
 

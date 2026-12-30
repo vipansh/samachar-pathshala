@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 18–26 Dec 2026 (Ganga Water Treaty lapses; extradition demand; Awami League clashes; return announced for Dec 28) · Organised by what Prelims asks about neighbours: rivers, borders, treaties
+In the news 18–26 Dec 2026 (Ganga Water Treaty lapses; extradition demand; Awami League clashes; return announced for Dec 28)
 
 </div>
 
@@ -10,13 +10,9 @@ In the news 18–26 Dec 2026 (Ganga Water Treaty lapses; extradition demand; Awa
 
 **The news in one line:** Sheikh Hasina, in India since August 5, 2024, plans to re-enter Bangladesh through **Petrapole-Benapole** on December 28, 2026. Dhaka calls that illegal and wants extradition so that the death sentence given by the **International Crimes Tribunal** in November 2025 can be carried out. Meanwhile the 30-year **Ganga Water Treaty** has lapsed.
 
-**Why UPSC cares:** Bangladesh comes up through **rivers** (Teesta, 2017), **bridges and connectivity** (2023, 2026), **trade** (2020) and **groupings** (BIMSTEC, 2025). No question on extradition or the Ganga treaty appears in the 2012–2026 set, so both are fresh ground.
-
 </div>
 
-## 1. What UPSC would actually test
-
-*Apart from the lapse of the treaty and the events above, the facts in this section are standard background, not from the paper.*
+## 1. Facts to remember
 
 - **Ganga Water Treaty:** signed **December 12, 1996** for **30 years**. It shares the lean-season flow at **Farakka** from **January 1 to May 31** in 10-day periods. At 70,000 cusecs or less the split is 50:50; at 70,000–75,000 Bangladesh gets 35,000; above 75,000 India gets 40,000. Farakka Barrage (1975, West Bengal) sends water into the Bhagirathi-Hooghly to flush silt from Kolkata port.
 - **Other rivers:** the two countries share **54 rivers**. The **Joint Rivers Commission** dates from 1972. The **Teesta** rises in Sikkim and joins the Brahmaputra (Jamuna) in Bangladesh; a 2011 draft deal was never signed. A **Kushiyara** water-sharing MoU was signed in 2022.
@@ -25,7 +21,7 @@ In the news 18–26 Dec 2026 (Ganga Water Treaty lapses; extradition demand; Awa
 - **Border:** **4,096 km**, India's longest. States: West Bengal, Assam, Meghalaya, Tripura, Mizoram. The **100th Amendment (2015)** carried out the Land Boundary Agreement and exchanged enclaves. The Border Security Force guards it. Petrapole (West Bengal) faces Benapole (Jessore).
 - **Refuge in India:** India has not signed the **1951 Refugee Convention** and has no refugee law; Article 21 protects foreigners too.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -39,7 +35,7 @@ In the news 18–26 Dec 2026 (Ganga Water Treaty lapses; extradition demand; Awa
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -57,7 +53,7 @@ In the news 18–26 Dec 2026 (Ganga Water Treaty lapses; extradition demand; Awa
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>neighbourhood first</span><span>political offence exception</span><span>lower riparian</span><span>lean-season flow</span><span>non-interference</span><span>fair trial</span><span>Siliguri Corridor</span></div>
 

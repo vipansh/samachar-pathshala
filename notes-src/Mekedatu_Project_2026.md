@@ -10,11 +10,9 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 
 **The news in one line:** Karnataka wants a 67 tmcft balancing reservoir at Mekedatu (Ramanagara, inside the Cauvery Wildlife Sanctuary) for Bengaluru's water and 400 MW. The **NBWL Standing Committee** allowed 20 boreholes for a survey. Tamil Nadu says an upper riparian State cannot build without the lower State's consent; the SC's 2018 order gives TN **177.25 tmcft** at Biligundlu.
 
-**Why UPSC cares:** the Cauvery itself has been tested 4 times (2016, 2019 twice, 2020), always as **geography or ecology** (protected areas in the basin, mahseer, Tiruchirappalli on the Cauvery, Cauvery shale basin), and inter-State machinery (Inter-State Council, Zonal Councils) as **Polity**. Expect the river, the sanctuary and the tribunal, not the politics.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **Constitutional machinery:** **Art. 262** lets Parliament provide for adjudication of inter-State river disputes and bar courts; Parliament did so by the **Inter-State River Water Disputes Act, 1956** (tribunals) and the **River Boards Act, 1956** (never used). **Entry 56, Union List** (inter-State rivers) vs **Entry 17, State List** (water). **Art. 263**: Inter-State Council (set up 1990, Sarkaria). Zonal Councils are statutory (States Reorganisation Act, 1956), not constitutional (PYQ 2025).
 - **Cauvery timeline:** 1892 and 1924 agreements → **CWDT set up 1990** → interim award 1991 → final award **2007** (TN 419, Karnataka 270, Kerala 30, Puducherry 7 tmcft) → SC **2018** modified it: Karnataka +14.75 tmcft for Bengaluru, TN's share at Biligundlu 177.25 tmcft → **Cauvery Water Management Authority** and **Regulation Committee** (2018, under the 1956 Act's scheme power, Sec 6A).
@@ -23,7 +21,7 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 - **Wildlife clearance mechanism:** Wildlife (Protection) Act, 1972, **Sec 5A**: NBWL chaired by the **PM**, Standing Committee by the **Environment Minister**; any project inside a sanctuary or national park needs its nod and, after Goa Foundation (2013), SC-era conditions. Survey permission is distinct from project clearance (EIA Notification 2006; forest clearance under the Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980 as amended 2023).
 - **Related disputes (matching-pair fodder):** Krishna (Almatti; KWDT-II 2010), Godavari, Mahadayi (Karnataka–Goa, 2018), Ravi–Beas (Punjab–Haryana, SYL), Vamsadhara, Mahanadi (Odisha–Chhattisgarh, 2018 tribunal). The **ISRWD (Amendment) Bill 2019** proposed one standing tribunal with benches and a Dispute Resolution Committee.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -37,7 +35,7 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -55,7 +53,7 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>Art. 262 / Entry 56 vs 17</span><span>ISRWD Act 1956</span><span>CWDT 2007, SC 2018</span><span>CWMA</span><span>upper vs lower riparian</span><span>balancing reservoir</span><span>NBWL Standing Committee</span><span>river-basin organisation (Mihir Shah)</span><span>cooperative federalism</span></div>
 

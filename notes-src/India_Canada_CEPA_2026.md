@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS statement; CPP Investments in CtrlS) · Organised by what Prelims asks about trade deals, Canada and uranium
+In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS statement; CPP Investments in CtrlS)
 
 </div>
 
@@ -10,11 +10,9 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 
 **The news in one line:** Three years after the Nijjar row froze ties, India and Canada concluded a Comprehensive Economic Partnership Agreement after seven rounds in ten months: Canada removes duties on 97.77% of tariff lines (99.64% of trade value), India on 84% of lines (96.6% of value); Canada pledges **$250 bn investment over 15 years**, the largest in any Indian trade deal; dairy stays protected. Signing and ratification are due in 2027.
 
-**Why UPSC cares:** Canada itself is asked as geography (longest border with the US, 2024) and in trade-grouping lists (not an ASEAN FTA partner, 2018; a G20 member, 2020). Trade deals are asked by name and by what they contain (RCEP 2016; ASEAN partners 2018). A 2027 question is most likely "which of these deals carries an investment pledge" or a CEPA vs FTA distinction.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **Vocabulary:** **CEPA** (Comprehensive Economic Partnership Agreement) covers goods, services, investment and regulatory cooperation; an **FTA** may be goods-only; an **EPTA** (Early Progress Trade Agreement) was the 2022 interim idea; **Terms of Reference** (signed 2 Mar 2026) precede negotiations. Trade deals are executive acts under Entry 14, Union List; no parliamentary ratification in India, unlike Canada, where Parliament must implement.
 - **Timeline:** CEPA talks 2010 → EPTA 2022 → Nijjar killing June 2023 and expulsions → thaw at the G7 Kananaskis (June 2025) under PM **Mark Carney** → talks relaunched Nov 2025 → ToR 2 Mar 2026 → concluded **12 Dec 2026** in Ottawa.
@@ -23,7 +21,7 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 - **Canada facts for pairs:** G7, G20, NATO, Commonwealth, CPTPP and USMCA member; Arctic Council; Ottawa capital, Toronto largest city; longest international border (with the US, PYQ 2024); third-largest oil reserves (oil sands). Indian diaspora about 1.8 million; largest source of international students to Canada until 2024 caps.
 - **Protected and sensitive:** dairy, poultry, wheat, rice, maize, millets, honey, kabuli chana, green peas kept out by India (Goyal, 22 Dec); Canada keeps supply-managed dairy.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -38,7 +36,7 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -56,7 +54,7 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>CEPA vs FTA</span><span>$250 bn over 15 years</span><span>97.77% tariff lines</span><span>diaspora diplomacy and the Nijjar reset</span><span>critical minerals and uranium</span><span>supply-managed dairy</span><span>professional mobility, social security</span><span>Indo-Pacific convergence</span></div>
 

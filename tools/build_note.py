@@ -57,6 +57,8 @@ def build(md: pathlib.Path):
     head, sep, body = t.partition('<body')
     body = re.sub(r'\*\*([^*<>\n]+?)\*\*', r'<strong>\1</strong>', body)
     body = re.sub(r'(?<![\w*])\*([^*<>\n]+?)\*(?![\w*])', r'<em>\1</em>', body)
+    if 'gloss.js' not in body:
+        body = body.replace('</body>', '<script src="../one-pager/gloss.js" data-auto></script></body>')
     (NOTES / f'{name}.html').write_text(head + sep + body)
     print(name, 'HTML built')
 

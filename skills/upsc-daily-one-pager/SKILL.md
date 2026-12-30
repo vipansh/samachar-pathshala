@@ -93,21 +93,24 @@ The first nine pages picked articles by headline size and linked them to a subje
 - Do not repeat an item from the last 7 days unless there is a new development; a new development on a tracked topic goes into the item AND the note's updates.
 - `paper` must match the edition on the masthead.
 
-## Pick by question form, not by subject (30 Dec 2026, after the user's second complaint)
+## Current method for picking and writing (30 Dec 2026, evening). This replaces every earlier selection rule above.
 
-The user said the pages still mapped articles to subjects. From 30 Dec the method is:
+The user's correction: "asked before" does not make a topic important now. A topic was asked in a given year because it was new in the news of that year; UPSC then asked a fixed fact next to it.
 
-1. For each story ask: **which past question has this same form?** The 184 news-linked questions of 2022–26 (`pyq-analysis/data/final.json`, fields `News event` and `Topic`) show how UPSC converts news:
-   - a **law or Bill** → the constitutional or Centre-State point under it (Model Prisons Act → prisons are a State subject, 2023; Meitei order → who declares an ST, 2024; mining ruling → minor minerals, 2019 and 2025)
-   - a **report, index or guideline** → its publisher, method and numbers (WHO air quality limits, 2022; poverty index, 2026)
-   - a **global body or scheme** → what it is and its parameters (SAF feedstocks, 2024; Montreal Convention, 2026)
-   - a **government scheme** → Ministry, outlay, targets
-   - a **place in the news** → what it borders or links (asked every year)
-   - a **term in the news** → its definition (CBDC, NFT, LLM)
-   - an **economic event** → the mechanism (G-Secs, RBI income, credit-deposit ratio)
-   - a **defence or space system** → its type
-   - **species, site, sport** (chess was asked in 2023 and 2025)
-2. Run `tools/pyq_find.py` for each candidate. Keep an item only if the same concept or the same form was asked. Otherwise drop it or make it a quick fact.
-3. Write the points that such a question tests, including the **trap** UPSC used (the false statement), not a summary of the article.
-4. New optional fields on a Prelims item: `kind` (the question form, shown as the tag in place of the subject; `sec` now only sets the colour) and `pyq` (a short grey note such as "Asked: 2019, 2025" or "Same form: 2024").
-5. Rank `top` by strength of the past-question match, not by how big the story is.
+**What the data says** (`pyq-analysis/data/final.json`, 500 questions of 2022-26):
+- About 62% are static, 19% 'triggered' (the question is on a fixed concept next to the news) and 18% 'direct' (the question is on the new named thing itself).
+- Every news-linked question came from news in the 18 months before the exam: 0-3 months 8%, 3-6 months 20%, 6-12 months 41%, 12-18 months 31%. Nothing older.
+- What the trigger was: something new or first (launch, new body, new site, new member) 24%; a law, policy or Cabinet approval 16%; a war, crisis or disaster 15%; a summit 11%; a report or index 9%; a court ruling 5%.
+- A theme comes back only when fresh news triggers it again, and then from a different side. Hydrogen: blended CNG (2019), uses (2023), fuel-cell emissions (2024), the national mission (2026). Aviation: fuel feedstocks (2024), the Montreal Convention and black boxes (2026). No fact was asked twice.
+
+**Rules for the daily page**
+1. **Fresh-trigger test.** Make a Prelims item only where today's paper has something new: a first, a launch, a law passed or amended, a notification, a new report or ruling, a crisis on the map. Routine statements, yearly reports with nothing new, and politics are a quick fact at most.
+2. **Write both halves.** The new thing's own facts (name, Ministry, numbers, dates) and the fixed facts next to it (definition, body, Article, place, mechanism).
+3. **A spent angle is spent.** If the theme was asked, say which side in `pyq` ("Asked 2024: feedstocks") and write the other sides.
+4. **Rank `top`** by how new the trigger is and how large the fixed concept under it is, not by how often the theme was asked.
+5. **Every line must be worth remembering.** No lines about the page itself, no '(background)' tags, no 'UPSC angle'. `why` starts with "New:" and says what changed.
+6. **Three layers.** `pts`: 3-5 lines to memorise. Dotted words: abbreviations and Articles explained from `docs/one-pager/glossary.json` on hover or tap (`gloss.js`); add every new abbreviation, body or Article you use, with `f` (full form), `t` (text; "- " lines are bullets), optional `a` (aliases) and `n` (topic note file). `more`: the full concept for the side panel, as a list of lines ("## heading", "- bullet", paragraph) covering what it is, how it works, traps, and "For Mains" keywords.
+7. Write "Article 341", not "Art. 341"; in "Articles 341 and 342" only the first number is linked, so repeat the word.
+8. Item fields: `sec` (colour only), `kind` (the tag: Law, Places, Constitution, Global scheme...), `pyq`, `top`, `title`, `why`, `pts`, `more`.
+
+**Topic notes** use these headings: 1. Facts to remember, 2. Past questions, 3. Practice questions, 4. For Mains answers, Updates, Sources. No 'Why UPSC cares' line, no line saying how the note is organised. `tools/build_note.py` adds `gloss.js` to every note.

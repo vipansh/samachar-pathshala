@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in police firing in West Bengal) · Organised by what the Constitution, the new criminal laws and the courts require
+In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in police firing in West Bengal)
 
 </div>
 
@@ -10,13 +10,9 @@ In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in 
 
 **The news in one line:** Seven accused have died in police firing in West Bengal since July, several of them already in custody, while the Prime Minister asked the police chiefs' conference for a 10-year policing roadmap.
 
-**Why UPSC cares:** No Prelims question in 2012–2026 is on encounters as such. The parts around it are asked: the **Human Rights Commission** as a statutory body (2023), safeguards on **arrest and detention** (2023), and the new criminal law, the **BNSS** (Zero FIR, 2026). Police reform is a regular GS-II Mains theme.
-
 </div>
 
-## 1. What UPSC would actually test
-
-*The West Bengal deaths, the conference, the figures and Sec 196 are from the paper. The rest is standard background.*
+## 1. Facts to remember
 
 - **Who controls the police:** 'Public order' and 'Police' are **Entries 1 and 2 of the State List**.
 - **Constitutional safeguards:** **Article 21** (life and liberty; applies to an accused and a convict); **Article 22(1)-(2)**: grounds of arrest, a lawyer of choice, and production before a magistrate **within 24 hours**; **Article 20(3)**: no one can be forced to be a witness against himself.
@@ -31,7 +27,7 @@ In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in 
 - **Torture convention:** India **signed** the UN Convention against Torture in 1997 but has **not ratified** it, and has no separate anti-torture law.
 - **Sirpurkar Commission:** set up by the Supreme Court on the 2019 Hyderabad encounter; it rejected the self-defence claim and recommended prosecuting 10 police personnel.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -43,7 +39,7 @@ In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in 
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -58,7 +54,7 @@ In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in 
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>rule of law</span><span>due process</span><span>'instant justice'</span><span>custodial violence</span><span>impunity</span><span>independent investigation</span><span>Police Complaints Authority</span><span>separating investigation from law and order</span></div>
 

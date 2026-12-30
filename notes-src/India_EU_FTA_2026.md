@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement; bank branches; car quota; the PM's "45% of the world economy") · India's broadest trade deal, organised by what Prelims asks about trade agreements and the EU
+In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement; bank branches; car quota; the PM's "45% of the world economy")
 
 </div>
 
@@ -10,11 +10,9 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 
 **The news in one line:** After talks that began in 2007 as the BTIA, stalled in 2013 and restarted in 2022, India and the EU signed a 20-chapter FTA on **16 Dec 2026** (concluded 27 Jan 2026 at the 16th Summit). The EU removes duties on 90.7% of trade value on day one (93.6% eventually); India on 30% immediately (93.1% eventually). No investment chapter; GIs and investment protection are separate tracks.
 
-**Why UPSC cares:** the EU appears every year or two (BTIA 2017, GDPR 2019, TTC 2023, Stability and Growth Pact 2023, Net-Zero Industry Act 2024, Nature Restoration Law 2025, members 2026) and trade groupings as "the term X is seen in the news in the context of" questions (RCEP 2016, ASEAN FTA partners 2018). A 2027 question on the FTA will ask what it is called, what it leaves out, or a CBAM statement.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **Names and dates:** talks as **BTIA** from 2007 (PYQ 2017); suspended 2013; relaunched **17 June 2022** on three tracks (FTA, Investment Protection Agreement, GI Agreement); the **Trade and Technology Council** (2022) is India's second after the US (PYQ 2023); Strategic Partnership 2004; Security and Defence Partnership Jan 2026. India's FTAs since 2022: UAE CEPA (2022), Australia ECTA (2022), EFTA TEPA (2024, first with an investment pledge: $100 bn), UK CETA (2025), New Zealand, Canada CEPA (2026), EU (2026).
 - **Numbers to recognise:** EU is India's largest trading partner in goods (about $135 bn, 2024-25); combined market about 2 billion people, roughly 25% of world GDP; India opens **97% of tariff lines**, the EU covers **99% of Indian exports by value**; services commitments EU 144 sub-sectors, India 102; **cars:** quota of 1 lakh a year rising to 1.6 lakh, duty from up to 110% to 10%; **wine** duty to 30% then 20% over 7 years; **15 EU bank branches** over 4 years.
@@ -23,7 +21,7 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 - **EU basics (PYQ 2026):** 27 members (Poland, Germany in; Switzerland, Belarus, Norway, UK out); Commission (von der Leyen), Council (Costa), Parliament ratifies trade deals; eurozone 20; Schengen 29.
 - **Trade vocabulary:** FTA vs CEPA/CECA (goods only vs goods, services, investment); tariff-rate quota; rules of origin; MFN under GATT Art. I and the Art. XXIV FTA exception; TRIPS; a trade deal does not need Parliament's approval in India (Union executive power, Art. 73; Entry 14, Union List).
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -41,7 +39,7 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -59,7 +57,7 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>BTIA to FTA (2007–2026)</span><span>asymmetric liberalisation (90.7% vs 30% on day one)</span><span>sensitive-list protection</span><span>CBAM MFN clause, CCTS recognition</span><span>tariff-rate quota (cars)</span><span>mobility and social security</span><span>TRIPS flexibilities</span><span>de-risking from China</span><span>rules of origin</span></div>
 

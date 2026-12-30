@@ -10,11 +10,9 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 
 **The news in one line:** Adivasi protesters stormed the Chhattisgarh Assembly demanding the 32% ST quota back (struck down by the HC in 2022 under the 50% cap), no UCC in tribal areas, PESA enforcement and local jobs; 21 arrested. The Centre agreed to debates (LS Dec 28, RS Dec 29). A House panel then said Odisha alone of 10 PESA States has no rules and asked the Centre to coordinate.
 
-**Why UPSC cares:** Fifth Schedule, PESA, FRA and PVTGs produced questions in 2012, 2013, 2015, 2018, 2019 (two), 2021, 2022, 2023, 2025 and 2026. Almost all are **static-mechanism** questions: what a Scheduled Area notification does, who initiates an FRA claim, which ministry is nodal.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **Fifth Schedule (Art. 244(1)):** applies to Scheduled Areas in any State other than the four Sixth Schedule States (Assam, Meghalaya, Tripura, Mizoram; PYQ 2026 trap). Ten States have Scheduled Areas: AP, Telangana, Chhattisgarh, Gujarat, HP, Jharkhand, MP, Maharashtra, Odisha, Rajasthan. The **President** notifies a Scheduled Area (PYQ 2023); the **Governor** reports annually and may direct that any Act of Parliament or the legislature not apply, or apply with modifications; the **Tribes Advisory Council** has up to 20 members, three-fourths ST MLAs. The Union can give directions (para 3). The consequence most tested: **restriction on transfer of tribal land to non-tribals** (PYQ 2019, 2022); it does *not* create a UT or strip the State's executive power (PYQ 2025).
 - **PESA, 1996:** extends Part IX under **Art. 243M(4)(b)**, on the Bhuria Committee's advice. Gram Sabha powers (PYQ 2012): approves plans, identifies beneficiaries, must be consulted before land acquisition and resettlement, recommends prospecting licences and mining leases for minor minerals, controls minor forest produce, local markets, money-lending and liquor. Objectives (PYQ 2013): self-governance, traditional rights, protection from exploitation; *not* autonomous regions.
@@ -23,7 +21,7 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 - **Reservation arithmetic:** Indra Sawhney (1992) 50% ceiling; Chhattisgarh's 58% (12+32+14) struck down 2022; Tamil Nadu's 69% survives in the Ninth Schedule (but open to review after I.R. Coelho, 2007). **Art. 342** ST list by presidential order, changed only by Parliament; **Art. 338A** NCST (89th Amendment, 2003); **Art. 46** DPSP; **Art. 275(1)** grants for tribal welfare.
 - **Dates:** Janjatiya Gaurav Divas Nov 15 (Birsa Munda); International Day of the World's Indigenous Peoples Aug 9. 2026 marks PESA's 30th and FRA's 20th year.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -41,7 +39,7 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -59,7 +57,7 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>Fifth Schedule, Art. 244</span><span>Tribes Advisory Council</span><span>PESA, Art. 243M(4)(b)</span><span>Gram Sabha consent</span><span>FRA 2006, community forest rights</span><span>Niyamgiri 2013</span><span>Indra Sawhney 50%</span><span>jal, jungle, zameen</span><span>Art. 46, 275(1), 338A, 342</span></div>
 

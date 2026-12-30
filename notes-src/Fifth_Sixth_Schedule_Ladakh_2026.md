@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 26–30 Dec 2026 (Ladakh hill councils formed; members nominated; statehood talks) · Organised as Fifth Schedule against Sixth Schedule, because UPSC swaps the two
+In the news 26–30 Dec 2026 (Ladakh hill councils formed; members nominated; statehood talks)
 
 </div>
 
@@ -10,13 +10,9 @@ In the news 26–30 Dec 2026 (Ladakh hill councils formed; members nominated; st
 
 **The news in one line:** Ladakh's hill councils are being formed, with the Lieutenant-Governor nominating members, while Ladakhi groups keep asking for statehood and Sixth Schedule status.
 
-**Why UPSC cares:** The two Schedules were asked in **2015, 2019, 2022, 2025 and 2026**. The usual trap is a correct fact placed under the wrong Schedule.
-
 </div>
 
-## 1. What UPSC would actually test
-
-*The council numbers are from the paper. The rest is standard background.*
+## 1. Facts to remember
 
 | Point | Fifth Schedule | Sixth Schedule |
 |---|---|---|
@@ -32,7 +28,7 @@ In the news 26–30 Dec 2026 (Ladakh hill councils formed; members nominated; st
 - **Ladakh:** a Union Territory **without a legislature** since October 31, 2019. Its **Autonomous Hill Development Councils** come from a **1997 law**, not from the Sixth Schedule. There are now eight councils with 100 elected seats; the Lieutenant-Governor has nominated 21 members; each is headed by a **Chief Executive Councillor**.
 - The President can make regulations for Union Territories without a legislature (**Article 240**).
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -46,7 +42,7 @@ In the news 26–30 Dec 2026 (Ladakh hill councils formed; members nominated; st
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -61,7 +57,7 @@ In the news 26–30 Dec 2026 (Ladakh hill councils formed; members nominated; st
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>asymmetric federalism</span><span>tribal self-rule</span><span>land and identity safeguards</span><span>democratic deficit in a Union Territory</span><span>nominated versus elected members</span><span>border security</span></div>
 

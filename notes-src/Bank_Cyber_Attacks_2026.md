@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank of India and CSB Bank breaches) · Organised by the agencies, laws and terms Prelims asks
+In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank of India and CSB Bank breaches)
 
 </div>
 
@@ -10,11 +10,9 @@ In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank o
 
 **The news in one line:** Attackers got into Bank of Maharashtra's online portal, beat its maker-checker and OTP controls, and sent ₹92.54 crore to accounts in 57 banks through 1,113 transactions. Within days Bank of India and CSB Bank also reported breaches.
 
-**Why UPSC cares:** cyber questions came in 2017, 2018 and 2020, right after big attacks. They asked who must report, what the malware names mean and what cyber insurance covers.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 | Body | Under | Job |
 |---|---|---|
@@ -30,7 +28,7 @@ In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank o
 - **Customer protection:** under the RBI's 2017 rules a customer has **zero liability** for a third-party breach reported within three working days.
 - **Terms to know:** phishing (fake messages), ransomware (locks data for money), DDoS (floods a server), zero-day (a flaw not yet patched), demilitarised zone (a buffer network between the internet and internal systems).
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -44,7 +42,7 @@ In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank o
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -59,7 +57,7 @@ In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank o
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>Sec 70A and 70B</span><span>critical information infrastructure</span><span>maker-checker</span><span>six-hour reporting</span><span>zero liability</span><span>mule accounts</span><span>director accountability</span><span>agentic AI threats</span></div>
 

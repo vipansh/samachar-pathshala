@@ -1,0 +1,584 @@
+{
+"SAF": {
+"f": "Sustainable aviation fuel",
+"t": "Jet fuel made from non-fossil feedstock: used cooking oil, animal fats, farm and forestry residues, municipal waste, ethanol, or green hydrogen combined with captured carbon.\nIt is a 'drop-in' fuel: it is blended with ordinary jet fuel and burnt in existing engines.\nIt lowers life-cycle carbon dioxide because the carbon came from plants or waste, not from underground."
+},
+"CORSIA": {
+"f": "Carbon Offsetting and Reduction Scheme for International Aviation",
+"t": "A scheme of ICAO, adopted in 2016.\nAirlines must offset the growth in carbon dioxide from international flights above a baseline (85% of 2019 emissions), by buying approved carbon credits or by using eligible fuels such as SAF.\n- Pilot phase (2021-23) and first phase (2024-26): voluntary.\n- Second phase (2027-35): mandatory for most countries. India takes part from 2027.\n- Domestic flights are not covered."
+},
+"ICAO": {
+"f": "International Civil Aviation Organization",
+"t": "A specialised agency of the United Nations for civil aviation, created by the Chicago Convention of 1944. Headquarters: Montreal, Canada. 193 member states.\nIt sets world standards for air safety, navigation and aviation emissions.\nDo not confuse it with IATA, which is a trade association of airlines."
+},
+"ATF": {
+"f": "Aviation turbine fuel",
+"t": "Kerosene-based fuel used by jet aircraft."
+},
+"DGCA": {
+"f": "Directorate General of Civil Aviation",
+"t": "India's aviation safety regulator, under the Ministry of Civil Aviation. It licenses pilots, aircraft and airlines."
+},
+"WHO": {
+"f": "World Health Organization",
+"t": "The United Nations' specialised agency for health. Founded in 1948; headquarters in Geneva.\nIts guidelines, such as the air quality guidelines, are recommendations. They are not legally binding on any country."
+},
+"PM2.5": {
+"f": "Fine particulate matter",
+"t": "Particulate matter is dust and droplets in the air, named by size.\n- **PM2.5**: 2.5 micrometres or smaller; reaches deep into the lungs and the blood.\n- **PM10**: 10 micrometres or smaller.\n- WHO guideline (2021), micrograms per cubic metre: PM2.5 is 5 a year and 15 over 24 hours; PM10 is 15 a year and 45 over 24 hours.\n- India's standard (2009): PM2.5 is 40 a year and 60 over 24 hours; PM10 is 60 a year and 100 over 24 hours."
+},
+"PM10": {
+"f": "Coarse particulate matter",
+"t": "Particulate matter is dust and droplets in the air, named by size.\n- **PM2.5**: 2.5 micrometres or smaller; reaches deep into the lungs and the blood.\n- **PM10**: 10 micrometres or smaller.\n- WHO guideline (2021), micrograms per cubic metre: PM2.5 is 5 a year and 15 over 24 hours; PM10 is 15 a year and 45 over 24 hours.\n- India's standard (2009): PM2.5 is 40 a year and 60 over 24 hours; PM10 is 60 a year and 100 over 24 hours."
+},
+"CAQM": {
+"f": "Commission for Air Quality Management in the National Capital Region and Adjoining Areas",
+"t": "A statutory body under a 2021 Act of Parliament.\nIt covers Delhi and the adjoining areas of Haryana, Punjab, Rajasthan and Uttar Pradesh. Its directions override those of the State pollution boards.\nIt runs the Graded Response Action Plan."
+},
+"GRAP": {
+"f": "Graded Response Action Plan",
+"t": "Emergency curbs for Delhi and nearby areas that switch on in four stages as the Air Quality Index worsens.\n- Stage I: Poor (201-300)\n- Stage II: Very Poor (301-400)\n- Stage III: Severe (401-450)\n- Stage IV: Severe+ (above 450)\nThe CAQM orders each stage.",
+"a": [
+"Graded Response Action Plan"
+]
+},
+"AQI": {
+"f": "National Air Quality Index",
+"t": "Launched in 2014. One number built from eight pollutants: PM10, PM2.5, nitrogen dioxide, sulphur dioxide, carbon monoxide, ozone, ammonia and lead.\nSix bands: Good, Satisfactory, Moderate, Poor, Very Poor, Severe.",
+"a": [
+"Air Quality Index",
+"air quality index"
+]
+},
+"El Niño": {
+"f": "The warm phase of the El Niño-Southern Oscillation",
+"t": "An unusual warming of the central and eastern equatorial Pacific Ocean.\nThe trade winds weaken, warm water spreads east, and rain shifts away from Indonesia and Australia.\nIt usually weakens India's southwest monsoon. La Niña is the opposite, cool phase and usually helps the monsoon.",
+"n": "El_Nino_Drought_2026.html",
+"a": [
+"El Nino"
+]
+},
+"Boundary layer height": {
+"f": "Also called the mixing height",
+"t": "The height of the lowest layer of air, in which smoke and dust mix upward.\nOn a warm afternoon it can be over a kilometre. On a cold, calm winter night it can fall to a few hundred metres, often under a temperature inversion (a warm layer sitting above cold air like a lid).\nThe lower it is, the more concentrated the pollution near the ground.",
+"a": [
+"boundary layer height",
+"boundary layer"
+]
+},
+"MMDR Act": {
+"f": "Mines and Minerals (Development and Regulation) Act, 1957",
+"t": "The central law on mining.\n- The Centre notifies which minerals are 'minor minerals' (sand, gravel, building stone, ordinary clay and others).\n- States make the rules for granting minor minerals (Section 15) and for stopping illegal mining, transport and storage (Section 23C).\n- 2015 amendment: leases only by auction; District Mineral Foundations.\n- 2023 amendment: the Centre auctions critical minerals.",
+"a": [
+"Mines and Minerals (Development and Regulation) Act"
+]
+},
+"Indian Bureau of Mines": {
+"f": "",
+"t": "A body under the Ministry of Mines, set up in 1948, with headquarters at Nagpur. It promotes scientific mining and conservation of minerals other than coal, petroleum and atomic minerals, and collects mining statistics."
+},
+"NITI Aayog": {
+"f": "National Institution for Transforming India",
+"t": "The government's policy think tank. It replaced the Planning Commission on January 1, 2015, by a Cabinet resolution.\nThe Prime Minister chairs it. It is neither a constitutional nor a statutory body, and it does not allocate funds."
+},
+"Multidimensional Poverty Index": {
+"f": "",
+"t": "Measures poverty by what people lack, not by income.\n- Global index: by the UNDP and the Oxford Poverty and Human Development Initiative; 10 indicators in health, education and living standards.\n- A person is poor if deprived in at least one-third of the weighted indicators.\n- India's national index: by NITI Aayog; 12 indicators (the global 10 plus maternal health and bank account).\n- Both use the Alkire-Foster method.",
+"a": [
+"multidimensional poverty",
+"MPI"
+]
+},
+"PPP": {
+"f": "Purchasing power parity",
+"t": "An exchange rate that equalises what money can buy in two countries. One PPP dollar buys in India what a dollar buys in the US.\nThe World Bank's poverty lines ($3, $4.20 and $8.30 a day) are in 2021 PPP dollars.",
+"a": [
+"purchasing power parity"
+]
+},
+"HCES": {
+"f": "Household Consumption Expenditure Survey",
+"t": "A survey by the National Statistics Office of what households spend. The 2022-23 and 2023-24 rounds came after an 11-year gap.\nPoverty estimates and the weights of the Consumer Price Index are built from it.",
+"a": [
+"Household Consumption Expenditure Survey"
+]
+},
+"MMRP": {
+"f": "Modified Mixed Reference Period",
+"t": "The recall method of the consumption survey: 7 days for perishable food items; 365 days for clothing, footwear, education, hospital care and durable goods; 30 days for everything else.\nShorter recall for food captures more spending, so measured poverty comes out lower than under older methods.",
+"a": [
+"Modified Mixed Reference Period"
+]
+},
+"CASA": {
+"f": "Current account and savings account deposits",
+"t": "Deposits that can be withdrawn at any time. Banks pay little or no interest on them, so they are the cheapest source of funds. A high CASA share means a bank lends at a better margin."
+},
+"Certificate of deposit": {
+"f": "",
+"t": "A short-term, tradable money-market instrument that a bank issues to raise funds, usually for 7 days to one year, in multiples of ₹5 lakh.\nA commercial paper is the similar instrument issued by companies.",
+"a": [
+"certificate of deposit",
+"certificates of deposit"
+]
+},
+"Credit-deposit ratio": {
+"f": "",
+"t": "Loans given by banks for every ₹100 of deposits. A high ratio (above about 80) means banks are lending almost all they can and must find other funds.",
+"a": [
+"credit-deposit ratio",
+"C-D ratio"
+]
+},
+"RBI": {
+"f": "Reserve Bank of India",
+"t": "India's central bank, set up in 1935 under the RBI Act, 1934, and nationalised in 1949. Headquarters: Mumbai.\nIt issues currency, sets interest rates through the Monetary Policy Committee, regulates banks and manages the government's debt."
+},
+"GI": {
+"f": "Geographical Indication",
+"t": "A name or sign on goods that come from a particular place and owe their quality or reputation to it (Darjeeling Tea, Kancheepuram Silk).\n- Law: the Geographical Indications of Goods (Registration and Protection) Act, 1999, in force since 2003.\n- Registered for 10 years; renewable.\n- GI Registry: Chennai.\n- It is a community right: it cannot be sold, licensed or mortgaged.\n- First registered GI: Darjeeling Tea.",
+"a": [
+"Geographical Indication",
+"Geographical Indications",
+"GIs"
+]
+},
+"TRIPS": {
+"f": "Agreement on Trade-Related Aspects of Intellectual Property Rights",
+"t": "A WTO agreement in force since 1995. It sets minimum standards for patents, copyright, trademarks, designs and geographical indications that every WTO member must meet.\nArticles 22 to 24 cover GIs; Article 23 gives a higher level of protection to wines and spirits."
+},
+"WTO": {
+"f": "World Trade Organization",
+"t": "Set up in 1995 by the Marrakesh Agreement as the successor to GATT. Headquarters: Geneva. 166 members.\nIts core rules: most-favoured-nation treatment (no discrimination between members) and national treatment (no discrimination against imports)."
+},
+"DPIIT": {
+"f": "Department for Promotion of Industry and Internal Trade",
+"t": "A department of the Ministry of Commerce and Industry. It handles intellectual property, foreign direct investment policy, Startup India and the logistics sector."
+},
+"ICCPR": {
+"f": "International Covenant on Civil and Political Rights",
+"t": "A United Nations treaty adopted in 1966, in force since 1976. India joined in 1979.\nIt protects life, liberty, fair trial, speech, religion and the vote. Article 12(4): no one shall be arbitrarily deprived of the right to enter his own country.\nThe Human Rights Committee monitors it. With the Universal Declaration and the covenant on economic, social and cultural rights, it forms the International Bill of Human Rights."
+},
+"DRDO": {
+"f": "Defence Research and Development Organisation",
+"t": "The research wing of the Ministry of Defence, formed in 1958. It designs missiles, radars, aircraft and other weapon systems."
+},
+"Chief of Defence Staff": {
+"f": "",
+"t": "A four-star post created in December 2019.\n- Heads the Department of Military Affairs in the Defence Ministry.\n- Permanent Chairman of the Chiefs of Staff Committee.\n- Principal military adviser to the Defence Minister on matters of all three services.\n- Does not command the three service chiefs.\nFirst holder: General Bipin Rawat.",
+"a": [
+"CDS"
+]
+},
+"Department of Military Affairs": {
+"f": "",
+"t": "A department of the Ministry of Defence, created in 2019 and headed by the Chief of Defence Staff. It deals with the three services and promotes joint planning, training and logistics.",
+"a": [
+"DMA"
+]
+},
+"Joint Logistics Nodes": {
+"f": "",
+"t": "Shared supply bases where the Army, Navy and Air Force draw stores, fuel, ammunition and repairs from one place. The first three, at Mumbai, Guwahati and Port Blair, were set up in 2021.",
+"a": [
+"Joint Logistics Node"
+]
+},
+"Pinaka": {
+"f": "",
+"t": "A multi-barrel rocket launcher system developed by the DRDO. One launcher fires 12 rockets in under a minute.\nEarly rockets reach about 40 km; the guided version, with a navigation and control kit, about 75 km; a long-range guided rocket is under trial.\nFirst used in the Kargil conflict of 1999. Named after the bow of Shiva."
+},
+"GST": {
+"f": "Goods and Services Tax",
+"t": "A tax on the supply of goods and services, collected where they are consumed. Brought in on July 1, 2017, by the 101st Constitutional Amendment.\nThe Centre levies CGST, the States SGST, and the Centre levies IGST on inter-State supply and imports."
+},
+"GST Council": {
+"f": "",
+"t": "A constitutional body under Article 279A. The Union Finance Minister chairs it; State finance ministers are members.\nThe Centre has one-third of the votes and all the States together two-thirds. A decision needs three-fourths of the weighted votes."
+},
+"WADA": {
+"f": "World Anti-Doping Agency",
+"t": "Set up in 1999; headquarters in Montreal. It writes the World Anti-Doping Code and the list of banned substances.\nIndia's National Anti-Doping Agency became statutory under the National Anti-Doping Act, 2022.",
+"a": [
+"World Anti-Doping Agency"
+]
+},
+"Virtual digital assets": {
+"f": "",
+"t": "The Income Tax law's name (since 2022) for cryptocurrencies, non-fungible tokens and similar tokens.\nGains are taxed at a flat 30%, losses cannot be set off, and 1% tax is deducted at source on each transfer.\nThey are not legal tender. India has no separate law regulating them.",
+"a": [
+"virtual digital assets",
+"VDAs",
+"VDA"
+]
+},
+"SEBI": {
+"f": "Securities and Exchange Board of India",
+"t": "The regulator of the securities market. Set up in 1988; statutory since the SEBI Act, 1992. Headquarters: Mumbai."
+},
+"FPI": {
+"f": "Foreign portfolio investor",
+"t": "A foreign investor who buys shares or bonds without seeking control. One FPI may hold less than 10% of a company; at 10% or more the holding is treated as foreign direct investment.",
+"a": [
+"FPIs"
+]
+},
+"CERT-In": {
+"f": "Indian Computer Emergency Response Team",
+"t": "The national agency for cyber security incidents, under Section 70B of the Information Technology Act, in the Ministry of Electronics and Information Technology. Incidents must be reported to it within six hours."
+},
+"NDRF": {
+"f": "National Disaster Response Fund",
+"t": "The Centre's fund for disasters of a severe nature, under the Disaster Management Act, 2005. A High-Level Committee chaired by the Home Minister approves releases.\nThe same letters also stand for the National Disaster Response Force, the rescue force."
+},
+"SDRF": {
+"f": "State Disaster Response Fund",
+"t": "Each State's main fund for disaster relief, under the Disaster Management Act, 2005. The Centre pays 75% of it (90% for north-eastern and Himalayan States)."
+},
+"NIA": {
+"f": "National Investigation Agency",
+"t": "The central counter-terrorism investigation agency, set up by the NIA Act, 2008. It can take up listed offences anywhere in India without a State's consent."
+},
+"NGT": {
+"f": "National Green Tribunal",
+"t": "A statutory tribunal under the National Green Tribunal Act, 2010, for civil cases on the environment. Principal bench: New Delhi.\nIt is not bound by the Civil Procedure Code and follows the principles of natural justice.",
+"a": [
+"National Green Tribunal"
+]
+},
+"DGMS": {
+"f": "Directorate General of Mines Safety",
+"t": "The mine-safety regulator. It works under the Ministry of Labour and Employment (not the Mines or Coal Ministry), from Dhanbad, and enforces the Mines Act, 1952.",
+"n": "Chinakuri_Mine_Disaster_2026.html",
+"a": [
+"Directorate General of Mines Safety"
+]
+},
+"PESA": {
+"f": "Panchayats (Extension to the Scheduled Areas) Act, 1996",
+"t": "Extends panchayati raj to Fifth Schedule areas and gives the Gram Sabha a say over land acquisition, minor minerals, minor forest produce and local plans.",
+"n": "Chhattisgarh_Tribal_Rights_2026.html"
+},
+"Forest Rights Act": {
+"f": "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+"t": "Recognises the rights of forest-dwelling tribes and others who have lived in forests for three generations: individual land up to 4 hectares, community rights and community forest resources. The Gram Sabha starts the process. Nodal ministry: Tribal Affairs.",
+"n": "Chhattisgarh_Tribal_Rights_2026.html"
+},
+"BNSS": {
+"f": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+"t": "The criminal procedure law that replaced the Code of Criminal Procedure, 1973, from July 1, 2024.",
+"n": "Police_Custody_Deaths_2026.html"
+},
+"NHRC": {
+"f": "National Human Rights Commission",
+"t": "A statutory body under the Protection of Human Rights Act, 1993. Its chairperson is a former Chief Justice of India or a former Supreme Court judge. Its recommendations are not binding.",
+"n": "Police_Custody_Deaths_2026.html",
+"a": [
+"National Human Rights Commission"
+]
+},
+"CAG": {
+"f": "Comptroller and Auditor General of India",
+"t": "A constitutional authority under Article 148. Audits the accounts of the Union and the States; the reports go to Parliament and the legislatures and are examined by the Public Accounts Committee."
+},
+"ECI": {
+"f": "Election Commission of India",
+"t": "A constitutional body under Article 324 that conducts elections to Parliament, State legislatures and the offices of President and Vice-President.",
+"n": "SIR_Electoral_Rolls_2026.html",
+"a": [
+"Election Commission of India"
+]
+},
+"SIR": {
+"f": "Special intensive revision of electoral rolls",
+"t": "A fresh, house-to-house preparation of the voter list, ordered by the Election Commission under Section 21 of the Representation of the People Act, 1950.",
+"n": "SIR_Electoral_Rolls_2026.html",
+"a": [
+"special intensive revision"
+]
+},
+"OCI": {
+"f": "Overseas Citizen of India",
+"t": "A status under the Citizenship Act for foreign citizens of Indian origin. It gives a lifelong visa and parity with non-resident Indians in many fields, but no vote, no public office and no right to buy farm land. It is not dual citizenship."
+},
+"Assam Rifles": {
+"f": "",
+"t": "India's oldest paramilitary force (1835). It guards the India-Myanmar border and fights insurgency in the Northeast.\nDual control: the Home Ministry administers it; the Army has operational control."
+},
+"Suspension of Operations": {
+"f": "",
+"t": "A 2008 agreement between the Centre, the Manipur government and Kuki armed groups: the groups stay in designated camps and the forces do not launch operations against them.",
+"a": [
+"SoO"
+]
+},
+"Zero Hour": {
+"f": "",
+"t": "The time right after Question Hour when members raise urgent matters without prior notice. It is an Indian innovation (since 1962) and is not mentioned in the rules of procedure."
+},
+"Rule 193": {
+"f": "Short-duration discussion in the Lok Sabha",
+"t": "A discussion on a matter of urgent public importance with no formal motion and no voting. The Minister replies at the end."
+},
+"Rule 353": {
+"f": "Lok Sabha rule on allegations",
+"t": "A member may not make a defamatory or incriminating allegation against any person unless the member has given prior notice to the Speaker and to the Minister concerned."
+},
+"Standing Committee": {
+"f": "Departmentally related Standing Committees of Parliament",
+"t": "24 committees, each shadowing a group of ministries. Each has 31 members: 21 from the Lok Sabha and 10 from the Rajya Sabha. Ministers cannot be members.\nThey examine Bills, demands for grants and annual reports. Their recommendations are advisory.",
+"a": [
+"Standing Committees"
+]
+},
+"Delimitation Commission": {
+"f": "",
+"t": "A body set up by a law of Parliament after a census to redraw constituencies. It is headed by a retired Supreme Court judge; its orders have the force of law and cannot be challenged in court.\nCommissions were set up in 1952, 1963, 1973 and 2002.",
+"n": "Delimitation_and_Womens_Reservation_2026.html"
+},
+"Fifth Schedule": {
+"f": "",
+"t": "The part of the Constitution on Scheduled Areas in 10 States (Article 244(1)). The President declares such areas. Each State has a Tribes Advisory Council, and the Governor can bar or change laws and regulate transfer of tribal land.",
+"n": "Fifth_Sixth_Schedule_Ladakh_2026.html"
+},
+"Sixth Schedule": {
+"f": "",
+"t": "The part of the Constitution on the tribal areas of Assam, Meghalaya, Tripura and Mizoram (Article 244(2)). Autonomous District Councils there make laws on land, forests, customs and village courts.",
+"n": "Fifth_Sixth_Schedule_Ladakh_2026.html"
+},
+"State List": {
+"f": "List II of the Seventh Schedule",
+"t": "Subjects on which State legislatures make laws: public order, police, prisons, public health, agriculture, land, and others."
+},
+"Union List": {
+"f": "List I of the Seventh Schedule",
+"t": "Subjects on which only Parliament makes laws: defence, foreign affairs, atomic energy, railways, banking, major minerals regulation, and others."
+},
+"Concurrent List": {
+"f": "List III of the Seventh Schedule",
+"t": "Subjects on which both Parliament and the States make laws: criminal law, forests, education, labour, electricity. If the two conflict, the central law generally prevails."
+},
+"Money Bill": {
+"f": "",
+"t": "A Bill that deals only with taxes, government borrowing or spending from the Consolidated Fund (Article 110). It starts only in the Lok Sabha; the Rajya Sabha can only suggest changes within 14 days. The Speaker's certificate is final.",
+"a": [
+"Money Bills"
+]
+},
+"Strait of Hormuz": {
+"f": "",
+"t": "The narrow sea passage between the Persian Gulf and the Gulf of Oman. Iran lies to its north; Oman's Musandam peninsula and the UAE to its south. About a fifth of the world's oil passes through it."
+},
+"Strait of Florida": {
+"f": "",
+"t": "The sea passage between Florida (US) and Cuba, joining the Gulf of Mexico to the Atlantic Ocean. Cuba is about 150 km from Key West."
+},
+"Guantanamo Bay": {
+"f": "",
+"t": "A bay in south-eastern Cuba where the United States has held a naval base on lease since 1903."
+},
+"Majuli": {
+"f": "",
+"t": "A river island in the Brahmaputra in Assam, the largest river island in the world, and India's first island district (2016). It is the centre of Assam's Vaishnavite sattras."
+},
+"Mahanadi": {
+"f": "",
+"t": "A river of about 850 km. It rises near Sihawa in Chhattisgarh and flows through Odisha into the Bay of Bengal. The Hirakud dam is on it near Sambalpur.\nTributaries: Seonath, Hasdeo, Mand and Ib on the left bank; Ong, Tel and Jonk on the right."
+},
+"UN Security Council": {
+"f": "",
+"t": "The United Nations body responsible for peace and security. 15 members: five permanent with a veto (China, France, Russia, the UK, the US) and ten elected for two years.",
+"a": [
+"Security Council",
+"UNSC"
+]
+},
+"BRICS": {
+"f": "",
+"t": "A grouping begun by Brazil, Russia, India and China; South Africa joined in 2010. It expanded in 2024 (Egypt, Ethiopia, Iran, the UAE) and 2025 (Indonesia). Its bank is the New Development Bank, in Shanghai."
+},
+"MGNREGA": {
+"f": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+"t": "Guaranteed 100 days of unskilled work a year to every rural household. It has been replaced by the VB-G RAM G Act.",
+"n": "VB_G_RAM_G_2026.html"
+},
+"VB-G RAM G": {
+"f": "Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
+"t": "The rural job guarantee law that replaced MGNREGA: 125 days of work per household, with wage costs shared 60:40 between the Centre and most States.",
+"n": "VB_G_RAM_G_2026.html"
+},
+"Nelson Mandela Rules": {
+"f": "UN Standard Minimum Rules for the Treatment of Prisoners",
+"t": "Adopted by the UN General Assembly in 2015 as a revision of the 1955 rules. They cover dignity, health care, limits on solitary confinement and contact with family."
+},
+"Alkire-Foster": {
+"f": "",
+"t": "The counting method behind the multidimensional poverty indices. It first identifies who is poor (deprived in a set share of indicators), then multiplies the share of poor people by the average intensity of their deprivation."
+},
+"World Bank": {
+"f": "",
+"t": "A group of five institutions born at Bretton Woods in 1944, with headquarters in Washington. The IBRD lends to middle-income countries and the IDA to the poorest. It publishes the international poverty lines."
+},
+"UNDP": {
+"f": "United Nations Development Programme",
+"t": "The UN's development agency (1965). It publishes the Human Development Report and, with Oxford's OPHI, the global Multidimensional Poverty Index."
+},
+"Ramsar": {
+"f": "Ramsar Convention on Wetlands, 1971",
+"t": "A treaty signed at Ramsar, Iran, for the conservation and wise use of wetlands. Countries list 'Wetlands of International Importance' under it.",
+"a": [
+"Ramsar sites",
+"Ramsar site"
+]
+},
+"IUCN": {
+"f": "International Union for Conservation of Nature",
+"t": "Founded in 1948; based at Gland, Switzerland. It publishes the Red List of Threatened Species."
+},
+"UNESCO": {
+"f": "United Nations Educational, Scientific and Cultural Organization",
+"t": "A UN specialised agency (1945), based in Paris. It keeps the World Heritage List, the list of intangible cultural heritage, biosphere reserves and global geoparks."
+},
+"PM E-DRIVE": {
+"f": "PM Electric Drive Revolution in Innovative Vehicle Enhancement",
+"t": "The scheme that replaced FAME-II in October 2024, with an outlay of ₹10,900 crore, run by the Ministry of Heavy Industries. It subsidises electric two- and three-wheelers, buses, trucks and ambulances, and public charging stations."
+},
+"FDI": {
+"f": "Foreign direct investment",
+"t": "Investment by a foreign entity that takes a lasting stake in a business: 10% or more of a listed company, or any stake in an unlisted one."
+},
+"Consumer Price Index": {
+"f": "",
+"t": "The measure of retail inflation, compiled by the National Statistics Office. The RBI's target is 4% inflation on this index, within a band of 2 to 6%.",
+"a": [
+"CPI"
+]
+},
+"Article 14": {
+"f": "Constitution of India",
+"t": "Equality before the law and equal protection of the laws, for every person, citizen or not. It forbids arbitrary State action but allows reasonable classification."
+},
+"Article 16": {
+"f": "Constitution of India",
+"t": "Equality of opportunity in public employment.\n- 16(4): reservation for backward classes that are not adequately represented in the services.\n- 16(4A): reservation in promotion for Scheduled Castes and Tribes.\n- 16(6): up to 10% for economically weaker sections (103rd Amendment)."
+},
+"Article 19": {
+"f": "Constitution of India",
+"t": "Six freedoms for citizens: speech and expression, peaceful assembly, association, movement, residence, and any profession or trade. Each can be limited by reasonable restrictions on listed grounds."
+},
+"Article 21": {
+"f": "Constitution of India",
+"t": "No person shall be deprived of life or personal liberty except according to procedure established by law.\nThe courts have read into it the rights to privacy (Puttaswamy, 2017), dignity, livelihood, health, a clean environment and a speedy trial. It applies to non-citizens too."
+},
+"Article 22": {
+"f": "Constitution of India",
+"t": "Safeguards on arrest: to be told the grounds, to consult a lawyer, and to be produced before a magistrate within 24 hours.\nThese do not apply to preventive detention, which needs an Advisory Board's approval beyond three months."
+},
+"Article 25": {
+"f": "Constitution of India",
+"t": "Freedom of conscience and the right freely to profess, practise and propagate religion, subject to public order, morality and health."
+},
+"Article 41": {
+"f": "Constitution of India",
+"t": "A Directive Principle: the State shall, within its economic capacity, secure the right to work, to education and to public assistance in unemployment, old age and sickness. It is not enforceable in court."
+},
+"Article 44": {
+"f": "Constitution of India",
+"t": "A Directive Principle: the State shall endeavour to secure a uniform civil code for citizens."
+},
+"Article 82": {
+"f": "Constitution of India",
+"t": "After each census, the seats of the Lok Sabha among the States and the constituencies within each State are readjusted by an authority that Parliament sets by law (the Delimitation Commission).",
+"n": "Delimitation_and_Womens_Reservation_2026.html"
+},
+"Article 105": {
+"f": "Constitution of India",
+"t": "Powers and privileges of Parliament and its members.\n- Freedom of speech in Parliament, subject to the Constitution and the rules of the House.\n- No member can be taken to court for anything said or any vote given in Parliament or its committees.\n- Other privileges are to be defined by law; Parliament has not yet codified them."
+},
+"Article 121": {
+"f": "Constitution of India",
+"t": "Parliament cannot discuss the conduct of a Supreme Court or High Court judge in the discharge of duties, except on a motion for the judge's removal."
+},
+"Article 122": {
+"f": "Constitution of India",
+"t": "Courts cannot question the validity of proceedings in Parliament on the ground of irregularity of procedure."
+},
+"Article 148": {
+"f": "Constitution of India",
+"t": "Creates the office of the Comptroller and Auditor General of India, appointed by the President and removable only like a Supreme Court judge."
+},
+"Article 170": {
+"f": "Constitution of India",
+"t": "Composition of State Legislative Assemblies: between 60 and 500 members, with constituencies readjusted after each census.",
+"n": "Delimitation_and_Womens_Reservation_2026.html"
+},
+"Article 194": {
+"f": "Constitution of India",
+"t": "Powers and privileges of State legislatures and their members; the State-level twin of Article 105."
+},
+"Article 226": {
+"f": "Constitution of India",
+"t": "High Courts can issue writs to enforce fundamental rights and 'for any other purpose'. This is wider than the Supreme Court's power under Article 32, which is for fundamental rights only."
+},
+"Article 240": {
+"f": "Constitution of India",
+"t": "The President can make regulations for certain Union Territories without a working legislature: Andaman and Nicobar, Lakshadweep, Dadra and Nagar Haveli and Daman and Diu, Puducherry (when its Assembly is dissolved or suspended) and Ladakh. Such a regulation has the force of an Act of Parliament."
+},
+"Article 244": {
+"f": "Constitution of India",
+"t": "Administration of Scheduled Areas and Tribal Areas.\n- 244(1): the Fifth Schedule applies to Scheduled Areas in States other than Assam, Meghalaya, Tripura and Mizoram.\n- 244(2): the Sixth Schedule applies to the tribal areas of those four States.",
+"n": "Fifth_Sixth_Schedule_Ladakh_2026.html"
+},
+"Article 262": {
+"f": "Constitution of India",
+"t": "Parliament may by law provide for deciding disputes over inter-State rivers, and may bar the Supreme Court and every other court from hearing them.\nThe law is the Inter-State River Water Disputes Act, 1956: the Centre sets up a tribunal when a State asks."
+},
+"Article 279A": {
+"f": "Constitution of India",
+"t": "Creates the GST Council, chaired by the Union Finance Minister, to recommend rates, exemptions and model laws."
+},
+"Article 315": {
+"f": "Constitution of India",
+"t": "A Public Service Commission for the Union and one for each State. They are constitutional bodies."
+},
+"Article 324": {
+"f": "Constitution of India",
+"t": "Superintendence, direction and control of elections vest in the Election Commission of India."
+},
+"Article 330": {
+"f": "Constitution of India",
+"t": "Seats are reserved for Scheduled Castes and Scheduled Tribes in the Lok Sabha, as nearly as possible in proportion to their share of each State's population. At present 84 seats are for Scheduled Castes and 47 for Scheduled Tribes."
+},
+"Article 332": {
+"f": "Constitution of India",
+"t": "Seats are reserved for Scheduled Castes and Scheduled Tribes in State Legislative Assemblies, in proportion to their population in the State."
+},
+"Article 334": {
+"f": "Constitution of India",
+"t": "Sets an end date for reserved seats in the Lok Sabha and Assemblies. It has been extended every ten years; the 104th Amendment extended it to January 25, 2030, and ended the nomination of Anglo-Indian members."
+},
+"Article 338B": {
+"f": "Constitution of India",
+"t": "Creates the National Commission for Backward Classes as a constitutional body (102nd Amendment, 2018)."
+},
+"Article 341": {
+"f": "Constitution of India",
+"t": "The President, after consulting the Governor, notifies which castes are Scheduled Castes in a State or Union Territory. After that first notification, only Parliament by law can add to or remove from the list."
+},
+"Article 342": {
+"f": "Constitution of India",
+"t": "The President, after consulting the Governor, notifies which tribes are Scheduled Tribes in a State or Union Territory. After that first notification, only Parliament by law can add to or remove from the list."
+},
+"Article 355": {
+"f": "Constitution of India",
+"t": "The Union's duty to protect every State against external aggression and internal disturbance, and to see that its government runs according to the Constitution."
+},
+"Article 356": {
+"f": "Constitution of India",
+"t": "President's Rule: if a State's government cannot be carried on according to the Constitution, the President can take over its functions. Parliament must approve within two months; the maximum is three years."
+},
+"Article 368": {
+"f": "Constitution of India",
+"t": "The procedure to amend the Constitution: a special majority of each House, and for federal provisions also ratification by half the States."
+}
+}

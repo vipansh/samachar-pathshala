@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 18–22 Dec 2026 (L-G's nominations of Dec 15; majority mark 45 to 48; NC, Congress, PDP in court; editorial "if foul is fair") · Organised by what Prelims asks about nominations, Union Territories and J&K
+In the news 18–22 Dec 2026 (L-G's nominations of Dec 15; majority mark 45 to 48; NC, Congress, PDP in court; editorial "if foul is fair")
 
 </div>
 
@@ -10,11 +10,9 @@ In the news 18–22 Dec 2026 (L-G's nominations of Dec 15; majority mark 45 to 4
 
 **The news in one line:** L-G Manoj Sinha nominated five members to the 90-seat J&K Assembly (two women, two Kashmiri migrants including a woman, one person displaced from Pakistan-controlled J&K in 1947) under Sections 15, 15A and 15B of the J&K Reorganisation Act, 2019 (amended 2023), without consulting the elected Chief Minister. The House becomes 95; the majority mark moves from 45 to 48.
 
-**Why UPSC cares:** nomination questions recur (nominated members in the presidential electoral college, 2023; Legislative Council nominations, 2015; NEC nominees, 2024; Anglo-Indian seats), and UT-with-legislature questions (Puducherry, Delhi) are a Polity staple. The J&K angle adds the 2019 Act and 2022 delimitation.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **Nominations across the Constitution:** **12 Rajya Sabha** members by the President (Art. 80(3): literature, science, art, social service; they vote on everything except the presidential election); **Anglo-Indian** seats in the Lok Sabha (Art. 331) and Assemblies (Art. 333) ended by the **104th Amendment (2020)**; Legislative Councils: one-sixth nominated by the Governor (Art. 171; PYQ 2015 on Council size and chair); **Puducherry**: up to 3 members nominated by the Centre under the Government of Union Territories Act, 1963 (SC upheld in K. Lakshminarayanan, 2018: they vote, including on confidence); **Delhi**: no nominated MLAs.
 - **J&K's legal frame:** **J&K Reorganisation Act, 2019** (5 Aug 2019; Art. 370 made inoperative by presidential order under 370(1) and 370(3); upheld by the SC in Dec 2023, which directed statehood "at the earliest" and elections by Sept 2024). Assembly of **90** elected seats after the **Delimitation Commission 2022** (Justice Ranjana Desai; Jammu 43, Kashmir 47; 9 ST and 7 SC seats reserved for the first time), plus 24 seats kept vacant for PoK; nominated seats: Sec 15 (two women if under-represented), Sec 15A (two Kashmiri migrants, one a woman), Sec 15B (one displaced from PoK). The 2023 amendment added 15A and 15B. **Ladakh** is a UT without a legislature.
@@ -22,7 +20,7 @@ In the news 18–22 Dec 2026 (L-G's nominations of Dec 15; majority mark 45 to 4
 - **Displaced persons and refugees:** about 31,619 families came from PoK in 1947 (26,319 settled in J&K); under India's position that the whole princely State acceded (Instrument of Accession, 26 Oct 1947) they are citizens, not refugees under the **1951 Refugee Convention/1967 Protocol**, which India has not signed. Kashmiri Pandit migrants left the Valley around 1990 (about 44,000 registered families).
 - **House arithmetic (for the Mains example):** NC 41, Congress 5, CPI(M) 1, independents 5; BJP 29; with 95 members the majority is 48.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -36,7 +34,7 @@ In the news 18–22 Dec 2026 (L-G's nominations of Dec 15; majority mark 45 to 4
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -54,7 +52,7 @@ In the news 18–22 Dec 2026 (L-G's nominations of Dec 15; majority mark 45 to 4
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>popular mandate vs nominated members</span><span>UT with legislature, Art. 239A</span><span>L-G's discretion</span><span>Transaction of Business Rules</span><span>Delimitation 2022</span><span>Kashmiri Pandit return</span><span>PoJK displaced, 1951 Convention</span><span>statehood restoration (SC, Dec 2023)</span></div>
 

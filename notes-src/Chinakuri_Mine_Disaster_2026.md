@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 3, Paschim Bardhaman; 42 dead; Coal Minister's statement; Rahul Gandhi stopped at the site) · Organised by what Prelims actually asks about coal
+In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 3, Paschim Bardhaman; 42 dead; Coal Minister's statement; Rahul Gandhi stopped at the site)
 
 </div>
 
@@ -10,11 +10,9 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 **The news in one line:** A suspected methane explosion in a Degree III (gassy) seam of an Eastern Coalfields mine run by a private mine developer-operator killed at least 42; the main ventilation fan was reportedly down for hours, entry registers were poor, and 53% of recent mine deaths are contract workers. Lookout circulars, eight arrests and a committee under former Coal Secretary Shailesh Kumar Singh followed.
 
-**Why UPSC cares:** coal appears every year, but as **science and economics**: coal-bed methane vs shale gas (2014), coal gasification products (2025), State power over minerals (2018, 2025), critical minerals (2025, 2026), thermal dependence (2023). A disaster question, if any, will be about methane, the regulator or nationalisation, not the toll.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **Regulator and law:** the **Directorate General of Mines Safety (DGMS)**, Dhanbad, under the **Ministry of Labour and Employment** (not Coal), enforces the **Mines Act, 1952** and the **Coal Mines Regulations, 2017**. The Coal Ministry owns Coal India; **Eastern Coalfields** (Raniganj field) is one of its subsidiaries. An MDO runs a mine on a revenue-share contract.
 - **Methane science:** gassiness by methane released per tonne: Degree I up to 1 cubic metre, II up to 10, **III above 10**. Methane (CH4) explodes at **5–15%** in air; safety limits 19% oxygen, methane at most 0.75% in return air. **Carbon monoxide** from incomplete burning is the killer (2,000 ppm vs a 50 ppm norm). **Coal-bed methane** is methane adsorbed in coal seams, drained in Raniganj since 2007 (PYQ 2014: CBM is pure methane from coal seams; shale gas is from fine-grained sedimentary rock and is *not* only propane and butane).
@@ -23,9 +21,9 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 - **Disaster management hooks:** Disaster Management Act, 2005 (amended 2025); NDRF; the 1958 Chinakuri blast (175 dead) led to India's first National Conference on Safety in Mines. Deaths in coal mines rose from 28 (2022) to 54 (2025); Coal India averaged 196 a year in 1975-79.
 - **Workers:** the Occupational Safety, Health and Working Conditions Code, 2020 subsumes the Mines Act once notified; contract labour under the 1970 Act; ILO Convention 176 (mine safety, 1995) is **not ratified** by India.
 
-- **Rat-hole mining (Meghalaya):** coal is dug by hand through narrow tunnels, mostly in the **East Jaintia Hills**. The **National Green Tribunal banned it in 2014**; it continues illegally because cement and power plants buy the coal. The NGT is a **statutory** body under the 2010 Act (asked in 2012 and 2018). Illegal mining is prosecuted under the **Mines and Minerals (Development and Regulation) Act, 1957**. Meghalaya is a **Sixth Schedule** State, where land is largely held by communities and individuals, which is why regulation is weak (background).
+- **Rat-hole mining (Meghalaya):** coal is dug by hand through narrow tunnels, mostly in the **East Jaintia Hills**. The **National Green Tribunal banned it in 2014**; it continues illegally because cement and power plants buy the coal. The NGT is a **statutory** body under the 2010 Act (asked in 2012 and 2018). Illegal mining is prosecuted under the **Mines and Minerals (Development and Regulation) Act, 1957**. Meghalaya is a **Sixth Schedule** State, where land is largely held by communities and individuals, which is why regulation is weak.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -41,7 +39,7 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -59,7 +57,7 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>Mines Act 1952, DGMS</span><span>Coal Mines Regulations 2017</span><span>Degree III seam</span><span>mine developer-operator</span><span>contract labour (53% of deaths)</span><span>OSH Code 2020</span><span>ILO C176</span><span>methane drainage</span><span>1958 Chinakuri</span><span>just transition</span></div>
 

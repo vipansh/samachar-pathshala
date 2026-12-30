@@ -111,6 +111,11 @@ details.rc details .tag{margin-right:6px}
 <main id="page"><p>Loading…</p></main>
 <main id="notes" hidden></main>
 
+<script src="gloss.js"></script>
+<script>
+document.addEventListener('click',e=>{const b=e.target.closest('.mo');if(!b||!window.__day)return;const it=(b.dataset.k==='p'?__day.prelims:__day.mains)[+b.dataset.i];Gloss.open({title:it.title,html:Gloss.fmt(it.more)})});
+document.addEventListener('DOMContentLoaded',()=>Gloss.watch(document.getElementById('page')));
+</script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -118,7 +123,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const pad=n=>String(n).padStart(2,'0');
 const FACT=/(Art(?:icle)?s?\.? ?\d+[A-Z]{0,2}(?:\([^)]*\))*(?:(?:,| and| to) ?\d+[A-Z]{0,2})*|Sec(?:tion)?s?\.? ?\d+[A-Z]{0,2}(?:\([^)]*\))*|\d+(?:st|nd|rd|th)\b|(?:First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth|\d+(?:st|nd|rd|th)) (?:Schedule|Amendment|Finance Commission|summit|Conference)|(?:(?!The )[A-Z][A-Za-z()&'’-]+ ){0,6}(?:Act|Rules|Convention|Treaty|Protocol|Agreement|Committee|Commission|Scheme|Yojana|Mission|Authority|Tribunal|Forum|Declaration)(?:,? ?(?:19|20)\d{2})?|(?:[A-Z][A-Za-z’'.]+ ){1,4}v\.? [A-Z][A-Za-z’'. ]+? \((?:19|20)\d{2}\)|(?:[$₹€]|Rs\.? ?)?\d[\d,.]*(?: ?(?:%|bn|billion|mn|million|crore|lakh|km|sq km|MT|tonnes|BCM|bps|basis points|pg\/ml|ppm|units|days|months|years|seats|members|chapters|MPs|MLAs|countries|States))?(?:[–-]\d[\d,.]*(?: ?(?:%|bn|crore|lakh|km))?)?|(?:19|20)\d{2}(?:[–-](?:\d{2}|\d{4}))?)/g;
 const hl0=t=>String(t??'').split(FACT).map((seg,i)=>i%2?`<mark>${esc(seg)}</mark>`:esc(seg)).join('');
-const hl=t=>String(t??'').split(/\*\*(.+?)\*\*/).map((seg,i)=>i%2?`<mark><b>${esc(seg)}</b></mark>`:hl0(seg)).join('');
+const hl=t=>String(t??'').replace(/\s*\(background\)/g,'').replace(/\(background[,;] /g,'(').split(/\*\*(.+?)\*\*/).map((seg,i)=>i%2?`<mark><b>${esc(seg)}</b></mark>`:hl0(seg)).join('');
 const local=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const plus=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return local(d)};
@@ -145,14 +150,15 @@ function recallBox(day,old){
 function render(day,old){
   const fig=i=>i.fig?`<figure class="fig"><img src="${esc(i.fig.src)}" alt="${esc(i.fig.caption||'')}" loading="lazy"><figcaption>${esc(i.fig.caption||'')}</figcaption></figure>`:'';
   const ul=p=>`<ul>${(p||[]).map(x=>`<li>${hl(x)}</li>`).join('')}</ul>`;
-  const pre=(day.prelims||[]).map(i=>`<article class="it ${i.top?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.top?'hi':''}">${esc(i.kind||i.sec)}</span>${esc(i.title)}${i.pyq?`<span class="pq">${esc(i.pyq)}</span>`:''}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${ul(i.pts)}${fig(i)}</article>`).join('');
+  window.__day=day;
+  const pre=(day.prelims||[]).map((i,ix)=>`<article class="it ${i.top?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.top?'hi':''}">${esc(i.kind||i.sec)}</span>${esc(i.title)}${i.pyq?`<span class="pq">${esc(i.pyq)}</span>`:''}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${ul(i.pts)}${fig(i)}${i.more?`<button class="mo" data-k="p" data-i="${ix}">Revise the full concept</button>`:''}</article>`).join('');
   const mn=(day.mains||[]).map(i=>`<article class="it mn"><h3><span class="tag">${esc(i.gs)}</span>${esc(i.title)}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${i.kw&&i.kw.length?`<p class="kw">${i.kw.map(k=>`<span>${esc(k)}</span>`).join('')}</p>`:''}${ul(i.pts)}</article>`).join('');
   $('#page').innerHTML=`
   <div class="meta"><span><b>${esc(nice(day.date))}</b></span><span>${esc(day.paper)}</span><span>Revise on: <b>${esc(nice(plus(day.date,3)))}</b> (day 4)</span></div>
   <p class="take">${esc(day.takeaway)}</p>
   ${recallBox(day,old)}
   <section class="grid">
-    ${pre?`<h2 class="sech">Prelims facts<small>shaded = most likely to be asked · grey years = when UPSC asked it</small></h2>${pre}`:''}
+    ${pre?`<h2 class="sech">Prelims facts<small>shaded = most likely · dotted words open an explanation</small></h2>${pre}`:''}
     ${mn?`<h2 class="sech">Mains pointers<small>keywords and points</small></h2>${mn}`:''}
     <div class="box"><h2>Quick facts</h2><ul>${day.quick.map(q=>`<li>${hl(q)}</li>`).join('')}</ul></div>
   </section>

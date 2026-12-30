@@ -2,15 +2,13 @@
 
 <div class="sub">
 
-In the news 19–25 Dec 2026 (three-Bill package passed; State ratifications; BJP's 272 reserved seats; the "North-West gains 22 seats" fallout) · Organised by what Prelims asks: Articles, amendments, commissions
+In the news 19–25 Dec 2026 (three-Bill package passed; State ratifications; BJP's 272 reserved seats; the "North-West gains 22 seats" fallout)
 
 </div>
 
 <div class="box">
 
 **The news in one line:** Parliament passed a package (including the Constitution (132nd Amendment) Bill) that raises Lok Sabha and Assembly seats by about 50% (to about 850 MPs) through a fresh delimitation and brings the 33% women's quota into force with it; at least half the States ratified. Critics say the frozen 1971 base and the small-seat principle were overturned at once and that the South and North-West gain little.
-
-**Why UPSC cares:** the 106th Amendment was asked within a year (2024 Q81) and delimitation commissions the same year (2024 Q71). The 2027 paper will almost certainly ask the Articles, the commission's composition, or the amendment's number.
 
 </div>
 
@@ -20,7 +18,7 @@ In the news 19–25 Dec 2026 (three-Bill package passed; State ratifications; BJ
 
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 The table gives the position **before** the 2026 package, which is what past questions tested. The new points follow it.
 
@@ -43,7 +41,7 @@ The table gives the position **before** the 2026 package, which is what past que
 - **SC and ST seats (Art. 330, 332):** 84 SC and 47 ST in the Lok Sabha (79 and 41 before 2008), in proportion to population. 2011: SCs 16.6%, STs 8.6%. **Art. 334** ends this reservation on January 25, 2030 unless extended. Poona Pact (1932): 148 seats within joint electorates.
 - **Census:** Census 2027 has a reference date of March 1, 2027 (October 2026 for snow-bound areas) but is **not** the base for this delimitation. The Census Act, 1948 and the Registrar General are under the Home Ministry.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -58,7 +56,7 @@ The table gives the position **before** the 2026 package, which is what past que
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -76,7 +74,7 @@ The table gives the position **before** the 2026 package, which is what past que
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>Art. 81, 82, 170, 329(a)</span><span>1971 freeze, 42nd and 84th Amendments</span><span>106th Amendment, Art. 330A/332A</span><span>Art. 368(2) ratification</span><span>federal balance, "penalty for success"</span><span>one person one vote vs State weight</span><span>rotation of reserved seats</span><span>2011 base, 2051 reset</span><span>Art. 330, 332, 334</span></div>
 

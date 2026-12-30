@@ -10,11 +10,9 @@ In the news 19–23 Dec 2026 (SC on welfare and Art. 21; Sonia Gandhi's 1980 rol
 
 **The news in one line:** The ECI's Special Intensive Revision rebuilds rolls from scratch with enumeration forms and document checks. The SC (ADR v. ECI, May 2026) allowed it but held it is **not a citizenship inquiry** and, on 19 Dec, that deletion cannot cost a person welfare (**Art. 21**). Andhra's final roll after SIR: **3.78 crore** voters.
 
-**Why UPSC cares:** 30% of Polity questions are news-linked, and the ECI appeared in 2012, 2017 and 2019, always about its **powers, composition and the law it works under**, never about the controversy.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **Source of power:** **Art. 324** gives the ECI superintendence, direction and control of elections *and* of the preparation of electoral rolls. **Art. 325**: one general roll per constituency, no exclusion on religion, race, caste or sex. **Art. 326**: adult suffrage, age 18 (lowered from 21 by the **61st Amendment, 1988**).
 - **The Act:** rolls are prepared and revised under the **Representation of the People Act, 1950** (Sec 21 preparation and revision; 22 correction; 23 inclusion, with the 2021 amendment allowing *voluntary* Aadhaar linking; **Sec 31**: false declaration, up to one year's jail). Elections themselves run under the **RP Act, 1951**. Rules: **Registration of Electors Rules, 1960**.
@@ -24,7 +22,7 @@ In the news 19–23 Dec 2026 (SC on welfare and Art. 21; Sonia Gandhi's 1980 rol
 - **ECI composition:** CEC plus two ECs (three-member since 1993; the **CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act, 2023** replaced the SC's Anoop Baranwal formula with a PM–LoP–Union Minister panel). CEC removed like an SC judge; ECs on the CEC's recommendation (Art. 324(5)).
 - **Courts:** **Art. 329(b)**: no election can be questioned except by an election petition. Rolls, however, can be challenged in writ, which is how the SIR cases arise.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -38,7 +36,7 @@ In the news 19–23 Dec 2026 (SC on welfare and Art. 21; Sonia Gandhi's 1980 rol
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -60,7 +58,7 @@ How many of the statements given above are correct?
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>Art. 324–326</span><span>RP Act 1950 Sec 21</span><span>ordinarily resident</span><span>not a citizenship inquiry</span><span>burden of proof on the voter</span><span>Art. 21 social security</span><span>disenfranchisement vs clean rolls</span><span>Sec 31 false declaration</span></div>
 
@@ -79,7 +77,7 @@ How many of the statements given above are correct?
 
 **28 Dec 2026.** The Congress alleged that voters from Bihar are being enrolled in Uttar Pradesh across 20 border constituencies, citing a newspaper investigation, and sought an impartial probe; an article also cited alleged arbitrary deletions during the revision as a cause of distrust.
 
-**26 Dec 2026.** Karnataka's State Election Commission will use the post-SIR Assembly rolls (published October 27) as the mother roll for taluk and zilla panchayat elections, with no fresh enumeration. Draft lists come on January 18, 2027 and final lists on February 2. Local body polls are run by the State Election Commission (Art. 243K), not the ECI (background).
+**26 Dec 2026.** Karnataka's State Election Commission will use the post-SIR Assembly rolls (published October 27) as the mother roll for taluk and zilla panchayat elections, with no fresh enumeration. Draft lists come on January 18, 2027 and final lists on February 2. Local body polls are run by the State Election Commission (Art. 243K), not the ECI.
 
 **25 Dec 2026.** Delhi: 47.56 lakh electors were marked absent, shifted, dead or duplicate (ASDD) and left out of the draft roll. After the SC's directions of Dec 16 they can submit enumeration forms until December 31; only 857 had done so by Dec 23, 265 of them from people marked 'dead'. About 75% of Form 6 and 58% of Form 7 applications were accepted. Final roll: February 1, 2027.
 

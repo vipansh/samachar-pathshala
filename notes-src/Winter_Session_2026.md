@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST Bills; suo motu statements; questions blocked; JPC extensions) · A running tracker, organised by the procedures UPSC tests
+In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST Bills; suo motu statements; questions blocked; JPC extensions)
 
 </div>
 
@@ -10,11 +10,9 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 
 **The news in one line:** A seven-day session (Dec 21–30) with three GST Amendment Bills, the Banking Corporate Governance Reforms Bill, the NCT Delhi Laws Second (Amendment) Bill and the Anti-Doping Amendment; the first Supplementary Demands for Grants of 2026-27 (₹1.1 lakh crore) and Appropriation (No. 4) Bill passed; JPCs on the FCRA Bill and the 130th Amendment Bill got time till the Budget Session; the Coal Minister made a suo motu statement on Chinakuri instead of a debate.
 
-**Why UPSC cares:** Parliament procedure is the most reliable Polity question: Money Bills (2012, 2013, 2015, 2018, 2023, 2024), grants and financial control (2012), sessions (2020), questions (2017, 2026). The session gives you live examples for each.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **Summoning and sessions:** President summons each House (**Art. 85**); gap between sessions at most **six months**; no minimum sitting days; three sessions by convention; the President may summon at any place (PYQ 2020). The all-party meeting and the **Business Advisory Committee** (15 members, Speaker chairs) are convention and rules, not Constitution.
 - **Grants (Art. 112–117):** Annual Financial Statement (Art. 112); Demands for Grants voted only by the Lok Sabha (Art. 113); Appropriation Bill (Art. 114) is the authority to draw from the Consolidated Fund; **Supplementary, additional and excess grants (Art. 115)**; **vote on account, vote of credit, exceptional grant (Art. 116)**. Excess grants need the PAC's prior examination. The Rajya Sabha can discuss but not vote on grants (PYQ 2015).
@@ -24,7 +22,7 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 - **GST Bills:** CGST, IGST and UTGST (Amendment) Bills follow **GST Council (Art. 279A)** recommendations; the Council's votes: Centre one-third, States two-thirds, three-fourths majority. These Bills travel as Money Bills.
 - **Session scorecard (for examples):** rupee at ₹92.40; urea ₹266 a bag; fertilizer subsidy raised to ₹62,370 crore for Rabi; Punjab debt ₹4.48 lakh crore by March 2027; ₹99 lakh compensation per Chinakuri family; the Delhi colonies Bill extends protection for four years from Jan 1, 2027.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -41,7 +39,7 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -59,7 +57,7 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>Art. 85 six-month rule</span><span>Art. 115 supplementary grants</span><span>Appropriation Bill</span><span>Art. 110 Speaker's certificate</span><span>Business Advisory Committee</span><span>suo motu statement</span><span>JPC vs DRSC</span><span>sitting days (NCRWC: 120)</span><span>deliberation deficit</span></div>
 

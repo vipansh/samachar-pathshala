@@ -2,7 +2,7 @@
 
 <div class="sub">
 
-In the news 19–25 Dec 2026 (two new SC judges; 23 judges superseded; a Delhi HC judge's farewell speech; the NJAC debate) · Organised by the Articles, cases and numbers Prelims asks
+In the news 19–25 Dec 2026 (two new SC judges; 23 judges superseded; a Delhi HC judge's farewell speech; the NJAC debate)
 
 </div>
 
@@ -10,11 +10,9 @@ In the news 19–25 Dec 2026 (two new SC judges; 23 judges superseded; a Delhi H
 
 **The news in one line:** Justice Ashwani Kumar Mishra and K.M. Nataraj joined the Supreme Court on 22 Dec, taking it to its full strength of 38. The Collegium gave no reasons although 23 judges were superseded. On 24 Dec Justice Girish Kathpalia of the Delhi HC alleged "opacity and arbitrariness".
 
-**Why UPSC cares:** the 2019 paper asked two questions here: one on the 99th Amendment (NJAC) and one on removing judges. The word "Collegium" itself has not appeared in a 2012–2026 Prelims question, so it is an open gap.
-
 </div>
 
-## 1. What UPSC would actually test
+## 1. Facts to remember
 
 - **Appointment:** SC judges by the President under **Art. 124(2)**; High Court judges under **Art. 217**; transfers under **Art. 222**. The word *Collegium* is **not in the Constitution**.
 - **Number of judges:** Art. 124(1) lets **Parliament** decide, through the Supreme Court (Number of Judges) Act, 1956. The strength is now 38, after an expansion this year.
@@ -31,7 +29,7 @@ In the news 19–25 Dec 2026 (two new SC judges; 23 judges superseded; a Delhi H
 
 - **The government's lever:** there is no deadline to act on a recommendation, so it can keep a name pending. Critics call this a pocket veto.
 
-## 2. How UPSC has asked this (2012–2026)
+## 2. Past questions
 
 <div class="pyq">
 
@@ -45,7 +43,7 @@ In the news 19–25 Dec 2026 (two new SC judges; 23 judges superseded; a Delhi H
 
 </div>
 
-## 3. Likely 2027 questions (practice)
+## 3. Practice questions
 
 <div class="mcq">
 
@@ -60,7 +58,7 @@ In the news 19–25 Dec 2026 (two new SC judges; 23 judges superseded; a Delhi H
 
 </div>
 
-## 4. Mains in a minute
+## 4. For Mains answers
 
 <div class="box kw">**Keywords:**<br><span>Art. 124, 217, 222</span><span>Three Judges Cases</span><span>NJAC, 99th Amendment</span><span>primacy vs participation</span><span>reasoned resolutions</span><span>pocket veto</span><span>supersession</span><span>regional and gender diversity</span></div>
 
