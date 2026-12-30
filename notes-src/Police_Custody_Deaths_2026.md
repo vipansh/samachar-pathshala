@@ -71,6 +71,8 @@ In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in 
 
 **30 Dec 2026.** Left trade unions held a transport strike in West Bengal over the police shooting of truck driver Rubel Sheikh on December 25, the seventh such death since May.
 
+**29 Dec 2026.** The Calcutta High Court ordered a Criminal Investigation Department probe into the police shooting of truck driver Rubel Sheikh, with a report in 10 days. It declined a second post-mortem for now.
+
 **26 Dec 2026.** Seven accused have died in police firing in West Bengal since July, several already in custody. The editorial asks for the judicial inquiry that Sec 196(2) of the BNSS requires and names slow trials and public approval of 'instant' justice as root causes.
 
 **23 Dec 2026.** At the 61st DGP conference (IISER Tirupati) the Prime Minister sought a 10-year policing roadmap. An article cited a 28% shortfall of officers and the India Justice Report 2025 figures above.

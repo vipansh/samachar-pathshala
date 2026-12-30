@@ -75,6 +75,8 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 **30 Dec 2026.** Meghalaya rat-hole blast: police confirm eight dead, families say 12. A Parliamentary Standing Committee reported 62,960 illegal-mining cases in 12 States in 2025-26, 99.6% of them in minor minerals (sand, stone, gravel), and said enforcement is mainly the States' job; 422 of 1,157 satellite alerts of the Mining Surveillance System await checking.
 
+**29 Dec 2026.** Rat-hole mine blast of December 24 in East Jaintia Hills: three people arrested. This report gives at least 12 dead, and accounts from Assam say 18; the next day's report has police confirming eight, so the toll is not settled.
+
 **28 Dec 2026.** Rat-hole mining is now tracked in this note (see section 1). Editorial 'Hazardous dive': a Parliamentary Standing Committee flagged staff shortages in the Directorate General of Mines Safety. It lists earlier disasters: about 30 dead in Meghalaya (February 2026), nine in Dima Hasao, Assam (January 2025), and the Silkyara (2023) and Srisailam (2025) tunnel collapses.
 
 **27 Dec 2026.** Eastern Coalfields handed cheques of ₹25 lakh each to the families of 10 victims; 42 are confirmed dead and about 20 remain missing. In Meghalaya, rescuers used drones at the Thangsko rat-hole mine; police filed a case under the Mines and Minerals (Development and Regulation) Act and the Explosive Substances Act, and a High Court-appointed panel on illegal coal trade sought a report.

@@ -68,6 +68,8 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 
 <div class="upd">
 
+**29 Dec 2026.** Tamil Nadu's all-party meeting asked the Centre not to clear any project without the consent of all Cauvery States, and to cancel the wildlife board's permission for 20 borewells. A delegation led by the Chief Minister will meet the Prime Minister. Karnataka's Chief Minister said he is ready to talk and that the State releases its 177 tmcft share every year.
+
 **23 Dec 2026.** Karnataka CM says the project benefits TN; DMK (Siva) and Congress MPs (Jairam Ramesh, Naseer Hussain) clash in the RS; Kharge asks the Centre to withdraw the survey clearance; TN all-party meeting Dec 28.
 
 </div>

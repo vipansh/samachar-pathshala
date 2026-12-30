@@ -69,6 +69,8 @@ In the news 26–30 Dec 2026 (Ladakh hill councils formed; members nominated; st
 
 **30 Dec 2026.** The Lieutenant-Governor nominated eight members to the Kargil, Drass and Nubra councils, taking nominations to 21; elections of their Chief Executive Councillors are on January 2. The Kargil Democratic Alliance, which is in talks with the Centre on statehood, and the Congress objected that nominations are being used to build majorities. Elections were held for 97 of 100 seats.
 
+**29 Dec 2026.** Five of the eight hill councils got their Chief Executive Councillors: Congress in Leh, Sham and Changthang; BJP in Zanskar and Sankoo. In Sankoo the BJP won only three of 13 seats and took charge with Independents and three nominated members. Kargil, Drass and Nubra are pending. The Congress won 50 of the 97 seats and the BJP 20.
+
 **26 Dec 2026.** The Lieutenant-Governor nominated 13 members before the councils' first meetings on December 28. Nominated members can vote.
 
 </div>

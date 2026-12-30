@@ -74,6 +74,8 @@ In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank o
 
 **30 Dec 2026.** RBI data: payment frauds rose from ₹3,923.7 crore to ₹5,022.4 crore in January-November 2026 (up 28%), and the number of fraudulent transactions rose 40.6% to 35.2 lakh; the rise began in June. The RBI issued amended directions on digital banking channels: board-approved outsourcing policy, and early reporting of fraud.
 
+**29 Dec 2026.** Axis Bank reported a cyber incident. The government said data of 4,280 State Bank of India customers was exposed in October. Two more arrests in the Bank of Maharashtra case make four. Complaints about illegal loan apps rose from 29,142 (2023) to 66,772 (to October 2026), and the RBI cancelled the registration of eight non-banking lenders. CERT-In warned of an Apple flaw already being exploited.
+
 **26 Dec 2026.** Pune police have questioned about 30 people in the Bank of Maharashtra case and are examining nearly 60,000 accounts; no arrests so far. A related threat is 'LLMjacking': stolen API keys and cloud logins used to run AI at the victim's cost. One Mumbai firm's monthly bill reportedly rose from about ₹1 lakh to ₹3.15 crore.
 
 **25 Dec 2026.** Bank of India suspends fund transfers and new beneficiaries on internet banking after some credentials were compromised; its Uganda and Kenya apps were hit earlier. CSB Bank reports unauthorised transactions. SBI Life blocks suspicious IP addresses. The paper also lists earlier incidents at SBI, Kotak Mahindra, Punjab and Sind Bank, AU Small Finance Bank and Razorpay.
