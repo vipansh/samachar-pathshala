@@ -63,7 +63,8 @@
    "pyq": "Asked 2025",
    "pyqs": [
     {
-     "id": "2025-45"
+     "id": "2025-45",
+     "why": "UPSC's key says two. Ethanol and urea can both be made from syngas."
     }
    ]
   },
@@ -84,10 +85,12 @@
    "pyq": "Asked 2012, 2015",
    "pyqs": [
     {
-     "id": "2015-8"
+     "id": "2015-8",
+     "why": "Electricity had the highest weight in the series used then. In the 2011-12 series that followed, refinery products did."
     },
     {
-     "id": "2012-89"
+     "id": "2012-89",
+     "why": "Textiles are not a core industry. The weight printed in the question is from an old series."
     }
    ]
   },
@@ -105,7 +108,8 @@
    "pyq": "Asked 2025",
    "pyqs": [
     {
-     "id": "2025-83"
+     "id": "2025-83",
+     "why": "UPSC's official key says two. SpaDeX was a docking test; Axiom-4 and Gaganyaan support work in microgravity."
     }
    ]
   },
@@ -121,13 +125,7 @@
     "It would track a pack through manufacture, swapping, replacement and recycling.",
     "The Automotive Research Association of India is revising the draft standard."
    ],
-   "kind": "Standard",
-   "pyq": "Asked 2025: battery cathodes",
-   "pyqs": [
-    {
-     "id": "2025-43"
-    }
-   ]
+   "kind": "Standard"
   },
   {
    "sec": "S&T",
@@ -141,13 +139,7 @@
     "Most venom for Indian antivenom comes from snakes caught in **Tamil Nadu**, so it works less well in other regions.",
     "The WHO's target year for reducing the snakebite problem is **2030**."
    ],
-   "kind": "Species",
-   "pyq": "Asked 2019",
-   "pyqs": [
-    {
-     "id": "2019-28"
-    }
-   ]
+   "kind": "Species"
   },
   {
    "sec": "IR",
@@ -179,10 +171,12 @@
    "pyq": "Asked 2012, 2023",
    "pyqs": [
     {
-     "id": "2023-37"
+     "id": "2023-37",
+     "why": "1 and 2 are right. A joint sitting on a Finance Bill is possible, not compulsory, so 3 is wrong."
     },
     {
-     "id": "2012-85"
+     "id": "2012-85",
+     "why": "India has no Parliamentary Budget Office, so 4 is wrong."
     }
    ]
   },
@@ -199,10 +193,11 @@
     "**Marthanda Varma** of Travancore defeated the Dutch at **Colachel** in **1741**. **Kanhoji Angre** led the Maratha navy."
    ],
    "kind": "History",
-   "pyq": "Asked 2022",
+   "pyq": "Asked 2022: slavery in the Arthashastra",
    "pyqs": [
     {
-     "id": "2022-60"
+     "id": "2022-60",
+     "why": "All three are stated in the Arthashastra."
     }
    ]
   }

@@ -36,6 +36,11 @@ Topics that appeared every year: RBI tools, President/Governor powers, Parliamen
 
 ## Caveats
 
+- The 92% is a look-back figure: how often an article was found for a question already known. It is not prediction accuracy.
+- The search covered only the 18 months before each exam, so the data cannot show whether older news matters.
+- 2025 answers follow UPSC's official key (corrected 31 Dec 2026). Other years were not checked against an official key.
+- `data/final.json` was brought in line with the spreadsheet on 31 Dec 2026 (494 news-linked; it had said 426).
+
 - 2012–2015 question text comes from ForumIAS, as those papers are not on upsc.gov.in; 2012 Q28 duplicates Q23 in the source.
 - "Not found" means not found within the search budget, not proof of absence.
 - PIB rows for 2012–13 are labelled "Not checked (old PIB archive not searchable)".

@@ -126,6 +126,7 @@ button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:
           q.s.map(x => '<p>' + esc(x) + '</p>').join('') +
           (q.o.length ? '<ul class="qo">' + q.o.map((o, j) => '<li' + (j === k ? ' class="ok"' : '') + '>(' + L[j] + ') ' + esc(o) + '</li>').join('') + '</ul>' : '') +
           '<p class="qa"><b>Answer: (' + (L[k] || '?') + ')</b>' + (q.o[k] ? ' ' + esc(q.o[k]) : '') + '</p>' +
+          (/^2026-/.test(id) ? '<p class="sub">Not yet checked against UPSC\'s final key for 2026.</p>' : '') +
           (why[id] ? '<p class="qw">' + esc(why[id]) + '</p>' : '') + '</div>';
       }).join('');
       open({ title: ids.length > 1 ? 'Past questions' : 'Past question', html });

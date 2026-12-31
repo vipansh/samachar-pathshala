@@ -52,7 +52,8 @@
    "pyq": "Asked 2026",
    "pyqs": [
     {
-     "id": "2026-32"
+     "id": "2026-32",
+     "why": "Gibbons are slender and light, not built like gorillas, so 3 is wrong. The sanctuary is Hollongapar, Assam."
     }
    ],
    "more": [
@@ -85,15 +86,6 @@
     "Chess Grandmasters: 100. Total exports last year: $860 billion."
    ],
    "kind": "Sites",
-   "pyq": "Asked 2026",
-   "pyqs": [
-    {
-     "id": "2026-22"
-    },
-    {
-     "id": "2026-27"
-    }
-   ],
    "more": [
     "## Ramsar sites",
     "- Ramsar Convention on Wetlands, 1971; India joined in 1982.",
@@ -127,7 +119,8 @@
    "pyq": "Asked 2023: Article 335",
    "pyqs": [
     {
-     "id": "2023-40"
+     "id": "2023-40",
+     "why": "Article 335 mentions efficiency of administration but does not define it."
     }
    ],
    "more": [
@@ -194,12 +187,6 @@
     "Stopping toll evasion could add **₹15,000 crore** to NHAI's revenue."
    ],
    "kind": "Technology",
-   "pyq": "Asked 2025: GAGAN",
-   "pyqs": [
-    {
-     "id": "2025-94"
-    }
-   ],
    "more": [
     "## The technologies",
     "- **FASTag**: a passive radio-frequency (RFID) sticker linked to a bank account or wallet; mandatory since 2021; run on the National Payments Corporation's toll platform.",
@@ -256,13 +243,11 @@
     "Galathea Bay is a nesting site of the **leatherback turtle** (background)."
    ],
    "kind": "Places",
-   "pyq": "Asked 2017, 2018",
+   "pyq": "Asked 2017",
    "pyqs": [
     {
-     "id": "2017-98"
-    },
-    {
-     "id": "2018-85"
+     "id": "2017-98",
+     "why": "Sumatra lies just across the Six Degree Channel."
     }
    ],
    "more": [
@@ -294,10 +279,11 @@
     "The **lesser mouse-deer** is the smallest living hoofed mammal (about 2 kg)."
    ],
    "kind": "Geology",
-   "pyq": "Asked 2025: Gondwana",
+   "pyq": "Asked 2025: continental drift",
    "pyqs": [
     {
-     "id": "2025-25"
+     "id": "2025-25",
+     "why": "All three are standard proofs: matching rocks, Ghana's gold from Brazil, and the Gondwana rocks of six landmasses."
     }
    ],
    "more": [
@@ -324,10 +310,11 @@
     "The **EU AI Act** (Article 50(2)) has a code of practice on marking AI-generated content; major AI firms have signed it."
    ],
    "kind": "Tech term",
-   "pyq": "Asked 2026: LLMs",
+   "pyq": "Asked 2026: how LLMs work",
    "pyqs": [
     {
-     "id": "2026-67"
+     "id": "2026-67",
+     "why": "They pick the likely next word (1) and are trained to cut errors (2). Output can still be biased, so 3 is wrong. The regular word choice is what a detector looks for."
     }
    ],
    "more": [

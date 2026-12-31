@@ -13,13 +13,7 @@
     "Shares the lean-season flow (Jan 1–May 31) at Farakka Barrage.",
     "Farakka diverts water into the Bhagirathi–Hooghly to keep Kolkata port navigable."
    ],
-   "kind": "Treaty",
-   "pyq": "Asked 2017: Teesta",
-   "pyqs": [
-    {
-     "id": "2017-30"
-    }
-   ]
+   "kind": "Treaty"
   },
   {
    "sec": "IR",
@@ -31,19 +25,7 @@
     "India ended most of its old BITs around 2017.",
     "The interim India–US deal puts a 17% tariff on India (Bangladesh 18%, China 20%, Pakistan 10%)."
    ],
-   "kind": "Trade deal",
-   "pyq": "EU asked 2024, 2025, 2026",
-   "pyqs": [
-    {
-     "id": "2026-100"
-    },
-    {
-     "id": "2025-90"
-    },
-    {
-     "id": "2024-95"
-    }
-   ]
+   "kind": "Trade deal"
   },
   {
    "sec": "S&T",
@@ -59,7 +41,8 @@
    "pyq": "Asked 2019: gases from burning residue",
    "pyqs": [
     {
-     "id": "2019-35"
+     "id": "2019-35",
+     "why": "Burning crop residue gives off carbon monoxide, methane and sulphur dioxide, and ozone forms from the gases released. So all four."
     }
    ]
   },
@@ -104,10 +87,12 @@
    "pyq": "Asked 2014, 2022",
    "pyqs": [
     {
-     "id": "2022-16"
+     "id": "2022-16",
+     "why": "The Tenth Schedule sets no time limit for the Speaker, so 2 is right. A nominated member may join a party within the first six months; joining after that disqualifies, so 1 is wrong."
     },
     {
-     "id": "2014-29"
+     "id": "2014-29",
+     "why": "Anti-defection is the Tenth Schedule, added by the 52nd Amendment in 1985."
     }
    ]
   },

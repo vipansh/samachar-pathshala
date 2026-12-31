@@ -14,13 +14,7 @@
     "Methane explodes at 5 to 15% of air; limits are 19% oxygen and 1.25% methane.",
     "The 1958 blast (about 175 dead) led to the first National Conference on Safety in Mines."
    ],
-   "kind": "Term",
-   "pyq": "Asked 2014: coalbed methane",
-   "pyqs": [
-    {
-     "id": "2014-58"
-    }
-   ]
+   "kind": "Term"
   },
   {
    "sec": "Society",
@@ -45,10 +39,11 @@
     "Both change the element."
    ],
    "kind": "Science",
-   "pyq": "Asked 2013: nuclear forces",
+   "pyq": "Asked 2013: forces of nature",
    "pyqs": [
     {
-     "id": "2013-95"
+     "id": "2013-95",
+     "why": "Gravity is the weakest of the four, so (a) is the wrong statement. The weak force causes beta decay."
     }
    ]
   },
@@ -61,13 +56,7 @@
     "The International Border (Gujarat to Jammu) is guarded by the BSF, the Line of Control by the Army, and the AGPL runs along Siachen.",
     "A demarche is a formal diplomatic protest."
    ],
-   "kind": "Border",
-   "pyq": "Asked 2014: Radcliffe line",
-   "pyqs": [
-    {
-     "id": "2014-95"
-    }
-   ]
+   "kind": "Border"
   },
   {
    "sec": "Polity",
@@ -83,7 +72,8 @@
    "pyq": "Asked 2020",
    "pyqs": [
     {
-     "id": "2020-20"
+     "id": "2020-20",
+     "why": "Three sessions are a convention, not in the Constitution, so 2 is wrong. The only rule is a gap of not more than six months."
     }
    ]
   }

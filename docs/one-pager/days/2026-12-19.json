@@ -16,7 +16,8 @@
    "pyq": "Asked 2024: feedstocks",
    "pyqs": [
     {
-     "id": "2024-46"
+     "id": "2024-46",
+     "why": "All four qualify. Corn grain counts through the alcohol-to-jet route."
     }
    ]
   },
@@ -30,13 +31,7 @@
     "'Transition supportive' covers activities with no feasible alternative, such as clean coal.",
     "NITI Aayog puts net zero (2070) at $22.7 trillion."
    ],
-   "kind": "Term",
-   "pyq": "Asked 2026: sustainability bond",
-   "pyqs": [
-    {
-     "id": "2026-57"
-    }
-   ]
+   "kind": "Term"
   },
   {
    "sec": "IR",
@@ -52,10 +47,12 @@
    "pyq": "Asked 2015, 2017: Indian Ocean groupings",
    "pyqs": [
     {
-     "id": "2017-68"
+     "id": "2017-68",
+     "why": "The first Indian Ocean Naval Symposium was in 2008, so 1 is wrong. It is a voluntary forum of navies."
     },
     {
-     "id": "2015-67"
+     "id": "2015-67",
+     "why": "The Indian Ocean Rim Association dates from 1997 and works mainly on trade and cooperation, so both are wrong."
     }
    ]
   },
@@ -82,7 +79,8 @@
    "pyq": "Asked 2025",
    "pyqs": [
     {
-     "id": "2025-70"
+     "id": "2025-70",
+     "why": "All three are right: one crore homes, training by the ministry (MNRE), and over three lakh skilled workers."
     }
    ]
   },
@@ -100,7 +98,8 @@
    "pyq": "Asked 2023: Anaemia Mukt Bharat",
    "pyqs": [
     {
-     "id": "2023-52"
+     "id": "2023-52",
+     "why": "The scheme gives iron and folic acid, not calcium, so 1 is wrong. The other three are right."
     }
    ]
   },
@@ -117,7 +116,8 @@
    "pyq": "Asked 2017: Indian Ocean Dipole",
    "pyqs": [
     {
-     "id": "2017-66"
+     "id": "2017-66",
+     "why": "The dipole compares the western and eastern Indian Ocean, not the Pacific, so 1 is wrong. It can weaken or strengthen El Niño's effect."
     }
    ]
   },
@@ -131,16 +131,7 @@
     "The FDI cap in private banks is 74%.",
     "The President summons Parliament (Art. 85); the gap between sessions cannot exceed 6 months."
    ],
-   "kind": "Banking law",
-   "pyq": "Asked 2019, 2022: Banks Board Bureau",
-   "pyqs": [
-    {
-     "id": "2022-64"
-    },
-    {
-     "id": "2019-73"
-    }
-   ]
+   "kind": "Banking law"
   },
   {
    "sec": "Polity",
@@ -155,7 +146,8 @@
    "pyq": "Asked 2024",
    "pyqs": [
     {
-     "id": "2024-81"
+     "id": "2024-81",
+     "why": "It starts only after a census and delimitation, not from the 18th Lok Sabha, so 1 is wrong."
     }
    ]
   }

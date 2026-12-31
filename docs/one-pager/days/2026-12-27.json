@@ -21,10 +21,12 @@
    "pyq": "Asked 2018, 2022",
    "pyqs": [
     {
-     "id": "2018-87"
+     "id": "2018-87",
+     "why": "All three are right, including the large share held by Australia, Indonesia and the Philippines."
     },
     {
-     "id": "2022-49"
+     "id": "2022-49",
+     "why": "Biorock passes a weak current through a steel frame; minerals settle on it and corals regrow."
     }
    ],
    "more": [
@@ -63,7 +65,8 @@
    "pyq": "Asked 2026: plant locations",
    "pyqs": [
     {
-     "id": "2026-48"
+     "id": "2026-48",
+     "why": "The HCL-Foxconn plant is at Jewar in Uttar Pradesh, not in Madhya Pradesh."
     }
    ],
    "more": [
@@ -101,12 +104,6 @@
     "The debate followed a consultation by the **DPIIT** on December 18."
    ],
    "kind": "Treaty term",
-   "pyq": "Asked 2017: IPR policy",
-   "pyqs": [
-    {
-     "id": "2017-34"
-    }
-   ],
    "more": [
     "## Two different protections",
     "- A **patent** protects the invention for 20 years.",
@@ -139,10 +136,12 @@
    "pyq": "Asked 2025, 2026: rare earths",
    "pyqs": [
     {
-     "id": "2026-60"
+     "id": "2026-60",
+     "why": "Rare earths are 17 elements, not 13. India is not the second-largest miner."
     },
     {
-     "id": "2025-81"
+     "id": "2025-81",
+     "why": "Some rare earths glow, which is why screens use them."
     }
    ],
    "more": [
@@ -181,7 +180,8 @@
    "pyq": "Asked 2021",
    "pyqs": [
     {
-     "id": "2021-28"
+     "id": "2021-28",
+     "why": "Earthworms, millipedes and woodlice feed on dead matter. Jellyfish and seahorses hunt live prey."
     }
    ],
    "more": [
@@ -241,12 +241,6 @@
     "The Commission of Railway Safety works under the **Civil Aviation Ministry**, not the Railway Ministry (background)."
    ],
    "kind": "Law",
-   "pyq": "Asked 2025: National Rail Plan",
-   "pyqs": [
-    {
-     "id": "2025-82"
-    }
-   ],
    "more": [
     "## The law",
     "- Railways Act, 1989. Railways are a Union subject.",
@@ -279,10 +273,8 @@
    "pyq": "Asked 2024",
    "pyqs": [
     {
-     "id": "2024-81"
-    },
-    {
-     "id": "2024-71"
+     "id": "2024-81",
+     "why": "It starts only after a census and delimitation, so 1 is wrong. One-third of SC seats go to SC women."
     }
    ],
    "more": [
@@ -316,7 +308,8 @@
    "pyq": "Asked 2019: participatory notes",
    "pyqs": [
     {
-     "id": "2019-67"
+     "id": "2019-67",
+     "why": "A participatory note lets a foreign investor hold Indian shares without registering with SEBI."
     }
    ],
    "more": [
@@ -346,13 +339,11 @@
     "**Middle Vaitarna** dam (Maharashtra): one of Mumbai's main sources of drinking water."
    ],
    "kind": "Places",
-   "pyq": "Places: asked 2018, 2019",
+   "pyq": "Asked 2018: Crimea",
    "pyqs": [
     {
-     "id": "2019-36"
-    },
-    {
-     "id": "2018-90"
+     "id": "2018-90",
+     "why": "Crimea is on the Black Sea, taken by Russia from Ukraine. Oromia is in Ethiopia."
     }
    ],
    "more": [

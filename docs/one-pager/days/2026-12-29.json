@@ -130,12 +130,8 @@
     "## For Mains",
     "Keywords: base effect, capacity utilisation, consumption demand, investment cycle, reliable statistics."
    ],
-   "pyq": "Asked 2012, 2015: core industries",
+   "pyq": "Asked 2012: core industries",
    "pyqs": [
-    {
-     "id": "2015-8",
-     "why": "Electricity had the highest weight in the series used in 2015. In the 2011-12 series that followed, refinery products had the highest."
-    },
     {
      "id": "2012-89",
      "why": "Cement, fertilizers, natural gas and refinery products are core industries. Textiles are not."
@@ -289,13 +285,6 @@
     "- Prevention of cruelty to animals is in the Concurrent List; preservation of stock is in the State List.",
     "## For Mains",
     "Keywords: Directive Principles versus right to trade, farmer distress, cow vigilantism, indigenous breeds, evidence-based law."
-   ],
-   "pyq": "Asked 2025: indigenous cattle",
-   "pyqs": [
-    {
-     "id": "2025-30",
-     "why": "Both are right. The Rashtriya Gokul Mission conserves indigenous cattle and buffaloes, and small farmers own most low-yielding animals."
-    }
    ]
   },
   {

@@ -20,10 +20,12 @@
    "pyq": "Asked 2017",
    "pyqs": [
     {
-     "id": "2017-67"
+     "id": "2017-67",
+     "why": "The Chambal is the gharial's main home."
     },
     {
-     "id": "2017-35"
+     "id": "2017-35",
+     "why": "All three are in Schedule I, so they cannot be hunted except as the Act allows."
     }
    ]
   },
@@ -57,10 +59,12 @@
    "pyq": "Asked 2018",
    "pyqs": [
     {
-     "id": "2018-9"
+     "id": "2018-9",
+     "why": "The Centre owes more than the States, so 2 is wrong. The review committee's 60% was split 40% Centre and 20% States."
     },
     {
-     "id": "2018-50"
+     "id": "2018-50",
+     "why": "A high capital-output ratio means more investment is needed for each unit of output."
     }
    ]
   },
@@ -79,10 +83,12 @@
    "pyq": "Asked 2020, 2021: what counts as FDI",
    "pyqs": [
     {
-     "id": "2020-51"
+     "id": "2020-51",
+     "why": "FDI brings ownership, not a loan, so it is largely non-debt creating."
     },
     {
-     "id": "2021-7"
+     "id": "2021-7",
+     "why": "Non-resident deposits are money owed by banks, so they are debt, not FDI."
     }
    ]
   },
@@ -102,7 +108,8 @@
    "pyq": "Asked 2019: gases from burning residue",
    "pyqs": [
     {
-     "id": "2019-35"
+     "id": "2019-35",
+     "why": "All four: carbon monoxide, methane, sulphur dioxide, and ozone formed from the gases released."
     }
    ]
   },
@@ -134,10 +141,12 @@
    "pyq": "Asked 2012, 2013",
    "pyqs": [
     {
-     "id": "2013-25"
+     "id": "2013-25",
+     "why": "PESA does not create autonomous regions; the Sixth Schedule does."
     },
     {
-     "id": "2012-51"
+     "id": "2012-51",
+     "why": "The Gram Sabha's recommendation is needed for minor minerals, not for any mineral, so 3 is wrong."
     }
    ]
   },
@@ -156,7 +165,8 @@
    "pyq": "Asked 2016",
    "pyqs": [
     {
-     "id": "2016-16"
+     "id": "2016-16",
+     "why": "Rashtriya Garima Abhiyaan was a campaign to end manual scavenging and rehabilitate the workers."
     }
    ]
   },

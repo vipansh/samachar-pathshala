@@ -12,14 +12,16 @@
    "pts": [
     "A **Silver Notice** helps find and track **assets** (money, property) linked to serious crime across countries.",
     "A **Red Notice** asks police worldwide to locate and provisionally arrest a wanted person. It is not an arrest warrant.",
+    "Other notices: **Blue** collects information about a person in a case; **Black** is for unidentified bodies; **Green** warns about a person likely to offend; **Yellow** is for missing persons.",
     "The Narcotics Control Bureau works under the Home Ministry and enforces the NDPS Act, 1985 (background).",
     "Interpol is based in **Lyon**, France. India's contact point for Interpol is the **CBI** (background)."
    ],
    "kind": "Global body",
-   "pyq": "Asked 2026",
+   "pyq": "Asked 2026: match the notices",
    "pyqs": [
     {
-     "id": "2026-41"
+     "id": "2026-41",
+     "why": "Silver: assets. Blue: information about a person. Black: unidentified bodies. Green: warning about a likely offender."
     }
    ]
   },
@@ -37,13 +39,11 @@
     "Share of cumulative CO2 emissions, 1751-2017: EU-28 22%, India 3%."
    ],
    "kind": "Carbon market",
-   "pyq": "Asked 2023, 2025: carbon markets",
+   "pyq": "Asked 2025: Article 6 of the Paris Agreement",
    "pyqs": [
     {
-     "id": "2025-34"
-    },
-    {
-     "id": "2023-23"
+     "id": "2025-34",
+     "why": "Article 6 covers both: trading of emission cuts between countries (6.2 and 6.4) and non-market cooperation (6.8)."
     }
    ]
   },
@@ -62,16 +62,15 @@
     "Inland waterway cargo rose from 18 million tonnes (2013-14) to 146 million tonnes (2024-25)."
    ],
    "kind": "Scheme",
-   "pyq": "Asked 2023, 2026",
+   "pyq": "Asked 2026",
    "pyqs": [
     {
-     "id": "2026-25"
+     "id": "2026-25",
+     "why": "Sagarmala 2.0 extends the first phase and does not contradict it, so 1 and 2 are right and 3 is wrong."
     },
     {
-     "id": "2026-34"
-    },
-    {
-     "id": "2023-2"
+     "id": "2026-34",
+     "why": "Vizhinjam is a deep-draft transhipment port meant to cut dependence on foreign ports such as Colombo."
     }
    ]
   },
@@ -130,10 +129,12 @@
    "pyq": "Asked 2015, 2026",
    "pyqs": [
     {
-     "id": "2026-82"
+     "id": "2026-82",
+     "why": "Tribal Areas of the four States are under the Sixth Schedule, so 1 is wrong. 2 and 3 are right."
     },
     {
-     "id": "2015-59"
+     "id": "2015-59",
+     "why": "Both Schedules exist to protect the interests of Scheduled Tribes."
     }
    ]
   },
@@ -152,7 +153,8 @@
    "pyq": "Asked 2017",
    "pyqs": [
     {
-     "id": "2017-1"
+     "id": "2017-1",
+     "why": "A private member is any MP who is not a Minister. Fourteen such Bills have become law, the last in 1970."
     }
    ]
   },
@@ -170,7 +172,8 @@
    "pyq": "Asked 2019",
    "pyqs": [
     {
-     "id": "2019-52"
+     "id": "2019-52",
+     "why": "Ordinary laws made by Parliament do not limit the Supreme Court's power under Article 142."
     }
    ]
   },
@@ -185,16 +188,7 @@
     "An **oocyte** is an egg cell. Paying women to donate eggs through brokers is illegal.",
     "Only **altruistic** surrogacy is allowed; commercial surrogacy is banned (background)."
    ],
-   "kind": "Law",
-   "pyq": "Asked 2020, 2021: mitochondrial therapy",
-   "pyqs": [
-    {
-     "id": "2021-66"
-    },
-    {
-     "id": "2020-37"
-    }
-   ]
+   "kind": "Law"
   },
   {
    "sec": "S&T",
@@ -208,10 +202,11 @@
     "**Sarvam AI** was chosen under the **IndiaAI Mission** to build a sovereign (Indian) large language model."
    ],
    "kind": "Tech term",
-   "pyq": "Asked 2026: LLMs",
+   "pyq": "Asked 2026: how LLMs work",
    "pyqs": [
     {
-     "id": "2026-67"
+     "id": "2026-67",
+     "why": "They learn from human text, so their output can carry its bias. 3 is wrong."
     }
    ]
   }

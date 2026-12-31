@@ -166,9 +166,54 @@
   },
   {
    "sec": "Economy",
+   "kind": "Centre-State law",
+   "pyq": "Asked 2019, 2025: who makes the rules",
+   "top": true,
+   "title": "Minor minerals: who controls what",
+   "why": "New: a House panel counted 62,960 illegal-mining cases in 12 States in 2025-26; 99.6% were in minor minerals.",
+   "pts": [
+    "**Minor minerals**: sand, gravel, building stone, ordinary clay and others the Centre notifies.",
+    "Under the **MMDR Act**, the **Centre notifies** which minerals are minor.",
+    "The **States make the rules** for granting them and for **stopping illegal mining**, transport and storage.",
+    "**Mining Surveillance System**: satellite alerts; 422 of 1,157 still await checking by the States."
+   ],
+   "more": [
+    "## The division",
+    "- **Section 15**: States make the rules for leases of minor minerals and keep the royalty.",
+    "- **Section 23C**: States make the rules against illegal mining, transport and storage.",
+    "- **Major minerals** (iron ore, bauxite and others): the Centre sets the royalty; States give the leases by auction.",
+    "- **Atomic and critical minerals**: the Centre has the larger role.",
+    "## In the Constitution",
+    "- Union List, Entry 54: regulation of mines as Parliament declares by law.",
+    "- State List, Entry 23: regulation of mines, subject to Entry 54.",
+    "- State List, Entry 50: taxes on mineral rights.",
+    "## A ruling to know",
+    "In 2024 a nine-judge Bench of the Supreme Court held that royalty is not a tax and that States can tax mineral rights.",
+    "## Related bodies",
+    "- **District Mineral Foundation** (2015): mining firms pay into it for people in mining areas.",
+    "- **Indian Bureau of Mines**, Nagpur: under the Ministry of Mines.",
+    "## Traps",
+    "- 'States have no power to make rules on minor minerals' is false. UPSC used this in 2019 and again in 2025.",
+    "- Sand is a minor mineral.",
+    "## For Mains",
+    "Keywords: sand mafia, riverbed mining, revenue leakage, cooperative federalism, satellite monitoring, replenishment study."
+   ],
+   "pyqs": [
+    {
+     "id": "2025-89",
+     "why": "Statement I is false: the States do make the rules. Statement II is true: the Centre notifies what is minor."
+    },
+    {
+     "id": "2019-62",
+     "why": "Sand is a minor mineral and States make the rules against illegal mining, so 1 and 3 are right. 2 is wrong because the States, not the Centre, make the rules for granting leases."
+    }
+   ]
+  },
+  {
+   "sec": "Economy",
    "kind": "Poverty measure",
    "pyq": "Asked 2026: the index's indicators",
-   "top": true,
+   "top": false,
    "title": "The World Bank's poverty lines",
    "why": "New: a World Bank brief (October 2026) says extreme poverty in India fell to 2.6%.",
    "pts": [
@@ -276,7 +321,6 @@
   {
    "sec": "S&T",
    "kind": "Defence system",
-   "pyq": "Asked 2023: missile types",
    "top": false,
    "title": "Pinaka long-range guided rocket",
    "why": "New: the DRDO test-fired it to its full range at Chandipur, Odisha.",
@@ -297,12 +341,6 @@
     "## Traps",
     "- Pinaka is not a ballistic missile.",
     "- A ballistic missile follows a high arc and falls under gravity; a cruise missile flies low under engine power all the way (asked in 2023)."
-   ],
-   "pyqs": [
-    {
-     "id": "2023-58",
-     "why": "Both statements swap the two types. A ballistic missile is rocket-powered at launch and then coasts; a cruise missile flies under jet power all the way. Agni-V is a ballistic missile; BrahMos is a supersonic cruise missile."
-    }
    ]
   }
  ],
@@ -363,7 +401,6 @@
   }
  ],
  "quick": [
-  "**Minor minerals**: 99.6% of the 62,960 illegal-mining cases of 2025-26 involved sand, stone and gravel. The Centre notifies which minerals are minor; the States make the rules and enforce them (MMDR Act).",
   "**Article 105**: the Speaker said MPs' freedom of speech is subject to House rules; Rule 353 needs prior notice before an allegation against a person.",
   "**Banks** (RBI report): households hold 58.3% of deposits; CASA deposits grew 10.2%; the credit-deposit ratio rose to 82.1%.",
   "**Mahanadi**: Odisha and Chhattisgarh said they trust the tribunal. River disputes fall under Article 262.",

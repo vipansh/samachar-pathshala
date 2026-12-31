@@ -18,13 +18,11 @@
     "The **New Delhi Leaders' Declaration (2023)** was adopted by consensus; the African Union joined the G20 there (background)."
    ],
    "kind": "Summit",
-   "pyq": "Asked 2022, 2023",
+   "pyq": "Asked 2023: the G20's origin",
    "pyqs": [
     {
-     "id": "2023-100"
-    },
-    {
-     "id": "2022-4"
+     "id": "2023-100",
+     "why": "The G20 began in 1999 as a forum of finance ministers and central bank governors. Digital public infrastructure was a priority of India's presidency."
     }
    ]
   },
@@ -41,16 +39,7 @@
     "India's **Carbon Credit Trading Scheme** is listed in the EU's draft CBAM framework, so carbon costs paid in India are adjusted.",
     "The EU removes tariffs on nearly 96% of the tariff lines India exports in the **marine** sector."
    ],
-   "kind": "Trade deal",
-   "pyq": "EU asked 2024, 2026",
-   "pyqs": [
-    {
-     "id": "2026-100"
-    },
-    {
-     "id": "2024-95"
-    }
-   ]
+   "kind": "Trade deal"
   },
   {
    "sec": "Economy",
@@ -67,10 +56,12 @@
    "pyq": "Asked 2017, 2020",
    "pyqs": [
     {
-     "id": "2017-11"
+     "id": "2017-11",
+     "why": "The committee has six members and the RBI Governor chairs it, so 2 and 3 are wrong."
     },
     {
-     "id": "2020-57"
+     "id": "2020-57",
+     "why": "An expansionist policy makes money cheaper. Raising the Marginal Standing Facility rate does the opposite."
     }
    ]
   },
@@ -85,13 +76,7 @@
     "The **National Board for Wildlife** is chaired by the Prime Minister; its **Standing Committee** by the Environment Minister (background).",
     "Any project inside a sanctuary or national park needs the Standing Committee's nod (background)."
    ],
-   "kind": "Body",
-   "pyq": "Asked 2020: Cauvery basin",
-   "pyqs": [
-    {
-     "id": "2020-73"
-    }
-   ]
+   "kind": "Body"
   },
   {
    "sec": "S&T",
@@ -104,13 +89,7 @@
     "Cells that are **more than minimally manipulated** are treated as **new drugs** and need approval from the **CDSCO**.",
     "The National Medical Commission's ethics board had also said stem cells should not be used to treat autism."
    ],
-   "kind": "Regulation",
-   "pyq": "Asked 2020",
-   "pyqs": [
-    {
-     "id": "2020-44"
-    }
-   ]
+   "kind": "Regulation"
   },
   {
    "sec": "S&T",
@@ -125,13 +104,11 @@
     "NASA's planned **Habitable Worlds Observatory** will look for such signs on rocky exoplanets."
    ],
    "kind": "Space term",
-   "pyq": "Asked 2015, 2018",
+   "pyq": "Asked 2015: Goldilocks Zone",
    "pyqs": [
     {
-     "id": "2015-45"
-    },
-    {
-     "id": "2018-58"
+     "id": "2015-45",
+     "why": "The Goldilocks Zone is the distance from a star at which water can stay liquid on a planet."
     }
    ]
   },
@@ -145,16 +122,7 @@
     "It covers apps that identify users by mobile number, such as WhatsApp, Telegram and Signal.",
     "**Post-quantum cryptography (PQC)**: encryption designed to resist attacks by quantum computers. Microsoft moved its PQC deadline from 2029 to the end of 2027."
    ],
-   "kind": "Tech term",
-   "pyq": "Asked 2025, 2026: quantum",
-   "pyqs": [
-    {
-     "id": "2026-74"
-    },
-    {
-     "id": "2025-47"
-    }
-   ]
+   "kind": "Tech term"
   },
   {
    "sec": "Economy",
@@ -168,13 +136,11 @@
     "Indian households and temples hold an estimated **30,000-35,000 tonnes** of gold; recycling it can reduce imports."
    ],
    "kind": "Term",
-   "pyq": "Asked 2016, 2023: gold",
+   "pyq": "Asked 2016: gold schemes",
    "pyqs": [
     {
-     "id": "2016-71"
-    },
-    {
-     "id": "2023-86"
+     "id": "2016-71",
+     "why": "Both schemes aimed to use idle household gold and cut imports. Foreign investment was not a purpose."
     }
    ]
   },
@@ -192,13 +158,16 @@
    "pyq": "Asked 2012, 2013, 2021",
    "pyqs": [
     {
-     "id": "2013-25"
+     "id": "2012-51",
+     "why": "The Gram Sabha's recommendation is needed for minor minerals, not for any mineral, so 3 is wrong."
     },
     {
-     "id": "2012-51"
+     "id": "2013-25",
+     "why": "PESA gives self-governance within the State. It does not create autonomous regions; that is the Sixth Schedule."
     },
     {
-     "id": "2021-84"
+     "id": "2021-84",
+     "why": "The nodal ministry for the Forest Rights Act is Tribal Affairs."
     }
    ]
   },

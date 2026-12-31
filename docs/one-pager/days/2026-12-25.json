@@ -19,10 +19,12 @@
    "pyq": "Asked 2018, 2020: IAEA safeguards",
    "pyqs": [
     {
-     "id": "2020-55"
+     "id": "2020-55",
+     "why": "Reactors that run on imported uranium are under safeguards; those on Indian uranium are not."
     },
     {
-     "id": "2018-33"
+     "id": "2018-33",
+     "why": "The Additional Protocol covers civilian reactors only. It does not open military sites or give membership of the Nuclear Suppliers Group."
     }
    ]
   },
@@ -41,10 +43,12 @@
    "pyq": "Asked 2025, 2026",
    "pyqs": [
     {
-     "id": "2026-60"
+     "id": "2026-60",
+     "why": "Rare earths are 17 elements, not 13, so 4 is wrong. India is not the second-largest miner, so 2 is wrong."
     },
     {
-     "id": "2025-81"
+     "id": "2025-81",
+     "why": "Screens use rare earths because some of them glow (phosphorescence), so II explains I."
     }
    ]
   },
@@ -75,7 +79,8 @@
    "pyq": "Asked 2017: who must report",
    "pyqs": [
     {
-     "id": "2017-85"
+     "id": "2017-85",
+     "why": "Service providers, data centres and body corporates must all report."
     }
    ]
   },
@@ -105,10 +110,12 @@
    "pyq": "Asked 2019, 2022",
    "pyqs": [
     {
-     "id": "2022-100"
+     "id": "2022-100",
+     "why": "Acid rain comes from sulphur dioxide and nitrogen oxides, not from carbon monoxide or ozone."
     },
     {
-     "id": "2019-35"
+     "id": "2019-35",
+     "why": "Burning residue gives off all four."
     }
    ]
   },
@@ -127,7 +134,8 @@
    "pyq": "Asked 2022: Banks Board Bureau",
    "pyqs": [
     {
-     "id": "2022-64"
+     "id": "2022-64",
+     "why": "The RBI Governor did not chair it, so 1 is wrong. The Financial Services Institutions Bureau has since replaced it."
     }
    ]
   }

@@ -62,14 +62,14 @@ The user's correction: "asked before" does not make a topic important now. A top
 
 **What the data says** (`pyq-analysis/data/final.json`, 500 questions of 2022-26):
 - About 62% are static, 19% 'triggered' (the question is on a fixed concept next to the news) and 18% 'direct' (the question is on the new named thing itself).
-- Every news-linked question came from news in the 18 months before the exam: 0-3 months 8%, 3-6 months 20%, 6-12 months 41%, 12-18 months 31%. Nothing older.
+- Of the news-linked questions with a dated Hindu article, the lead time was: 0-3 months 8%, 3-6 months 20%, 6-12 months 41%, 12-18 months 31%. **The search only covered 18 months**, so this says nothing about older news.
 - What the trigger was: something new or first (launch, new body, new site, new member) 24%; a law, policy or Cabinet approval 16%; a war, crisis or disaster 15%; a summit 11%; a report or index 9%; a court ruling 5%.
-- A theme comes back only when fresh news triggers it again, and then from a different side. Hydrogen: blended CNG (2019), uses (2023), fuel-cell emissions (2024), the national mission (2026). Aviation: fuel feedstocks (2024), the Montreal Convention and black boxes (2026). No fact was asked twice.
+- A theme often returns from a different side: hydrogen was blended CNG (2019), uses (2023), fuel-cell emissions (2024), the national mission (2026). **But the same fact can repeat**: who makes the rules on minor minerals was asked in 2019 and again in 2025. (An earlier version of this file said no fact was asked twice. That was wrong.)
 
 **Rules for the daily page**
 1. **Fresh-trigger test.** Make a Prelims item only where today's paper has something new: a first, a launch, a law passed or amended, a notification, a new report or ruling, a crisis on the map. Routine statements, yearly reports with nothing new, and politics are a quick fact at most.
 2. **Write both halves.** The new thing's own facts (name, Ministry, numbers, dates) and the fixed facts next to it (definition, body, Article, place, mechanism).
-3. **A spent angle is spent.** If the theme was asked, say which side in `pyq` ("Asked 2024: feedstocks") and write the other sides.
+3. **Asked before is neither a reason to pick nor a reason to drop.** The fresh trigger decides. If the theme was asked, name the side in `pyq` ("Asked 2024: feedstocks"), write the other sides too, and keep the asked fact on the card when today's news touches that very fact.
 4. **Rank `top`** by how new the trigger is and how large the fixed concept under it is, not by how often the theme was asked.
 5. **Every line must be worth remembering.** No lines about the page itself, no '(background)' tags, no 'UPSC angle'. `why` starts with "New:" and says what changed.
 6. **Three layers.** `pts`: 3-5 lines to memorise. Dotted words: abbreviations and Articles explained from `docs/one-pager/glossary.json` on hover or tap (`gloss.js`); add every new abbreviation, body or Article you use, with `f` (full form), `t` (text; "- " lines are bullets), optional `a` (aliases) and `n` (topic note file). `more`: the full concept for the side panel, as a list of lines ("## heading", "- bullet", paragraph) covering what it is, how it works, traps, and "For Mains" keywords.
@@ -83,3 +83,13 @@ The user's correction: "asked before" does not make a topic important now. A top
 **State of the older pages (30 Dec 2026, night).** Every Prelims item on 18-28 Dec now has a `kind` tag, and 74 of the 101 items have `pyq` + `pyqs` (real past questions on the same or the neighbouring concept; no `why` lines yet). 27, 28 and 30 Dec also have `more` (full-concept panels); 18-26 Dec do not. None of 18-28 Dec was re-picked by the fresh-trigger test; their topics are as chosen earlier.
 
 **29 Dec 2026 page** was added on 30 Dec from the user's `~/Desktop/news-paper` folder, on the current method (panels, `pyqs` with `why`, glossary). Glossary terms are not underlined inside item titles (h3), because the title row is a flex box and broke. Note decisions that day: 'Shipping and ports' reached 3 logged days but gets no note yet, since only 26 Dec had real news and Sagarmala and Vizhinjam were both asked in 2026; 'Coaching regulation' still gets none.
+
+## Past-question links and checks (31 Dec 2026, after an outside audit)
+
+- **Link test.** Add a `pyqs` link only when the question is on the same named thing or the same mechanism as the card. Read the whole question first. A keyword that appears only in a wrong option, or a question from the same broad field, is not a link. On 31 Dec, 39 loose links were removed (example: an exoplanet card linked to a question on cyberattacks).
+- **Answerable test.** After reading the card and the `why` line, the reader must be able to answer the linked question. If the card lacks the fact, add it (the Interpol card listed two notices when the question needed four).
+- **Five checks for every card:** what changed; the concept under it; the authority, mechanism or place; the false statement UPSC could write; the fact that defeats it.
+- **Sources beyond The Hindu.** Of the 184 news-linked questions of 2022-26, 6 were found only in PIB, 4 of them in 2026. When a card is about a scheme, Bill or launch, check the PIB release or the Ministry's page for exact numbers.
+- **Answer keys.** 2025 answers were corrected to UPSC's official key on 31 Dec (Q2, 3, 32, 64, 83, 97, Series A). Other years have not been checked against an official key; the 2026 provisional key is no longer on upsc.gov.in. Say so if an answer looks doubtful.
+- **Not a prediction score.** "92%" in `pyq-analysis/` is how often a Hindu article was found after the exam for a question already known. It does not measure how well these pages predict questions.
+- **Real test.** Each day page is fixed in git on its date. After Prelims 2027, score every question against pages published before the exam: answerable, helps eliminate, topic only, missed. Never edit old picks to improve the score; corrections of fact are fine.

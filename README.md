@@ -25,8 +25,8 @@ Daily newspaper revision for the UPSC Civil Services exam, built on an analysis 
 ## Key findings from the PYQ analysis
 
 - 494 of 1,500 questions (33%) had a news hook; 37–40% in 2023–2026.
-- A The Hindu article was found for 92% of linked questions, a PIB release for 47%.
-- Most news-linked questions came from news 6–18 months before the exam (43% from 6–12 months, 31% from 12–18 months), so every item is written to stay useful a year later.
+- A The Hindu article was found for 92% of linked questions, a PIB release for 47%. This is a look-back figure, not a measure of how well the daily pages predict questions.
+- Most news-linked questions came from news 6–18 months before the exam (43% from 6–12 months, 31% from 12–18 months), so every item is written to stay useful a year later. The search covered only the 18 months before each exam.
 - Share of questions that are news-linked, by subject (2022–26): International Relations 70%, Science & Tech 56%, Environment 44%, Economy 40%, Polity about 30%. History and Art & Culture almost never.
 - UPSC asks about the institution, Act, Article, publisher, place or mechanism *behind* the news, not the headline.
 
