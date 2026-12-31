@@ -73,6 +73,8 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 
 <div class="upd">
 
+**31 Dec 2026.** The session ended on December 30 after seven sittings (seven Bills passed by the Lok Sabha, eight by the Rajya Sabha). A record 154 private members' Bills came in on December 24. The Railways (Amendment) Bill was passed hours after the Minister said it would only be introduced; an editorial says important Bills need committee scrutiny. The GI Amendment Bill is still pending in the Lok Sabha. The Trinamool Congress wants an open, manual ballot for Zero Hour notices.
+
 **30 Dec 2026.** Passed: Railways (Amendment) Bill, National Anti-Doping (Amendment) Bill; the Rajya Sabha passed the Geographical Indications Amendment Bill. Sent to a Standing Committee: Motor Vehicles (Amendment) Bill (points system for traffic offences) and National Highways (Amendment) Bill.
 
 **29 Dec 2026.** The Rajya Sabha passed the Railways (Amendment) Bill amid a walkout; the Opposition objected to Clause 3, which lets the Centre exempt a railway from the Act and name any 'person' to run it. It also returned three GST amendment Bills to the Lok Sabha. The Motor Vehicles and National Highways (Amendment) Bills were introduced.

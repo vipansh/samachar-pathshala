@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-31",
+ "paper": "The Hindu, Delhi edition",
+ "takeaway": "New bodies and rules lead today: the Delimitation Commission, the National Sports Board, the CAFE-3 car norms and the RBI's stability report. The Cuba strikes raise one legal question: when may a state use force?",
+ "recall_from": "2026-12-28",
+ "prelims": [
+  {
+   "sec": "Polity",
+   "kind": "New body",
+   "pyq": "Asked 2012, 2024",
+   "top": true,
+   "title": "The Delimitation Commission is formed",
+   "why": "New: constituted on December 30 under the Delimitation Act, 2026, for two years.",
+   "pts": [
+    "**Chairperson**: a retired **Supreme Court judge** (Justice S.C. Sharma). Ex officio members: the **Chief Election Commissioner** and the **State Election Commissioner** of the State concerned.",
+    "**Associate members**: 5 Lok Sabha members and 5 MLAs from each State. They have **no vote** and cannot sign its decisions.",
+    "**107th Amendment**: ceiling of the Lok Sabha **550 to 850** (815 from States, 35 from Union Territories); of a State Assembly **500 to 650**.",
+    "Seats rise by **50%** everywhere. Each State's share stays frozen till **2051**.",
+    "Its orders have the force of law. No court or House can change them."
+   ],
+   "more": [
+    "## The steps",
+    "- It publishes draft proposals, invites objections, holds public hearings and then issues final orders in the Gazette.",
+    "- The orders are laid before the Lok Sabha and the Assemblies, which cannot modify them.",
+    "## The Articles",
+    "- Article 81: composition of the Lok Sabha.",
+    "- Article 82: readjustment of Lok Sabha seats after a census.",
+    "- Article 170: composition of State Assemblies.",
+    "- Article 329(a): courts cannot question a delimitation law.",
+    "## Commissions so far",
+    "1952, 1963, 1973, 2002 and now 2026. So the answer to 'how many till 2023' was four.",
+    "## Two different exercises",
+    "- **Apportionment**: how many seats each State gets. This stays frozen.",
+    "- **Delimitation**: where the boundaries run inside a State. This will be redrawn, on the 2011 Census.",
+    "## Traps",
+    "- The Election Commission does not carry out this delimitation. Its head is one member of a separate Commission.",
+    "- The Bill was numbered the 132nd; the Act is the 107th Amendment.",
+    "- One-third reservation for women starts with this delimitation, not before it.",
+    "- In 2024 the Supreme Court said a court may still step in if a delimitation order is plainly arbitrary and against constitutional values.",
+    "## For Mains",
+    "Keywords: one person one vote, federal balance, gerrymandering, non-justiciable orders, transparency of criteria."
+   ],
+   "pyqs": [
+    {
+     "id": "2024-71",
+     "why": "Four: 1952, 1963, 1973 and 2002. The 2026 Commission is the fifth."
+    },
+    {
+     "id": "2012-4",
+     "why": "Both are right. The orders have the force of law. They are only laid before the House, which cannot change them."
+    }
+   ]
+  },
+  {
+   "sec": "Polity",
+   "kind": "New regulator",
+   "pyq": "",
+   "top": true,
+   "title": "National Sports Board",
+   "why": "New: federations had to match their rules to the National Sports Governance Act, 2025 by December 31.",
+   "pts": [
+    "The **National Sports Board** recognises national sports federations. Without its recognition a federation loses its standing.",
+    "The **National Sports Tribunal** hears sports disputes, including challenges to the Board's orders. Appeals go to the **Supreme Court**.",
+    "A federation's executive committee has at most **15 members**, with at least **four women** and **two outstanding sportspersons**.",
+    "The Board's regulations need the approval of the **Sports Ministry**."
+   ],
+   "more": [
+    "## What the Act does",
+    "It turns the old Sports Code, which was only a set of guidelines, into law. It covers the National Olympic Committee, the National Paralympic Committee and the national and regional federations.",
+    "## The three bodies",
+    "- **National Sports Board**: recognition, suspension and oversight of federations.",
+    "- **National Sports Tribunal**: a chairperson who is or was a Supreme Court judge or a High Court Chief Justice, and two members. It has the powers of a civil court.",
+    "- **National Sports Election Panel**: supplies officers to run federation elections.",
+    "## Sports in the Constitution",
+    "Sports is in the **State List** (Entry 33).",
+    "## Traps",
+    "- Appeals from the Tribunal go to the Supreme Court, not a High Court. Where international rules require it, the case goes to the Court of Arbitration for Sport in Switzerland.",
+    "- Sports clubs, academies and district associations are outside the Act.",
+    "- Federations finish their present four-year terms; the Act does not work backwards.",
+    "## For Mains",
+    "Keywords: autonomy versus accountability, athlete representation, statutory regulator, conflict of interest, Olympic Charter."
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Report",
+   "pyq": "Asked 2016, 2018",
+   "top": true,
+   "title": "Financial Stability Report",
+   "why": "New: the December 2026 report finds banks strong but warns on gold loans, cyber attacks and AI.",
+   "pts": [
+    "Published by the **RBI** twice a year. It gives the view of a sub-committee of the **FSDC**.",
+    "The **FSDC** is headed by the **Union Finance Minister**; the sub-committee by the **RBI Governor**.",
+    "Bad loans (**gross NPA**) fell to **1.6%** in September 2026. **Capital adequacy** was **17.6%**, against a minimum of 9%.",
+    "A **stress test** asks whether banks would stay above the minimum in a severe downturn. They would.",
+    "World spending on AI: about $800 billion in 2026 and $3-4 trillion by 2030, much of it on **debt**."
+   ],
+   "more": [
+    "## FSDC",
+    "- Financial Stability and Development Council, set up in 2010 by a government order. It is **not** a statutory body.",
+    "- Members include the heads of the RBI, SEBI, the insurance regulator and the pension regulator.",
+    "- It watches the whole system (macroprudential supervision) and settles differences between regulators.",
+    "## Terms",
+    "- **Non-performing asset**: a loan on which interest or principal is unpaid for more than 90 days.",
+    "- **Capital adequacy ratio**: a bank's own capital as a share of its risk-weighted loans. The RBI sets the minimum; Basel norms ask for 8%, India for 9%.",
+    "- **Macroprudential**: safety of the whole system. **Microprudential**: safety of one bank.",
+    "## Why gold loans worry the RBI",
+    "They have grown very fast as gold prices rose. If the price falls, the gold may not cover the loan.",
+    "## Traps",
+    "- The **Global** Financial Stability Report is by the International Monetary Fund.",
+    "- The FSDC is not part of NITI Aayog.",
+    "## For Mains",
+    "Keywords: systemic risk, household debt, shared technology providers, private credit, capital buffers."
+   ],
+   "pyqs": [
+    {
+     "id": "2016-56",
+     "why": "It is headed by the Finance Minister (2) and watches the whole financial system (3). It has nothing to do with NITI Aayog, so 1 is wrong."
+    },
+    {
+     "id": "2018-16",
+     "why": "1 describes the ratio correctly. 2 is wrong: the RBI fixes the minimum, not each bank."
+    }
+   ]
+  },
+  {
+   "sec": "Environment",
+   "kind": "Standard",
+   "pyq": "",
+   "top": true,
+   "title": "CAFE-3 fuel norms for cars",
+   "why": "New: notified in September; they apply from April 2027 to March 2032.",
+   "pts": [
+    "**CAFE** limits the **average CO2** of all the cars a company sells in a year. It is not a limit on each car.",
+    "The average must fall from **113 g** per km to about **77-79 g** by 2031-32.",
+    "**Super credit**: each electric car counts as **three** cars, which pulls the average down. Relief also for **E20**, flex-fuel and hybrid cars.",
+    "Companies can **trade credits**. A planned relief for small cars was dropped.",
+    "Framed by the **Bureau of Energy Efficiency** and notified by the **Ministry of Power**."
+   ],
+   "more": [
+    "## CAFE and Bharat Stage are different",
+    "- **CAFE**: fuel use and carbon dioxide; average of a company's sales; Ministry of Power, under the Energy Conservation Act, 2001.",
+    "- **Bharat Stage VI**: harmful pollutants such as nitrogen oxides and particles; every vehicle must pass.",
+    "## The phases",
+    "- Phase 1 from 2017, phase 2 from 2022 (113 g), phase 3 from April 2027.",
+    "## Bureau of Energy Efficiency",
+    "A statutory body under the Ministry of Power (2002). It also runs the star labels on appliances and the energy audit rules.",
+    "## The criticism",
+    "Generous credits may let companies improve petrol engines a little instead of moving to electric cars, and tie transport to sugarcane ethanol. Electric cars are still only 4-5% of car sales; two and three-wheelers lead.",
+    "## Traps",
+    "- The Environment Ministry does not issue CAFE norms.",
+    "- A car can emit more than the limit if the company's average stays within it.",
+    "## For Mains",
+    "Keywords: fleet average, technology neutrality, compliance loophole, battery supply chain, food versus fuel."
+   ]
+  },
+  {
+   "sec": "IR",
+   "kind": "Global law",
+   "pyq": "",
+   "top": true,
+   "title": "When may a state use force?",
+   "why": "New: the US called its strikes on Havana self-defence against Cuba's drones.",
+   "pts": [
+    "**UN Charter, Article 2(4)**: no threat or use of force against another state.",
+    "Two exceptions: approval by the **Security Council**, or self-defence under **Article 51** 'if an armed attack occurs'. Self-defence must be reported to the Council at once.",
+    "**Caroline test** (1837): striking first needs a threat that is instant and overwhelming, leaving no other choice.",
+    "**International Court of Justice**: **Nicaragua v. US** (1986) rejected the US plea of collective self-defence; **Oil Platforms** (Iran v. US, 2003) held the US strikes were not self-defence."
+   ],
+   "more": [
+    "## Three words to keep apart",
+    "- **Self-defence**: an attack has happened.",
+    "- **Pre-emptive**: an attack is about to happen, with credible proof.",
+    "- **Preventive**: an attack may come some day. The Charter gives no such right.",
+    "Even lawful force must be **necessary** and **proportionate**.",
+    "## International Court of Justice",
+    "- The main court of the United Nations, at The Hague. 15 judges with nine-year terms, elected separately by the General Assembly and the Security Council.",
+    "- Only states can be parties, and only if they accept its jurisdiction.",
+    "- The Security Council can enforce its judgments, so a permanent member can block that.",
+    "- It is different from the International Criminal Court, which tries individuals under the Rome Statute.",
+    "## Traps",
+    "- The Charter's word is 'if an armed attack occurs'. It does not mention pre-emptive strikes.",
+    "- Having weapons is not the same as an imminent attack.",
+    "## For Mains",
+    "Keywords: sovereign equality, anticipatory self-defence, imminence, burden of proof, precedent, India's own response to cross-border terror."
+   ]
+  },
+  {
+   "sec": "Environment",
+   "kind": "Court ruling",
+   "pyq": "Asked 2013, 2021",
+   "top": false,
+   "title": "Who is a 'forest dweller'?",
+   "why": "New: the Congress wants the Centre to seek review of a Supreme Court ruling of November 6.",
+   "pts": [
+    "The Forest Rights Act, 2006 needs two things: the person **primarily resides** in the forest **and depends** on it for livelihood.",
+    "The Court: people who only farm there, and live outside or stay for a while, do not qualify. Planned **commercial crops** are not a forest right.",
+    "**Scheduled Tribes**: in occupation before **13 December 2005**. **Other traditional dwellers**: also **75 years** (three generations) of residence.",
+    "The **Gram Sabha** starts the claim; the **Tribal Affairs Ministry** is the nodal ministry."
+   ],
+   "more": [
+    "## The case",
+    "A. John Kennedy v. State of Tamil Nadu, about silk-cotton growers in the Megamalai forests of the Western Ghats.",
+    "## The objection",
+    "A 2008 clarification by the Tribal Affairs Ministry said the dwelling need not be inside the forest boundary. Critics fear that people who live at the forest edge will lose their claims.",
+    "## Rights under the Act",
+    "- Individual: land under cultivation, up to 4 hectares. It can be inherited but not sold.",
+    "- Community: grazing, fishing, minor forest produce such as bamboo and tendu, and protection of the forest.",
+    "- Habitat rights for particularly vulnerable tribal groups.",
+    "## The steps",
+    "Gram Sabha, then Sub-Divisional Committee, then District Level Committee, whose decision is final.",
+    "## Traps",
+    "- The 75-year rule is for non-tribal dwellers only.",
+    "- The Environment Ministry is not the nodal ministry.",
+    "## For Mains",
+    "Keywords: historical injustice, livelihood versus conservation, remedial law, burden of proof on the poor."
+   ],
+   "pyqs": [
+    {
+     "id": "2013-26",
+     "why": "The Gram Sabha starts the process. The Sub-Divisional Committee examines the claim and the District Level Committee takes the final decision."
+    },
+    {
+     "id": "2021-84",
+     "why": "The nodal ministry for the Forest Rights Act is Tribal Affairs."
+    }
+   ]
+  },
+  {
+   "sec": "IR",
+   "kind": "Trade pacts",
+   "pyq": "",
+   "top": false,
+   "title": "Investment promises in India's trade deals",
+   "why": "New: an official said the interim US deal has no penalty if India buys less than $500 billion.",
+   "pts": [
+    "Promised investment in India over 15 years: **EFTA $100 billion**, **New Zealand $20 billion**, **Canada $250 billion**.",
+    "If these are not met, India can **withdraw tariff cuts** (a 'clawback').",
+    "**EFTA**: **Iceland, Liechtenstein, Norway, Switzerland**. It is not the EU.",
+    "The **US** deal is the reverse: India 'intends to purchase' $500 billion of US goods in five years, with no clawback."
+   ],
+   "more": [
+    "## Names of the deals",
+    "- **TEPA**: with EFTA. Signed in 2024, in force since October 2025. The first Indian trade deal with an investment promise.",
+    "- **CEPA**: with Canada; concluded in December 2026, text still being checked. India also has CEPAs with the UAE, Japan and South Korea.",
+    "- **FTA** with New Zealand: in force since October 2026; reviews after 5, 10 and 15 years.",
+    "- **Interim Bilateral Trade Agreement** with the US: 'substantially concluded' on December 14, not signed.",
+    "## Terms",
+    "- **Clawback**: a clause that lets one side take back what it gave.",
+    "- **FDI** counts here; short-term portfolio money does not.",
+    "## Traps",
+    "- Switzerland and Norway are not members of the European Union.",
+    "- The EU deal has no investment promise of this kind.",
+    "## For Mains",
+    "Keywords: enforceable commitments, rebalancing, managed trade, strategic autonomy, supply-chain resilience."
+   ]
+  },
+  {
+   "sec": "S&T",
+   "kind": "Technology",
+   "pyq": "Asked 2018",
+   "top": false,
+   "title": "The solar panel chain",
+   "why": "New: a House panel asks for a production incentive for the early stages, where India is weak.",
+   "pts": [
+    "Order: **polysilicon, ingot, wafer, cell, module**.",
+    "India makes many modules but has **no polysilicon capacity** and little for **ingots and wafers**.",
+    "The present **PLI** scheme (2021) covers **high-efficiency modules**: ₹4,500 crore, then ₹19,500 crore more."
+   ],
+   "more": [
+    "## The five steps",
+    "- **Polysilicon**: very pure silicon made from quartz. It needs a lot of electricity.",
+    "- **Ingot**: silicon melted and cast into a block or rod.",
+    "- **Wafer**: the ingot cut into thin slices.",
+    "- **Cell**: the wafer treated so that light makes a current (the photovoltaic effect).",
+    "- **Module**: cells joined under glass; this is the panel.",
+    "## Why it matters",
+    "China dominates the early steps, so a ban or a price rise there can stop Indian factories.",
+    "## Who sets solar tariffs",
+    "Mostly competitive bidding, adopted by electricity regulators. The Solar Energy Corporation of India runs auctions; it does not fix the tariff.",
+    "## For Mains",
+    "Keywords: import dependence, value-chain gaps, energy security, production-linked incentive, China plus one."
+   ],
+   "pyqs": [
+    {
+     "id": "2018-67",
+     "why": "India has almost no wafer making, so 1 is wrong. Tariffs come from bidding and the regulators, not from the Solar Energy Corporation, so 2 is wrong."
+    }
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Farm data",
+   "pyq": "",
+   "top": false,
+   "title": "Milk: growth at an 18-year low",
+   "why": "New: milk output grew only 2.4% in 2025-26, and prices are rising.",
+   "pts": [
+    "India is the **largest milk producer**, but yield is low: **2,021 kg** a year per animal against a world average of 2,707 kg.",
+    "Buffalo milk fell from **53%** (2007-08) to **43%** (2024-25) of the total; **crossbred cattle** gained.",
+    "**Fodder crops** cover only **3%** of the cropped area; feed is 60-70% of the cost.",
+    "**Lumpy skin disease** (a virus of cattle, spread by insects) hit output."
+   ],
+   "fig": {
+    "src": "figs/2026-12-31-milk.png",
+    "caption": "Yearly change in milk output by type of animal, in % (The Hindu, 31 Dec 2026; National Dairy Development Board and Basic Animal Husbandry Statistics)"
+   },
+   "more": [
+    "## Schemes",
+    "- **Rashtriya Gokul Mission** (2014): to develop and conserve **indigenous** cattle breeds and raise yield through better breeding.",
+    "- **Animal Husbandry Infrastructure Development Fund**: loans for dairy and feed plants.",
+    "- **White Revolution 2.0**: to widen dairy cooperatives; under the Ministry of Cooperation (2021).",
+    "- **Kisan Credit Card** now covers dairy farmers; loans up to ₹5 lakh need no collateral.",
+    "## Background",
+    "- **Operation Flood** (1970) was run by the National Dairy Development Board, Anand, under Verghese Kurien. It built the cooperative network.",
+    "- About 80 million farmers depend on dairying.",
+    "## Traps",
+    "- Lumpy skin disease does not spread to people.",
+    "- Cooperatives buy most in western India; the east lags.",
+    "## For Mains",
+    "Keywords: yield gap, fodder deficit, cooperative coverage, private dairies, women's income, nutrition security."
+   ]
+  },
+  {
+   "sec": "Environment",
+   "kind": "Species",
+   "pyq": "Asked 2012",
+   "top": false,
+   "title": "Cheetah: 63 in India",
+   "why": "New: a record 36 cubs were born in 2026.",
+   "pts": [
+    "Project Cheetah began at **Kuno**, Madhya Pradesh, in **September 2022**. Animals came from **Namibia, South Africa and Botswana**.",
+    "Other sites: **Gandhi Sagar** and **Nauradehi**, both in Madhya Pradesh.",
+    "The cheetah was declared extinct in India in **1952**. The wild **Asiatic cheetah** survives only in **Iran**."
+   ],
+   "more": [
+    "## Facts",
+    "- The first move of a large wild carnivore from one continent to another.",
+    "- Status: the species is Vulnerable; the Asiatic subspecies is Critically Endangered.",
+    "- Cheetahs hunt by day, in open grassland, by speed. They do not roar.",
+    "- Run by the National Tiger Conservation Authority with the Wildlife Institute of India.",
+    "## Traps",
+    "- The animals brought to India are **African** cheetahs, not Asiatic ones.",
+    "- Kuno was first prepared for the Asiatic lion.",
+    "## For Mains",
+    "Keywords: rewilding, grassland conservation, carrying capacity, prey base, community relocation."
+   ],
+   "pyqs": [
+    {
+     "id": "2012-47",
+     "why": "In 2012 the cheetah had been extinct in India since 1952, so 2 is out. The other three live here in the wild."
+    }
+   ]
+  }
+ ],
+ "mains": [
+  {
+   "gs": "GS-II",
+   "title": "Keeping delimitation fair",
+   "why": "An explainer on gerrymandering, as the Commission begins work.",
+   "kw": [
+    "gerrymandering",
+    "packing and cracking",
+    "voter equality",
+    "non-justiciable orders",
+    "public participation"
+   ],
+   "pts": [
+    "**Gerrymandering**: drawing boundaries to help one party. **Packing** crowds a group into a few seats; **cracking** splits it across many.",
+    "Neutral-looking choices can tilt results: which census, how much deviation from the average, which seats are reserved.",
+    "Other countries set limits: the UK allows 5% deviation from the quota, Canada up to 25%.",
+    "Statistics alone cannot prove intent, so the process must be open: publish the criteria, several maps and the reasons."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "Online harm: giving the citizen a voice",
+   "why": "The IT Minister explained the new online safety consultation.",
+   "kw": [
+    "platform accountability",
+    "graded grievance redress",
+    "self-regulation",
+    "safe harbour",
+    "age-appropriate design"
+   ],
+   "pts": [
+    "Gap: the **IT Act, 2000** lets governments order content down, but gives the harmed citizen no direct power.",
+    "Plan: platform first, then a State body, then an independent central body, then courts.",
+    "Harms: intimate images shared without consent, doxxing, impersonation, digital arrest, child abuse material.",
+    "Caution: rules on VPN records must be weighed against privacy and free speech."
+   ]
+  },
+  {
+   "gs": "GS-III",
+   "title": "Climate change as an economic problem",
+   "why": "A year-end review: 2026 was about 1.47°C above pre-industrial levels.",
+   "kw": [
+    "climate inflation",
+    "carbon border tax",
+    "climate finance",
+    "unit economics",
+    "just transition"
+   ],
+   "pts": [
+    "**Farm**: rain was 87% of the long-period average; costly imported fertiliser added to the shock and food prices rose.",
+    "**Trade**: the EU's **CBAM** began charging in January 2026. India's carbon price is too low to offset it.",
+    "**Energy**: peak demand hit a record **270.8 GW** in May.",
+    "**Policy gap**: biogas targets ran ahead of feedstock, buyers and waste sorting. Targets alone do not make a market."
+   ]
+  }
+ ],
+ "quick": [
+  "**Drought**: the State declares it, using the Centre's Drought Manual, 2020 (rain, dry spells, vegetation, soil moisture, groundwater, reservoirs, sown area). Tamil Nadu: 30 districts severe, 8 moderate.",
+  "**Private members' Bills**: 154 introduced on December 24, a Lok Sabha record. The GI Amendment Bill has passed only the Rajya Sabha; it is pending in the Lok Sabha.",
+  "**Maoist violence**: reported from 16 police stations in 7 districts in 2026, down from 119 in 32 districts in 2025.",
+  "**Stablecoin**: a crypto token tied to a currency; USDT (Tether) follows the US dollar. Delhi Police traced ₹8,000 crore of suspected fraud money in it.",
+  "**Yes Bank**: Japan's SMBC will put in up to ₹53,180 crore and hold about 62%, with an open offer for 26%.",
+  "**COP-31** met at Antalya, Türkiye. The Union Budget gave ₹20,000 crore over five years for carbon capture (CCUS).",
+  "**Kashmir's glaciers** shrank by nearly 29% in area between 1980 and 2018.",
+  "**Yarlung Zangbo**: the Brahmaputra's name in Tibet, where China is building a large dam upstream of Arunachal Pradesh.",
+  "**Assam** is the second State, after Gujarat, with a district-wise greenhouse gas inventory.",
+  "Places: **Jazan** (Saudi port on the Red Sea, tanker hit by drones); **Drass** (Ladakh, avalanche deaths); **Senkaku Islands** (claimed by China, held by Japan)."
+ ],
+ "recall": [
+  {
+   "q": "China's Tianwen-4 will land on which moon, and what are Jupiter's four large moons?",
+   "a": "Callisto. Io, Europa, Ganymede and Callisto; Callisto is the outermost."
+  },
+  {
+   "q": "True or false: the western hoolock gibbon is one of several ape species found in India.",
+   "a": "False. It is India's only ape. It is endangered; Barekuri village in Tinsukia, Assam, is known for it."
+  },
+  {
+   "q": "How many Ramsar sites and UNESCO World Heritage sites does India have?",
+   "a": "103 Ramsar sites and 45 World Heritage sites."
+  },
+  {
+   "q": "What two things must a State prove for reservation in jobs under Article 16(4)?",
+   "a": "That the class is socially backward, and that it is not adequately represented in the services. Each needs its own data."
+  },
+  {
+   "q": "True or false: the 10% quota under Article 16(6) also needs proof of inadequate representation.",
+   "a": "False. That condition is only in Article 16(4). Article 16(6) came with the 103rd Amendment for Economically Weaker Sections."
+  },
+  {
+   "q": "What does the most-favoured-nation rule say, and what is the main exception?",
+   "a": "A WTO member must give every member the tariff it gives any one of them. A trade agreement covering 'substantially all trade' is the exception."
+  },
+  {
+   "q": "Which two technologies does barrier-free tolling use, and where did it start in India?",
+   "a": "FASTag (RFID) and number-plate cameras (ANPR). At Choryasi on NH-48, Gujarat, in May 2026."
+  },
+  {
+   "q": "True or false: a discussion under Rule 193 ends with a vote.",
+   "a": "False. It is a short-duration discussion with no motion and no vote; the Minister replies at the end."
+  },
+  {
+   "q": "Great Nicobar: where is the new port, which two tribes live on the island, and which turtle nests there?",
+   "a": "Galathea Bay; the Nicobarese and the Shompen; the leatherback turtle."
+  },
+  {
+   "q": "Which body banned rat-hole mining, and in which year?",
+   "a": "The National Green Tribunal, in 2014."
+  }
+ ]
+}

@@ -69,6 +69,8 @@ In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in 
 
 <div class="upd">
 
+**31 Dec 2026.** The Calcutta High Court called the post-mortem report on Rubel Sheikh inadequate and set up a team of three forensic experts to report by January 4. It ordered the police to preserve CCTV footage and to state whether the weapon was seized and tested.
+
 **30 Dec 2026.** Left trade unions held a transport strike in West Bengal over the police shooting of truck driver Rubel Sheikh on December 25, the seventh such death since May.
 
 **29 Dec 2026.** The Calcutta High Court ordered a Criminal Investigation Department probe into the police shooting of truck driver Rubel Sheikh, with a report in 10 days. It declined a second post-mortem for now.

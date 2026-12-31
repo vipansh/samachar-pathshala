@@ -21,6 +21,15 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 - **Canada facts for pairs:** G7, G20, NATO, Commonwealth, CPTPP and USMCA member; Arctic Council; Ottawa capital, Toronto largest city; longest international border (with the US, PYQ 2024); third-largest oil reserves (oil sands). Indian diaspora about 1.8 million; largest source of international students to Canada until 2024 caps.
 - **Protected and sensitive:** dairy, poultry, wheat, rice, maize, millets, honey, kabuli chana, green peas kept out by India (Goyal, 22 Dec); Canada keeps supply-managed dairy.
 
+### India's trade deals side by side
+
+| Partner | Status | Promise |
+|---|---|---|
+| **EFTA** (Iceland, Liechtenstein, Norway, Switzerland) | TEPA, in force since October 2025 | $100 bn investment in 15 years ($50 bn in the first 10) |
+| **New Zealand** | FTA, in force since October 2026 | $20 bn in 15 years; reviews at 5, 10 and 15 years |
+| **Canada** | CEPA, concluded December 2026 | $250 bn in 15 years |
+| **United States** | Interim deal, 'substantially concluded' on December 14, 2026; not signed | None. India intends to buy $500 bn of US goods in 5 years |
+
 ## 2. Past questions
 
 <div class="pyq">
@@ -69,6 +78,8 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 ## Updates (newest first)
 
 <div class="upd">
+
+**31 Dec 2026.** **Clawback.** A Commerce Ministry official said India can withdraw tariff cuts if Canada, the EFTA states or New Zealand miss their investment promises. The interim US deal has no such clause: India only 'intends to purchase' $500 billion of US goods in five years, subject to availability and price.
 
 **25 Dec 2026.** Textile exporters: Canadian duties of 16-18% go to zero, which the Cotton Textiles Export Promotion Council calls a 'tipping point'.
 

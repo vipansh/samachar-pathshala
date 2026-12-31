@@ -62,7 +62,7 @@ button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:
 
   function apply(root) {
     if (!RX || !root) return;
-    const skip = '.qb:not(.done),.g,a,button,script,style,summary,h1,h2,h3,.tag,.pq,nav,header,#gp h4';
+    const skip = '.qb:not(.done),.kw,.g,a,button,script,style,summary,h1,h2,h3,.tag,.pq,nav,header,#gp h4';
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
       acceptNode: n => (!n.parentElement || n.parentElement.closest(skip) || !RT.test(n.nodeValue)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
     });

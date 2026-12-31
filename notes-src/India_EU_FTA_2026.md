@@ -73,6 +73,8 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 
 <div class="upd">
 
+**31 Dec 2026.** A year-end review says the EU's CBAM entered its charging phase in January 2026. The EU takes about 11.5% of India's goods trade, and Indian iron and steel exporters face the largest bills because India's carbon price is far lower.
+
 **26 Dec 2026.** CBAM comparison: the UK's own CBAM starts January 1, 2027. It deducts what exporters pay under India's Carbon Credit Trading Scheme but does not treat the scheme as equivalent. India's CBAM-covered exports to the UK were $761 million in 2025.
 
 **25 Dec 2026.** Textile exporters: EU duty of about 12% goes to zero. Textile and apparel exports were $34 bn in 2025-26 and may reach almost $40 bn this year; industry wants stable policy and competitive raw-material prices.

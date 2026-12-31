@@ -69,6 +69,8 @@ In the news 18–26 Dec 2026 (Ganga Water Treaty lapses; extradition demand; Awa
 
 <div class="upd">
 
+**31 Dec 2026.** Bangladesh began a nationwide operation by the Army, police and special forces after violence since December 26 left at least 17 dead. Prime Minister Tarique Rahman vowed to protect the country's sovereignty.
+
 **30 Dec 2026.** Ms. Hasina was turned back at Petrapole-Benapole on December 28. Dhaka summoned High Commissioner Dinesh Trivedi and called the event 'carefully staged'; India said extradition needs processing at several levels, including judicial, and that her voluntary return is the 'obvious course'. Indian officials cited the International Covenant on Civil and Political Rights (Bangladesh joined in 2000), under which a state must let its nationals return. At least 17 people have died in violence since Saturday. The editorial warns India against tying its policy to one leader.
 
 **29 Dec 2026.** Ms. Hasina crossed the Indian side at Petrapole on December 28, met closed gates and a hostile crowd at Benapole, and went back within an hour. Indian immigration stamped a passport Dhaka says it had cancelled; India says it had no written notice. India's view: she came legally in August 2024 at Bangladesh's request, and extradition does not apply to someone returning of her own free will. Dhaka says it will take her only under the 2013 extradition treaty, which lets either side refuse for offences of a 'political character'.

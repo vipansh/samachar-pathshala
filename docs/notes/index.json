@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "US strikes on Cuba: the law on use of force",
+  "html": "US_Strikes_Cuba_Use_of_Force_2026.html",
+  "tags": [
+   "IR",
+   "UN Charter",
+   "places"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Reservation in public jobs: Article 16 and the Tamil Nadu case",
+  "html": "Reservation_Article_16_2026.html",
+  "tags": [
+   "Polity",
+   "reservation",
+   "rights"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
   "date": "2026-12-30",
   "title": "Fifth and Sixth Schedules: Ladakh's demand and tribal self-rule",
   "html": "Fifth_Sixth_Schedule_Ladakh_2026.html",
@@ -19,7 +41,7 @@
    "schemes",
    "rural"
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-28",
@@ -30,7 +52,7 @@
    "police",
    "rights"
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-26",
@@ -41,7 +63,7 @@
    "borders",
    "rivers"
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-25",
@@ -61,7 +83,7 @@
    "Economy",
    "S&T"
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-25",
@@ -71,7 +93,7 @@
    "Geography",
    "Environment"
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-23",
@@ -81,7 +103,7 @@
    "Polity",
    "ECI"
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-23",
@@ -92,7 +114,7 @@
    "Environment",
    "federalism"
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-23",
@@ -102,7 +124,7 @@
    "Polity",
    "Society"
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-23",
@@ -112,7 +134,7 @@
    "Polity",
    "Parliament"
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-22",
@@ -123,7 +145,7 @@
    "S&T",
    "disaster management"
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-22",
@@ -133,7 +155,7 @@
    "Polity",
    "Constitution"
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-22",
@@ -143,7 +165,7 @@
    "Polity",
    "federalism"
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-20",
@@ -165,7 +187,7 @@
    "Economy",
    "trade deals"
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-31"
  },
  {
   "date": "2026-12-20",
@@ -177,6 +199,6 @@
    "trade deals",
    "CBAM"
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-31"
  }
 ]

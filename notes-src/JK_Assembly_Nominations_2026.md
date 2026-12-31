@@ -67,6 +67,8 @@ In the news 18–22 Dec 2026 (L-G's nominations of Dec 15; majority mark 45 to 4
 
 <div class="upd">
 
+**31 Dec 2026.** The J&K High Court allowed the Lieutenant-Governor and the Union of India to become parties in the petitions against the five nominations of December 15, and issued notices.
+
 **26 Dec 2026.** Congress wants the Speaker to withhold the oath from the five nominees while a PIL on the L-G's power is pending in the High Court. BJP's Sunil Sharma cites Section 24 of the 2019 Act: members take oath before the L-G or a person he appoints. A parallel in Ladakh: the L-G nominated 13 members with voting rights to five hill councils, where the Congress won 50 of 97 seats.
 
 **25 Dec 2026.** NC president Farooq Abdullah led a petition in the J&K High Court. It says the L-G used a 'non-existent constitutional power' by nominating without the aid and advice of the Council of Ministers. It argues that the 2019 Act has no clause, unlike Delhi and Puducherry, for sending an L-G and Cabinet disagreement to the President, so J&K's L-G is closest to a State Governor.

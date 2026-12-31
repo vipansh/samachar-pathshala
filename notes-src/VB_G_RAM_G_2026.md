@@ -69,6 +69,8 @@ In the news 18–26 Dec 2026 (work fell in drought-hit panchayats; 25 days of wo
 
 <div class="upd">
 
+**31 Dec 2026.** Tamil Nadu set aside ₹3,000 crore for work under the scheme and wants about 20 lakh person-days by March 31. Its own Vetri 150 scheme adds 25 days to the 125 guaranteed.
+
 **25 Dec 2026.** The Centre added 50 days of work in notified drought areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. Because States must observe the 60-day pause (Sec 6), little time may remain to use the extra days before March 31.
 
 **20 Dec 2026.** The NREGA Sangharsh Morcha said the Act has given 25 days of work on average against the 125-day guarantee.

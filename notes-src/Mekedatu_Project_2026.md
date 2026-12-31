@@ -19,7 +19,9 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 - **The river:** rises at **Talakaveri** (Brahmagiri, Kodagu); 800 km; tributaries Hemavati, Kabini, Shimsha, Arkavathi (joins at Mekedatu), Bhavani, Noyyal, Amaravati; **Hogenakkal** falls at the TN border; delta at Poompuhar; dams **KRS** (Karnataka), **Mettur** (TN, 1934). It is a rain-fed peninsular river with both south-west and north-east monsoon flows.
 - **Protected areas in the basin (PYQ 2020):** Nagarhole and Bandipur NPs, Wayanad WLS, Sathyamangalam TR, **Cauvery WLS** (Karnataka; grizzled giant squirrel, **blue-finned mahseer**, PYQ 2019), Mudumalai, Nilgiris BR.
 - **Wildlife clearance mechanism:** Wildlife (Protection) Act, 1972, **Sec 5A**: NBWL chaired by the **PM**, Standing Committee by the **Environment Minister**; any project inside a sanctuary or national park needs its nod and, after Goa Foundation (2013), SC-era conditions. Survey permission is distinct from project clearance (EIA Notification 2006; forest clearance under the Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980 as amended 2023).
-- **Related disputes (matching-pair fodder):** Krishna (Almatti; KWDT-II 2010), Godavari, Mahadayi (Karnataka–Goa, 2018), Ravi–Beas (Punjab–Haryana, SYL), Vamsadhara, Mahanadi (Odisha–Chhattisgarh, 2018 tribunal). The **ISRWD (Amendment) Bill 2019** proposed one standing tribunal with benches and a Dispute Resolution Committee.
+- **Mahanadi (Odisha and Chhattisgarh):** Odisha, downstream, objects to barrages built upstream. A tribunal was set up in 2018 under the Inter-State River Water Disputes Act, 1956. The Hirakud dam is on this river in Odisha.
+- **Who does what on the Cauvery:** the Regulation Committee gives directions on releases; the Management Authority reviews them; the tribunal's award of 2007, as changed by the Supreme Court in 2018, fixes the shares.
+- **Related disputes:** Krishna (Almatti; KWDT-II 2010), Godavari, Mahadayi (Karnataka–Goa, 2018), Ravi–Beas (Punjab–Haryana, SYL), Vamsadhara, Mahanadi (Odisha–Chhattisgarh, 2018 tribunal). The **ISRWD (Amendment) Bill 2019** proposed one standing tribunal with benches and a Dispute Resolution Committee.
 
 ## 2. Past questions
 
@@ -67,6 +69,8 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 ## Updates (newest first)
 
 <div class="upd">
+
+**31 Dec 2026.** The Cauvery Water Management Authority upheld the regulation committee's direction: Karnataka must ensure the fixed flow at **Biligundlu**, the inter-State gauge, till January 19. Karnataka says its reservoirs hold 34.95 tmc ft against a need of 42; Tamil Nadu claims a backlog of 12.61 tmc ft. **Mahanadi:** the Union Home Minister met the Odisha and Chhattisgarh Chief Ministers; Naveen Patnaik wants the Central Water Commission's report made public, 1.74 million acre-feet of non-monsoon flow, and a halt to Chhattisgarh's barrages.
 
 **29 Dec 2026.** Tamil Nadu's all-party meeting asked the Centre not to clear any project without the consent of all Cauvery States, and to cancel the wildlife board's permission for 20 borewells. A delegation led by the Chief Minister will meet the Prime Minister. Karnataka's Chief Minister said he is ready to talk and that the State releases its 177 tmcft share every year.
 

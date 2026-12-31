@@ -101,3 +101,8 @@ The user's correction: "asked before" does not make a topic important now. A top
 - **Do not leak the answer** in the `pyq` label or a topic label ("Asked 2019: foreign investors", not "participatory notes"). Topic labels that leak are replaced in `pyq-analysis/data/safe_topics.json`; old papers with lost statement numbers are fixed in `stem_fixes.json`. Run `tools/build_pyq.py` after changing either.
 - **Topic notes:** in `<div class="pyq">` start each bullet with `**2024 Q81.**`. The page shows only the year, number and topic as a button; the text after it stays in the Markdown.
 - **Practice questions and recall:** the answer stays closed until opened, and must include the reason, not only the letter.
+
+## Log of decisions
+
+- **31 Dec 2026 page.** New notes: 'Reservation in public jobs' (3 days, constitutional hook, asked in 2023) and 'US strikes on Cuba' (3 days, UN Charter). Mahanadi went into the Mekedatu note and the India-US trade deal into the Canada CEPA note (a table of all trade deals), because the US deal is not signed. The GI Amendment Bill has passed only the Rajya Sabha; the 30 Dec card was corrected. The Constitution (132nd Amendment) Bill became the 107th Amendment Act.
+- Facts taken from outside the paper that day: bad-loan and capital ratios in the RBI report, CAFE-3 notification details, composition of the National Sports Tribunal and committees, and the Forest Rights Act ruling. Each was checked on the web.

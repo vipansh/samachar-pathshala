@@ -73,6 +73,8 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 
 <div class="upd">
 
+**31 Dec 2026.** **Forest Rights Act ruling.** The Congress asked the Tribal Affairs Ministry to seek review of *A. John Kennedy v. State of Tamil Nadu* (November 6). The Supreme Court held that a claimant must primarily reside in the forest and depend on it (Sections 2(c) and 2(o)); people who only farm there from outside, or stay for a while, do not qualify, and planned commercial crops are not a forest right. The party cites a 2008 clarification that the dwelling need not be inside the forest boundary. The Prime Minister praised the debate on tribal welfare in both Houses.
+
 **30 Dec 2026.** Both Houses debated tribal rights. The Opposition walked out of the Rajya Sabha over the Tribal Affairs Minister's words; the Lok Sabha Speaker cited Article 105 and Rule 353 against unsubstantiated allegations. MPs noted that over 120 communities have joined the ST list since 2011 while reserved seats will follow the 2011 Census. Mr. Kharge said tribal reservation in Chhattisgarh fell from 32% to 20%.
 
 **29 Dec 2026.** The Lok Sabha debate under Rule 193 was titled 'Ensuring Dignity, Opportunities and Inclusive Development of Tribals'. Rahul Gandhi objected to the word 'Vanvasi' for Adivasis; the Tribal Affairs Minister replied that the Constitution's term is Scheduled Tribe. Tribal parties asked for quota in proportion to population, full use of the Fifth Schedule, PESA and the Forest Rights Act, and a separate entry for tribal faiths in the Census.

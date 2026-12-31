@@ -8,7 +8,7 @@ In the news 19–25 Dec 2026 (three-Bill package passed; State ratifications; BJ
 
 <div class="box">
 
-**The news in one line:** Parliament passed a package (including the Constitution (132nd Amendment) Bill) that raises Lok Sabha and Assembly seats by about 50% (to about 850 MPs) through a fresh delimitation and brings the 33% women's quota into force with it; at least half the States ratified. Critics say the frozen 1971 base and the small-seat principle were overturned at once and that the South and North-West gain little.
+**The news in one line:** Parliament passed a package (the Constitution (132nd Amendment) Bill, now the 107th Amendment Act) that raises Lok Sabha and Assembly seats by about 50% (to about 850 MPs) through a fresh delimitation and brings the 33% women's quota into force with it; at least half the States ratified. Critics say the frozen 1971 base and the small-seat principle were overturned at once and that the South and North-West gain little.
 
 </div>
 
@@ -34,7 +34,7 @@ The table gives the position **before** the 2026 package, which is what past que
 | **106th Amendment (2023)** | Nari Shakti Vandan Adhiniyam: one-third of seats for women in the Lok Sabha (**Art. 330A**), Assemblies (**Art. 332A**) and Delhi (**Art. 239AA**); from the first delimitation after the next census; **15 years**; rotation; SC/ST women within the SC/ST quota (PYQ 2024) |
 | **Art. 368(2) proviso** | Changes to the representation of States in Parliament need ratification by **half the State legislatures** |
 
-- **Delimitation Commissions so far: 1952, 1963, 1973, 2002** (PYQ 2024: four till 2023). Chaired by a retired or serving SC judge; members the CEC (or nominee) and the State Election Commissioner; associate members are MPs and MLAs without a vote; orders have the force of law, published in the Gazette, laid before the House, not modifiable.
+- **Delimitation Commissions so far: 1952, 1963, 1973, 2002 and 2026** (PYQ 2024: four till 2023). Chaired by a retired or serving SC judge; members the CEC (or nominee) and the State Election Commissioner; associate members are MPs and MLAs without a vote; orders have the force of law, published in the Gazette, laid before the House, not modifiable.
 - **Exceptions:** Arunachal, Assam, Manipur and Nagaland were excluded in 2002 (Sec 10A, 2008 Act); J&K's 2022 delimitation (Justice Ranjana Desai) was under the Reorganisation Act, 2019: 90 seats, Jammu 43, Kashmir 47.
 - **Women's representation facts:** Women's Reservation Bill first introduced 1996 (Deve Gowda), passed by the Rajya Sabha 2010, lapsed; **73rd and 74th Amendments** (1992) reserve one-third of panchayat and municipal seats for women; 21 States reserve 50%. Women MPs: 74 of 543 in 2024 (13.6%). The BJP's 1994 Vadodara National Council resolution backed the quota.
 - **The 2026 law (25 Dec op-ed):** the Lok Sabha passed the Delimitation (Second) Bill on December 1 by 363 to 166; the Rajya Sabha cleared it two days later. Base: 2011 Census. Next readjustment: after 2051. The Commission has an SC judge, the CEC and a State Election Commissioner. The Bill was the *132nd Amendment Bill* but the paper calls the law the *107th Amendment Act*: Bill and Act numbers differ, as with the 128th Bill that became the 106th Act.
@@ -70,7 +70,7 @@ The table gives the position **before** the 2026 package, which is what past que
 <details><summary>Answer</summary>1 and 4 only. The amendment covers the Lok Sabha, the State Assemblies and the Delhi Assembly. It does not cover the Rajya Sabha or Legislative Councils.</details>
 
 **4.** Which Article gives the formula that makes the value of an MLA's vote in the presidential election depend on the State's population and number of elected MLAs?
-<details><summary>Answer</summary>Art. 55 (on the 1971 population until the first census after 2026, unless the 2026 package changed this; check the final text).</details>
+<details><summary>Answer</summary>Article 55. The formula uses the 1971 population; check whether the 2026 law changed that before you quote it.</details>
 
 </div>
 
@@ -90,7 +90,9 @@ The table gives the position **before** the 2026 package, which is what past que
 
 <div class="upd">
 
-**30 Dec 2026.** An article notes that seats rise by a uniform 50% and stay frozen till 2051, and that a larger Lok Sabha without a larger Rajya Sabha changes the arithmetic of joint sittings. Earlier freezes: 42nd Amendment (1976) and 84th Amendment (2001). MPs objected that SC and ST seats will be fixed on the 2011 Census. Caution: today's paper calls the enabling law the 107th Amendment in one article and the 132nd in another; check the number before using it.
+**31 Dec 2026.** The Delimitation Commission was constituted on December 30 under Section 3 of the Delimitation Act, 2026, for two years. Chairperson: retired Supreme Court judge Satish Chandra Sharma; ex officio: the Chief Election Commissioner and the State Election Commissioner concerned; five Lok Sabha members and five MLAs from each State as associates without a vote. The law is the **107th Amendment**: Lok Sabha ceiling 550 to 850 (815 + 35), Assembly ceiling 500 to 650, seats up 50%, State shares frozen till 2051. It must publish drafts, invite objections and hold public hearings. An explainer on gerrymandering asks for published criteria, several maps and State-level commissions. The UK allows a 5% deviation from the quota and Canada up to 25%.
+
+**30 Dec 2026.** An article notes that seats rise by a uniform 50% and stay frozen till 2051, and that a larger Lok Sabha without a larger Rajya Sabha changes the arithmetic of joint sittings. Earlier freezes: 42nd Amendment (1976) and 84th Amendment (2001). MPs objected that SC and ST seats will be fixed on the 2011 Census. The Bill was the 132nd; the Act is the 107th Amendment.
 
 **27 Dec 2026.** The Finance Minister said women in the Lok Sabha could rise from 74 to about 270, and in State legislatures from about 400 to about 2,000; Odisha's Assembly from 11 to about 74.
 

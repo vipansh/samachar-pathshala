@@ -333,7 +333,7 @@
 },
 "Delimitation Commission": {
 "f": "",
-"t": "A body set up by a law of Parliament after a census to redraw constituencies. It is headed by a retired Supreme Court judge; its orders have the force of law and cannot be challenged in court.\nCommissions were set up in 1952, 1963, 1973 and 2002.",
+"t": "A body set up by a law of Parliament after a census to redraw constituencies. It is headed by a retired Supreme Court judge; its orders have the force of law and cannot be challenged in court.\nCommissions were set up in 1952, 1963, 1973, 2002 and 2026.",
 "n": "Delimitation_and_Womens_Reservation_2026.html"
 },
 "Fifth Schedule": {
@@ -725,5 +725,101 @@
 "Article 142": {
 "f": "Constitution of India",
 "t": "The Supreme Court can pass any order needed to do complete justice in a case before it. High Courts do not have this power."
+},
+"State Election Commissioner": {
+"f": "",
+"t": "Runs elections to panchayats and municipalities in a State. Appointed by the Governor under Article 243K. Separate from the Election Commission of India."
+},
+"Chief Election Commissioner": {
+"f": "",
+"t": "Heads the three-member Election Commission of India (Article 324). Removed only in the same way as a Supreme Court judge."
+},
+"FSDC": {
+"f": "Financial Stability and Development Council",
+"t": "Set up in 2010 by a government order; not statutory. Chaired by the Union Finance Minister; it brings the financial regulators together.\nIts sub-committee is chaired by the RBI Governor."
+},
+"NPA": {
+"f": "Non-performing asset",
+"t": "A loan on which interest or principal has not been paid for more than 90 days. Gross NPA is the total; net NPA is what is left after the bank sets money aside.",
+"a": [
+"gross NPA"
+]
+},
+"Capital adequacy": {
+"f": "Capital to risk-weighted assets ratio",
+"t": "A bank's own capital as a share of its loans, with riskier loans counted more. The RBI's minimum is 9%; the Basel norm is 8%."
+},
+"Stress test": {
+"f": "",
+"t": "A calculation of what would happen to banks' bad loans and capital if growth fell sharply. It is a 'what if', not a forecast.",
+"a": [
+"stress test"
+]
+},
+"CAFE": {
+"f": "Corporate Average Fuel Efficiency",
+"t": "A limit on the average fuel use, and so carbon dioxide, of all the cars a company sells in a year. In force in India since 2017.",
+"a": [
+"CAFE-3"
+]
+},
+"Bureau of Energy Efficiency": {
+"f": "",
+"t": "A statutory body under the Ministry of Power, set up in 2002 under the Energy Conservation Act, 2001. It runs the star labels on appliances and frames car fuel norms."
+},
+"E20": {
+"f": "",
+"t": "Petrol blended with 20% ethanol."
+},
+"International Court of Justice": {
+"f": "",
+"t": "The main court of the United Nations, at The Hague. 15 judges with nine-year terms. It hears disputes between states only.",
+"a": [
+"ICJ"
+]
+},
+"EFTA": {
+"f": "European Free Trade Association",
+"t": "Iceland, Liechtenstein, Norway and Switzerland. None is a member of the European Union."
+},
+"PLI": {
+"f": "Production-linked incentive",
+"t": "The government pays a company a share of its extra sales of goods made in India. It covers 14 sectors."
+},
+"Polysilicon": {
+"f": "",
+"t": "Very pure silicon, the first material in the solar panel chain and in chips.",
+"a": [
+"polysilicon"
+]
+},
+"CBAM": {
+"f": "Carbon Border Adjustment Mechanism",
+"t": "A charge the European Union puts on imports by the carbon released in making them: iron and steel, cement, aluminium, fertilisers, hydrogen and electricity.\nThe charging phase began on January 1, 2026."
+},
+"CCUS": {
+"f": "Carbon capture, utilisation and storage",
+"t": "Trapping carbon dioxide at a factory or power plant, then using it or storing it underground."
+},
+"Doxxing": {
+"f": "",
+"t": "Publishing someone's private details, such as address or phone number, online without consent.",
+"a": [
+"doxxing"
+]
+},
+"Open offer": {
+"f": "",
+"t": "When an investor buys a large stake in a listed company, SEBI rules make it offer to buy shares from other shareholders too, for at least 26%.",
+"a": [
+"open offer"
+]
+},
+"Safe harbour": {
+"f": "",
+"t": "Section 79 of the IT Act, 2000: a platform is not liable for what users post if it follows the due-diligence rules.",
+"a": [
+"safe harbour"
+]
 }
 }

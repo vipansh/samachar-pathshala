@@ -73,6 +73,8 @@ How many of the statements given above are correct?
 
 <div class="upd">
 
+**31 Dec 2026.** Mamata Banerjee asked West Bengal not to stop welfare benefits for people dropped from the roll while the case is before the Supreme Court; she says 58 lakh names were removed. The Election Commission reviewed Punjab's preparation: 117 seats, 34 of them reserved for Scheduled Castes; the Assembly's term ends on March 16, 2027.
+
 **30 Dec 2026.** Jharkhand's final roll: 44.86 lakh names removed, 10.67 lakh added, 2.30 crore electors (2.65 crore before the revision); appeals lie within 15 days. In Delhi, voters dropped as 'absent, shifted, dead or duplicate' can refile forms until December 31, but many did not know. An MP said some Uttar Pradesh voters are listed 14 times.
 
 **28 Dec 2026.** The Congress alleged that voters from Bihar are being enrolled in Uttar Pradesh across 20 border constituencies, citing a newspaper investigation, and sought an impartial probe; an article also cited alleged arbitrary deletions during the revision as a cause of distrust.
