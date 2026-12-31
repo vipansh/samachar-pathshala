@@ -9,6 +9,12 @@ F = {(str(f['Year']), str(f['Q No.'])): f for f in json.load(open(os.path.join(h
 OUT = os.path.join(here, '..', 'docs', 'pyq'); os.makedirs(OUT, exist_ok=True)
 OPT = re.compile(r'\(a\)\s*(.*?)\s*\(b\)\s*(.*?)\s*\(c\)\s*(.*?)\s*\(d\)\s*(.*)$', re.S | re.I)
 
+OPT2 = re.compile(r'(?:(?<=\s)|(?<=[.?:]))\(?\s*a\s*\)\s*(.*?)\s*\(?\s*b\s*\)\s*(.*?)\s*\(?\s*c\s*\)\s*(.*?)\s*\(?\s*d\s*\)\s*(.*)$', re.S | re.I)
+# The source text of some old papers lost the statement numbers. Cleaned stems for the questions linked on the site.
+FIX = json.load(open(os.path.join(here, '..', 'pyq-analysis', 'data', 'stem_fixes.json')))
+# Topic labels that would give the answer away before the question is tried.
+SAFE = json.load(open(os.path.join(here, '..', 'pyq-analysis', 'data', 'safe_topics.json')))
+
 def lines(stem):
     s = re.sub(r'\s+', ' ', stem).strip()
     s = re.sub(r' (?=Statement[- ]?(?:I{1,3}|\d)\s*:)', '\n', s)
@@ -19,13 +25,15 @@ def lines(stem):
 def build():
     by = collections.defaultdict(dict); ok = 0
     for q in M:
-        t = re.sub(r'\s+', ' ', q['text']).strip(); m = OPT.search(t)
+        t = re.sub(r'\s+', ' ', q['text']).strip(); m = OPT.search(t) or OPT2.search(t)
         f = F.get((str(q['year']), str(q['n'])), {})
         d = dict(a=(q.get('answer') or '').strip().upper()[:1], subj=f.get('Subject', ''), topic=f.get('Topic', ''))
         if m and all(len(x) < 400 for x in m.groups()):
             d['s'] = lines(t[:m.start()]); d['o'] = [x.strip() for x in m.groups()]; ok += 1
         else:
             d['s'] = lines(t); d['o'] = []
+        k = f"{q['year']}-{q['n']}"
+        d['s'] = FIX.get(k, d['s']); d['topic'] = SAFE.get(k, d['topic'])
         by[str(q['year'])][str(q['n'])] = d
     for y, qs in by.items():
         json.dump(qs, open(os.path.join(OUT, y + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))

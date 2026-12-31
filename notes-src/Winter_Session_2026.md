@@ -44,16 +44,16 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 <div class="mcq">
 
 **1.** Consider the following: (1) Supplementary Demands for Grants are presented under Art. 115. (2) An excess grant must be approved by the Public Accounts Committee before Parliament votes on it. (3) The Rajya Sabha votes on the Demands for Grants. How many are correct?
-<details><summary>Answer</summary>Only two (1 and 2).</details>
+<details><summary>Answer</summary>Only two (1 and 2). Only the Lok Sabha votes on the Demands; the Rajya Sabha can discuss the Budget.</details>
 
 **2.** A 'suo motu statement' by a Minister in the Rajya Sabha: (a) must be followed by a debate; (b) requires the Chairman's permission for any clarification; (c) is a form of adjournment motion; (d) can be made only during Question Hour.
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). There is no debate on it, and members may ask for clarifications only if the Chairman allows.</details>
 
 **3.** With reference to the GST Council, consider: (1) It is a constitutional body under Art. 279A. (2) Its decisions need a three-fourths majority of weighted votes, with the Centre holding one-third. (3) Its recommendations are binding on Parliament. How many are correct?
 <details><summary>Answer</summary>Only two; the SC (Mohit Minerals, 2022) held the recommendations are not binding.</details>
 
 **4.** Which of the following is NOT listed in Art. 110(1): imposition of a tax; custody of the Contingency Fund; regulation of borrowing; fixing the salary of a Minister?
-<details><summary>Answer</summary>Fixing a Minister's salary.</details>
+<details><summary>Answer</summary>Fixing a Minister's salary. The other three are named in Article 110(1).</details>
 
 </div>
 

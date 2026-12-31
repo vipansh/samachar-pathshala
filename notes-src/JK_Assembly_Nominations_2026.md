@@ -42,13 +42,13 @@ In the news 18–22 Dec 2026 (L-G's nominations of Dec 15; majority mark 45 to 4
 <details><summary>Answer</summary>Only two (1 and 2); the Act gives nominees full voting rights.</details>
 
 **2.** Which of the following Union Territories currently have a Legislative Assembly: (1) Delhi (2) Puducherry (3) Jammu and Kashmir (4) Ladakh?
-<details><summary>Answer</summary>1, 2 and 3.</details>
+<details><summary>Answer</summary>1, 2 and 3. Ladakh has no Assembly.</details>
 
 **3.** The Anglo-Indian community's nominated seats in the Lok Sabha and State Assemblies were discontinued by: (a) the 101st Amendment; (b) the 104th Amendment; (c) the 106th Amendment; (d) the J&K Reorganisation Act.
 <details><summary>Answer</summary>(b), 2020.</details>
 
 **4.** Nominated members of the Rajya Sabha: (1) can vote in the election of the Vice-President; (2) can vote in the election of the President; (3) may join a political party within six months. Which are correct?
-<details><summary>Answer</summary>1 and 3 only.</details>
+<details><summary>Answer</summary>1 and 3 only. All members of Parliament elect the Vice-President, but only elected members vote for the President.</details>
 
 </div>
 

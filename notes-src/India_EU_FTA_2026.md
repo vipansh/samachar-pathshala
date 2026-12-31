@@ -47,13 +47,13 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 <details><summary>Answer</summary>Only two (2 and 3); investment protection is a separate agreement.</details>
 
 **2.** The 'Carbon Border Adjustment Mechanism', often in the news, covers which of the following: (1) cement (2) fertilisers (3) textiles (4) aluminium?
-<details><summary>Answer</summary>1, 2 and 4.</details>
+<details><summary>Answer</summary>1, 2 and 4. The tax also covers iron and steel, electricity and hydrogen. Textiles are not covered.</details>
 
 **3.** 'BTIA', seen in the news earlier, is the name under which India negotiated with: (a) the UK; (b) the EU; (c) the EFTA; (d) the GCC.
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). Talks under that name began in 2007 and stopped in 2013. The present agreement came from the talks restarted in 2022.</details>
 
 **4.** Which of the following India trade agreements carries a stated investment commitment by the partner: (1) EFTA TEPA (2) India–EU FTA (3) India–Canada CEPA?
-<details><summary>Answer</summary>1 and 3 only.</details>
+<details><summary>Answer</summary>1 and 3 only. EFTA promised $100 billion over 15 years and Canada $250 billion.</details>
 
 </div>
 

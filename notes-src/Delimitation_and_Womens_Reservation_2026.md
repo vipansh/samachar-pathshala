@@ -64,10 +64,10 @@ The table gives the position **before** the 2026 package, which is what past que
 <details><summary>Answer</summary>Only two (1 and 2); the orders cannot be modified.</details>
 
 **2.** The 84th Amendment (2001): (a) froze seats on the 1971 census until 2001; (b) extended the freeze on inter-State allocation to the first census after 2026 and allowed intra-State boundary redrawing on the 1991 census; (c) created the fourth Delimitation Commission; (d) reserved seats for women.
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). The number of seats for each State stayed frozen; only boundaries inside a State could change. The 87th Amendment (2003) later moved this to the 2001 census.</details>
 
 **3.** Under the 106th Amendment, reservation for women applies to: (1) Lok Sabha; (2) Rajya Sabha; (3) State Legislative Councils; (4) the Delhi Assembly. Select the correct code.
-<details><summary>Answer</summary>1 and 4 only.</details>
+<details><summary>Answer</summary>1 and 4 only. The amendment covers the Lok Sabha, the State Assemblies and the Delhi Assembly. It does not cover the Rajya Sabha or Legislative Councils.</details>
 
 **4.** Which Article gives the formula that makes the value of an MLA's vote in the presidential election depend on the State's population and number of elected MLAs?
 <details><summary>Answer</summary>Art. 55 (on the 1971 population until the first census after 2026, unless the 2026 package changed this; check the final text).</details>

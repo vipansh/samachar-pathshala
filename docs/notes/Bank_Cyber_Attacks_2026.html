@@ -41,6 +41,7 @@ th{background:#efe8d3}
 .upd{border-left:3px solid #c9a227;padding-left:8px;margin:6px 0}
 .pyq{background:#f3f6fa;border-left:3px solid #0f2742;padding:6px 9px;margin:6px 0;font-size:9.2pt}
 .pyq b{color:#0f2742}
+.pyq button.pq{font-size:inherit!important;line-height:1.45!important;text-align:left}.pyq li{margin:5px 0}
 .mcq{margin:6px 0 8px}
 .mcq ol{list-style:none;margin-left:0}
 details{margin:2px 0}summary{cursor:pointer;color:#1d5b2e;font-size:.95em}
@@ -129,24 +130,16 @@ internal systems).</li>
 </ul>
 <h2 id="2-past-questions">2. Past questions</h2>
 <div class="pyq">
-
+<p>Tap a question and answer it first. The answer and the reason appear after you choose.</p>
 <ul>
-<li><strong>2017 Q85.</strong> Who must by law report cyber security
-incidents: service providers, data centres, body corporates? <em>All
-three.</em></li>
-<li><strong>2018 Q58.</strong> WannaCry, Petya and EternalBlue relate to
-<em>cyberattacks</em>.</li>
-<li><strong>2020 Q60.</strong> Cyber insurance for individuals covers
-system restoration, a consultant for cyber extortion and legal defence,
-<em>not</em> a new computer.</li>
-<li><strong>2018 Q28.</strong> BHIM lets you pay anyone with a
-UPI-enabled account (true); a chip-and-PIN card has four factors of
-authentication (false: two).</li>
-<li><strong>2017 Q43.</strong> The likely result of UPI: <em>mobile
-wallets will not be necessary for online payments.</em></li>
+<li><button class="pq" data-q="2017-85">2017 Q85: Mandatory cyber incident reporting</button></li>
+<li><button class="pq" data-q="2018-58">2018 Q58: WannaCry, Petya and EternalBlue</button></li>
+<li><button class="pq" data-q="2020-60">2020 Q60: Cyber insurance</button></li>
+<li><button class="pq" data-q="2018-28">2018 Q28: BHIM app and UPI</button></li>
+<li><button class="pq" data-q="2017-43">2017 Q43: Unified Payments Interface</button></li>
 </ul>
-<p><strong>Pattern:</strong> UPSC tests the duty (who reports to whom)
-and the vocabulary, not the bank or the amount.</p>
+<details><summary>The pattern in these questions (open after trying them)</summary>UPSC tests the duty (who reports to whom)
+and the vocabulary, not the bank or the amount.</details>
 </div>
 
 <h2 id="3-practice-questions">3. Practice questions</h2>
@@ -161,7 +154,7 @@ NCIIPC : Reserve Bank of India. How many are correctly matched?</p>
 that: (a) two banks verify each transfer; (b) the person who starts a
 transaction cannot be the one who approves it; (c) every OTP is checked
 twice; (d) the RBI approves large transfers.</p>
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). Two different people must act, so one stolen login cannot move money.</details>
 
 <p><strong>3.</strong> With reference to CERT-In, consider: (1) It is
 set up under the Information Technology Act, 2000. (2) Only government

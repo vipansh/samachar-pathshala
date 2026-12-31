@@ -124,3 +124,11 @@ The user's correction: "asked before" does not make a topic important now. A top
 - **Answer keys.** 2025 answers were corrected to UPSC's official key on 31 Dec (Q2, 3, 32, 64, 83, 97, Series A). Other years have not been checked against an official key; the 2026 provisional key is no longer on upsc.gov.in. Say so if an answer looks doubtful.
 - **Not a prediction score.** "92%" in `pyq-analysis/` is how often a Hindu article was found after the exam for a question already known. It does not measure how well these pages predict questions.
 - **Real test.** Each day page is fixed in git on its date. After Prelims 2027, score every question against pages published before the exam: answerable, helps eliminate, topic only, missed. Never edit old picks to improve the score; corrections of fact are fine.
+
+## Attempt first (31 Dec 2026, the user's request)
+
+- **Never show an answer before the reader has tried the question.** `gloss.js` shows the question with four options; the right option, the answer and the reason appear only after a choice or a tap on "I don't know. Show the answer". No scores are kept.
+- **Every linked question needs a reason.** Put it in the item's `pyqs[].why`, and for any question named in a topic note add it to `docs/pyq/why.json` (`"2024-46": "..."`). Say why the right option is right and why each wrong statement is wrong. `tools/build_note.py` prints a warning when one is missing.
+- **Do not leak the answer** in the `pyq` label or a topic label ("Asked 2019: foreign investors", not "participatory notes"). Topic labels that leak are replaced in `pyq-analysis/data/safe_topics.json`; old papers with lost statement numbers are fixed in `stem_fixes.json`. Run `tools/build_pyq.py` after changing either.
+- **Topic notes:** in `<div class="pyq">` start each bullet with `**2024 Q81.**`. The page shows only the year, number and topic as a button; the text after it stays in the Markdown.
+- **Practice questions and recall:** the answer stays closed until opened, and must include the reason, not only the letter.

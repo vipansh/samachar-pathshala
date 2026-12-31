@@ -44,7 +44,7 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 <details><summary>Answer</summary>Only two; ECTA is with Australia (the UK deal is a CETA).</details>
 
 **2.** With reference to the India–Canada CEPA concluded in 2026, consider: (1) It commits Canada to a stated investment target over 15 years. (2) It removes Indian duties on Canadian dairy products. (3) It covers professional mobility. How many are correct?
-<details><summary>Answer</summary>Only two (1 and 3).</details>
+<details><summary>Answer</summary>Only two (1 and 3). India kept dairy out of the deal.</details>
 
 **3.** India's 1974 nuclear test led to the suspension of nuclear cooperation by which country, whose reactor design India later developed into its PHWR line?
 <details><summary>Answer</summary>Canada (CIRUS reactor; CANDU design).</details>

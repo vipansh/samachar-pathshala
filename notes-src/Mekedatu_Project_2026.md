@@ -43,7 +43,7 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 <details><summary>Answer</summary>Only one (statement 1). The CWMA was created in 2018 under a scheme framed on the SC's direction; the NBWL is chaired by the PM, its Standing Committee by the Environment Minister.</details>
 
 **2.** The Arkavathi, Kabini and Hemavati are tributaries of which river?
-<details><summary>Answer</summary>Cauvery.</details>
+<details><summary>Answer</summary>Cauvery. All three join it in Karnataka.</details>
 
 **3.** Consider the pairs: Mekedatu : Cauvery; Almatti : Krishna; Polavaram : Mahanadi. Which are correctly matched?
 <details><summary>Answer</summary>1 and 2 only (Polavaram is on the Godavari).</details>

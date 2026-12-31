@@ -44,10 +44,10 @@ In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in 
 <div class="mcq">
 
 **1.** Consider the following statements about the National Human Rights Commission: (1) It is a constitutional body. (2) Its recommendations are binding on the government. (3) It cannot inquire into a matter after one year of the alleged act. How many are correct?
-<details><summary>Answer</summary>Only one (3).</details>
+<details><summary>Answer</summary>Only one (3). The Commission comes from a 1993 Act, not the Constitution, and its recommendations are not binding.</details>
 
 **2.** The 'seven directives' of the Supreme Court in the Prakash Singh case (2006) relate to: (a) prison reform; (b) police reform; (c) electoral reform; (d) undertrial prisoners.
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). They include a fixed term for the police chief, separating investigation from law and order, and complaints authorities.</details>
 
 **3.** Consider the following statements: (1) Under Article 22, an arrested person must be produced before a magistrate within 24 hours. (2) A confession made to a police officer can be proved against the accused. (3) 'Police' is a subject in the Concurrent List. Which are correct?
 <details><summary>Answer</summary>1 only. Police is Entry 2 of the State List.</details>

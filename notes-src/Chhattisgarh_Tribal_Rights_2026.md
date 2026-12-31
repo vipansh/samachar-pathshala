@@ -47,10 +47,10 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 <details><summary>Answer</summary>Only two (1 and 3). PESA requires consultation on land acquisition and *recommendation* of the Gram Sabha for minor-mineral leases, not consent for major minerals.</details>
 
 **2.** Which one of the following is NOT a power of the Governor under the Fifth Schedule: directing that a central Act not apply to a Scheduled Area; making regulations on money-lending; notifying an area as a Scheduled Area; reporting annually to the President?
-<details><summary>Answer</summary>Notifying a Scheduled Area is the President's power.</details>
+<details><summary>Answer</summary>Notifying an area as a Scheduled Area. Only the President can do that, by order. The other three belong to the Governor.</details>
 
 **3.** The 'Tribes Advisory Council' must have: (a) only ST MLAs; (b) at least three-fourths ST MLAs; (c) members nominated by the Governor only; (d) the Chief Minister as chair by law.
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). The Council has up to 20 members, and as nearly as possible three-fourths must be Scheduled Tribe members of the State Assembly.</details>
 
 **4.** With reference to the Forest Rights Act, 2006, consider: (1) It recognises habitat rights of PVTGs. (2) The District Collector initiates the claim process. (3) It was enacted by the Ministry of Environment. How many are correct?
 <details><summary>Answer</summary>Only one (statement 1). The Gram Sabha initiates; Tribal Affairs is nodal.</details>

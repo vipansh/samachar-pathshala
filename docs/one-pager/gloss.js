@@ -25,7 +25,11 @@
 button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:none;border:0;border-bottom:1.5px dotted #1d2bd8;padding:0 0 1px;cursor:pointer}
 #gp .qb+.qb{border-top:1px solid #ddd;margin-top:18px;padding-top:4px}
 #gp .qo{list-style:none;padding:0;margin:8px 0}#gp .qo li{padding:6px 9px;border:1px solid #e3e3e3;border-radius:6px;margin:5px 0}
-#gp .qo li.ok{background:#e4f5e9;border-color:#58a36c;font-weight:600}
+#gp .qo li{padding:0;overflow:hidden}#gp .qo button{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;padding:8px 10px;cursor:pointer}
+#gp .qo button:hover:enabled{background:#f1f3ff}#gp .qo button:focus-visible{outline:2px solid #1d2bd8;outline-offset:-2px}#gp .qo button:disabled{cursor:default}
+#gp .qo li.ok{background:#e4f5e9;border-color:#58a36c;font-weight:600}#gp .qo li.no{background:#fdeaea;border-color:#cf6a6a}
+#gp .qs{font:500 13px/1.3 Inter,system-ui,sans-serif;color:#1d2bd8;background:none;border:0;border-bottom:1px solid #1d2bd8;padding:0 0 1px;cursor:pointer}
+#gp .qr:focus{outline:none}#gp .qr b.y{color:#1d6b35}#gp .qr b.x{color:#a32626}
 #gp .qa{margin-top:10px}#gp .qw{color:#333;background:#f6f6f2;padding:8px 10px;border-radius:6px}
 @media print{.g{border:0}button.pq{border:0;color:inherit}.mo,#gp{display:none!important}}`;
   document.head.appendChild(Object.assign(document.createElement('style'), { textContent: css }));
@@ -58,7 +62,7 @@ button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:
 
   function apply(root) {
     if (!RX || !root) return;
-    const skip = '.g,a,button,script,style,summary,h1,h2,h3,.tag,.pq,nav,header,#gp h4';
+    const skip = '.qb:not(.done),.g,a,button,script,style,summary,h1,h2,h3,.tag,.pq,nav,header,#gp h4';
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
       acceptNode: n => (!n.parentElement || n.parentElement.closest(skip) || !RT.test(n.nodeValue)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
     });
@@ -74,7 +78,7 @@ button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:
         out.append(s.slice(last, start));
         const sp = document.createElement('span');
         sp.className = 'g'; sp.tabIndex = 0; sp.textContent = term;
-        if (ref) { sp.dataset.q = term.replace(' Q', '-'); sp.dataset.tip = 'See the question and its answer'; }
+        if (ref) { sp.dataset.q = term.replace(' Q', '-'); sp.dataset.tip = 'Try this question'; }
         else { sp.dataset.g = k; sp.dataset.tip = tip(k); }
         out.append(sp); last = start + term.length; did = true;
       }
@@ -115,21 +119,42 @@ button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:
   // Past questions: docs/pyq/<year>.json, built by tools/build_pyq.py
   const yearCache = {};
   const year = y => yearCache[y] || (yearCache[y] = fetch(here + '../pyq/' + y + '.json').then(r => r.json()).catch(() => ({})));
+  // The reader chooses an option first. Only then are the answer and the reason shown.
+  // Reasons: the card's own `why`, else docs/pyq/why.json.
+  const L = 'abcd';
+  let whyAll = null;
+  const loadWhy = () => whyAll || (whyAll = fetch(here + '../pyq/why.json').then(r => r.json()).catch(() => { whyAll = null; return {}; }));
   function openPyq(ids, why) {
     why = why || {};
-    Promise.all(ids.map(id => year(id.split('-')[0]))).then(all => {
+    Promise.all([loadWhy(), ...ids.map(id => year(id.split('-')[0]))]).then(([W, ...all]) => {
       const html = ids.map((id, i) => {
-        const [y, n] = id.split('-'), q = all[i][n];
-        if (!q) return '<div class="qb"><h5>Prelims ' + esc(y) + ' · Question ' + esc(n) + '</h5><p>This question is not in the data file.</p></div>';
-        const k = 'ABCD'.indexOf(q.a), L = 'abcd';
-        return '<div class="qb"><h5>Prelims ' + esc(y) + ' · Question ' + esc(n) + (q.subj ? ' · ' + esc(q.subj) : '') + '</h5>' +
+        const [y, n] = id.split('-'), q = all[i][n], head = '<h5>Prelims ' + esc(y) + ' · Question ' + esc(n);
+        if (!q) return '<div class="qb"><h5>' + head.slice(4) + '</h5><p>This question could not be loaded. Close this and try again.</p></div>';
+        const o = q.o.length ? q.o : ['', '', '', ''];
+        return '<div class="qb" data-id="' + esc(id) + '">' + head + (q.subj ? ' · ' + esc(q.subj) : '') + '</h5>' +
           q.s.map(x => '<p>' + esc(x) + '</p>').join('') +
-          (q.o.length ? '<ul class="qo">' + q.o.map((o, j) => '<li' + (j === k ? ' class="ok"' : '') + '>(' + L[j] + ') ' + esc(o) + '</li>').join('') + '</ul>' : '') +
-          '<p class="qa"><b>Answer: (' + (L[k] || '?') + ')</b>' + (q.o[k] ? ' ' + esc(q.o[k]) : '') + '</p>' +
-          (/^2026-/.test(id) ? '<p class="sub">Not yet checked against UPSC\'s final key for 2026.</p>' : '') +
-          (why[id] ? '<p class="qw">' + esc(why[id]) + '</p>' : '') + '</div>';
+          '<ul class="qo">' + o.map((t, j) => '<li><button type="button" data-o="' + j + '">(' + L[j] + ') ' + esc(t) + '</button></li>').join('') + '</ul>' +
+          '<button type="button" class="qs">I don\'t know. Show the answer</button><div class="qr" tabindex="-1" hidden></div></div>';
       }).join('');
-      open({ title: ids.length > 1 ? 'Past questions' : 'Past question', html });
+      open({ title: ids.length > 1 ? 'Try these questions' : 'Try this question', html });
+      ids.forEach((id, i) => {
+        const [y, n] = id.split('-'), q = all[i][n], box = panel.querySelector('.qb[data-id="' + id + '"]'); if (!q || !box) return;
+        const k = 'ABCD'.indexOf(q.a), reason = why[id] || W[id];
+        const reveal = pick => {
+          if (box.classList.contains('done')) return;
+          box.classList.add('done');
+          const li = box.querySelectorAll('.qo li'); li.forEach(x => { x.firstChild.disabled = true; });
+          if (li[k]) li[k].classList.add('ok'); if (pick >= 0 && pick !== k && li[pick]) li[pick].classList.add('no');
+          box.querySelector('.qs').hidden = true;
+          const r = box.querySelector('.qr');
+          r.innerHTML = '<p class="qa">' + (pick < 0 ? '' : pick === k ? '<b class="y">Correct.</b> ' : '<b class="x">Not correct.</b> You chose (' + L[pick] + '). ') +
+            '<b>Answer: (' + (L[k] || '?') + ')</b>' + (q.o[k] ? ' ' + esc(q.o[k]) : '') + '</p>' + (reason ? '<p class="qw">' + esc(reason) + '</p>' : '') +
+            (y === '2026' ? '<p class="gk">Not yet checked against UPSC\'s final key for 2026.</p>' : '');
+          r.hidden = false; apply(box); r.focus({ preventScroll: true }); r.scrollIntoView({ block: 'nearest' });
+        };
+        box.querySelectorAll('.qo button').forEach(b => { b.onclick = () => reveal(+b.dataset.o); });
+        box.querySelector('.qs').onclick = () => reveal(-1);
+      });
     });
   }
   document.addEventListener('click', e => {

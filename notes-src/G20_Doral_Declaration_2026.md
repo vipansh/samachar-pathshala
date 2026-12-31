@@ -44,10 +44,10 @@ In the news 18–22 Dec 2026 (21st summit at Trump National Doral, Dec 14–15; 
 <details><summary>Answer</summary>Only two (2 and 3); Brazil did not endorse and South Africa was absent.</details>
 
 **2.** 'G20 FAIR', proposed by India in 2026, concerns: (a) fair trade in agriculture; (b) transparent sovereign credit ratings; (c) fair AI regulation; (d) fisheries.
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). India wants rating agencies to be open about how they judge a country's debt.</details>
 
 **3.** Which of the following will hold the G20 presidency in 2027: (a) Republic of Korea; (b) United Kingdom; (c) Mexico; (d) Saudi Arabia?
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). It follows the United States, which held the 2026 presidency.</details>
 
 **4.** Under the UN Charter the Secretary-General is appointed by: (a) the Security Council; (b) the General Assembly on the recommendation of the Security Council; (c) the General Assembly alone; (d) the P5 by consensus.
 <details><summary>Answer</summary>(b), Art. 97.</details>

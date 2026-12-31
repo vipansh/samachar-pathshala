@@ -50,10 +50,10 @@ In the news 26–30 Dec 2026 (Ladakh hill councils formed; members nominated; st
 <details><summary>Answer</summary>2 and 3 only. Ladakh's councils come from a 1997 law.</details>
 
 **2.** The Tribes Advisory Council is provided for in: (a) the Fifth Schedule; (b) the Sixth Schedule; (c) the PESA Act; (d) the Forest Rights Act.
-<details><summary>Answer</summary>(a).</details>
+<details><summary>Answer</summary>(a). The Fifth Schedule provides for it in States with Scheduled Areas. The Sixth Schedule has District and Regional Councils instead.</details>
 
 **3.** Who declares an area to be a Scheduled Area: (a) the Governor; (b) the President; (c) Parliament; (d) the State legislature?
-<details><summary>Answer</summary>(b) the President.</details>
+<details><summary>Answer</summary>(b) the President, by an order under the Fifth Schedule.</details>
 
 </div>
 

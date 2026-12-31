@@ -50,7 +50,7 @@ In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank o
 <details><summary>Answer</summary>Only two; NCIIPC is under the NTRO.</details>
 
 **2.** In banking, the 'maker-checker' principle means that: (a) two banks verify each transfer; (b) the person who starts a transaction cannot be the one who approves it; (c) every OTP is checked twice; (d) the RBI approves large transfers.
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). Two different people must act, so one stolen login cannot move money.</details>
 
 **3.** With reference to CERT-In, consider: (1) It is set up under the Information Technology Act, 2000. (2) Only government bodies must report incidents to it. Which is correct?
 <details><summary>Answer</summary>1 only; service providers, data centres and body corporates must report too.</details>

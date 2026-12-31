@@ -48,7 +48,7 @@ In the news 19–25 Dec 2026 (two new SC judges; 23 judges superseded; a Delhi H
 <div class="mcq">
 
 **1.** Consider the following statements: (1) The Collegium is mentioned in Art. 124. (2) Parliament can increase the number of Supreme Court judges by law. (3) The Constitution fixes a minimum age for appointment to the Supreme Court. How many are correct?
-<details><summary>Answer</summary>Only one (statement 2).</details>
+<details><summary>Answer</summary>Only one (statement 2). The Collegium comes from court judgments, not Article 124. The Constitution fixes only a retirement age, 65.</details>
 
 **2.** The Supreme Court Collegium for appointing SC judges consists of the CJI and: (a) two seniormost judges; (b) four seniormost judges; (c) the Law Minister and two judges; (d) all judges of a Constitution Bench.
 <details><summary>Answer</summary>(b), after the Third Judges Case, 1998.</details>

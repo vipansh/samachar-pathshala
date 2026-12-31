@@ -7,7 +7,7 @@ Usage:  python3 tools/build_note.py notes-src/<name>.md [more.md ...]
 The .md file is the source of truth. Edit it (for example, append to its "## Updates" section),
 then rebuild. Needs pandoc. The Markdown is only the author's source; the site serves the HTML.
 """
-import pathlib, subprocess, sys
+import json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NOTES = ROOT / 'docs' / 'notes'
@@ -33,11 +33,40 @@ th{background:#efe8d3}
 .upd{border-left:3px solid #c9a227;padding-left:8px;margin:6px 0}
 .pyq{background:#f3f6fa;border-left:3px solid #0f2742;padding:6px 9px;margin:6px 0;font-size:9.2pt}
 .pyq b{color:#0f2742}
+.pyq button.pq{font-size:inherit!important;line-height:1.45!important;text-align:left}.pyq li{margin:5px 0}
 .mcq{margin:6px 0 8px}
 .mcq ol{list-style:none;margin-left:0}
 details{margin:2px 0}summary{cursor:pointer;color:#1d5b2e;font-size:.95em}
 @media screen{.pyq{font-size:14px}body{font-size:15px;line-height:1.55}h1{font-size:28px}h2{font-size:19px}h3{font-size:16px}table{font-size:14px}.sub{font-size:14px}.src{font-size:12px}.kw span{font-size:13px}}
 """
+
+YEARS = {}
+def pyq(y, n):
+    if y not in YEARS: YEARS[y] = json.loads((ROOT / 'docs' / 'pyq' / f'{y}.json').read_text())
+    return YEARS[y][n]
+
+def questions(body):
+    """In <div class="pyq"> the page shows only the question's year, number and topic, as a button that
+    opens the real question to attempt (gloss.js). The answers written in the .md are left out of the page:
+    the reason shown after an attempt comes from docs/pyq/why.json. The pattern line opens on a click."""
+    why = json.loads((ROOT / 'docs' / 'pyq' / 'why.json').read_text())
+    def block(m):
+        seen, out = set(), []
+        for li in re.findall(r'<li>(.*?)</li>', m[1], re.S):
+            head = re.match(r'\s*(?:<p>)?<strong>(.*?)</strong>', li, re.S)
+            y = None
+            for t in re.findall(r'20[12]\d|Q\d+', head[1]) if head else []:
+                if t[0] != 'Q': y = t; continue
+                k = f'{y}-{t[1:]}'
+                if k in seen: continue
+                seen.add(k)
+                if k not in why: print('  no explanation in docs/pyq/why.json for', k)
+                out.append(f'<li><button class="pq" data-q="{k}">{y} Q{t[1:]}: {pyq(y, t[1:])["topic"]}</button></li>')
+        pat = re.search(r'<p><strong>Pattern:</strong>(.*?)</p>', m[1], re.S)
+        return ('<div class="pyq">\n<p>Tap a question and answer it first. The answer and the reason appear after you choose.</p>\n<ul>\n'
+                + '\n'.join(out) + '\n</ul>\n'
+                + (f'<details><summary>The pattern in these questions (open after trying them)</summary>{pat[1].strip()}</details>\n' if pat else '') + '</div>')
+    return re.sub(r'<div class="pyq">(.*?)</div>', block, body, flags=re.S)
 
 def build(md: pathlib.Path):
     name = md.stem
@@ -52,11 +81,11 @@ def build(md: pathlib.Path):
     t = t.replace(f'<h1 class="title">{name}</h1>', '')
     html.write_text(t)
     # Markdown inside one-line HTML blocks is not parsed by pandoc: finish bold and italics here.
-    import re
     t = html.read_text() if hasattr(html, 'read_text') else (NOTES / f'{name}.html').read_text()
     head, sep, body = t.partition('<body')
     body = re.sub(r'\*\*([^*<>\n]+?)\*\*', r'<strong>\1</strong>', body)
     body = re.sub(r'(?<![\w*])\*([^*<>\n]+?)\*(?![\w*])', r'<em>\1</em>', body)
+    body = questions(body)
     if 'gloss.js' not in body:
         body = body.replace('</body>', '<script src="../one-pager/gloss.js" data-auto></script></body>')
     (NOTES / f'{name}.html').write_text(head + sep + body)

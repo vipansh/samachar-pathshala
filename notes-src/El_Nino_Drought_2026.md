@@ -52,7 +52,7 @@ In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; 
 <details><summary>Answer</summary>Only two (1 and 3); the trade winds weaken.</details>
 
 **2.** A positive Indian Ocean Dipole means that: (a) the eastern Indian Ocean is warmer than the western; (b) the western Indian Ocean is warmer than the eastern; (c) the whole ocean is warmer than normal; (d) the Pacific is cooler than the Indian Ocean.
-<details><summary>Answer</summary>(b).</details>
+<details><summary>Answer</summary>(b). A warmer western side usually helps the Indian monsoon; a negative dipole usually weakens it.</details>
 
 **3.** Consider the following pairs: (1) Reservoir storage bulletin : Central Water Commission; (2) Monsoon forecast : India Meteorological Department; (3) Declaration of drought : Union Agriculture Ministry. How many are correctly matched?
 <details><summary>Answer</summary>Only two; the State government declares drought.</details>
