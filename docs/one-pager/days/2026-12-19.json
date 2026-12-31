@@ -31,7 +31,22 @@
     "'Transition supportive' covers activities with no feasible alternative, such as clean coal.",
     "NITI Aayog puts net zero (2070) at $22.7 trillion."
    ],
-   "kind": "Term"
+   "kind": "Term",
+   "fyq": {
+    "s": [
+     "Which one of the following best describes the main purpose of a 'climate finance taxonomy'?"
+    ],
+    "o": [
+     "To fix a country's yearly limit on greenhouse gas emissions",
+     "To set the rate of tax on carbon-intensive imports",
+     "To classify which economic activities can be treated as climate-friendly for investment",
+     "To share the cost of climate damage between rich and poor countries"
+    ],
+    "a": "C",
+    "why": [
+     "A taxonomy is a rulebook of definitions. It tells investors what counts as climate-friendly, so that money reaches real projects and false claims (greenwashing) are harder to make."
+    ]
+   }
   },
   {
    "sec": "IR",
@@ -149,7 +164,27 @@
      "id": "2024-81",
      "why": "It starts only after a census and delimitation, not from the 18th Lok Sabha, so 1 is wrong."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the Constitution (106th Amendment) Act, 2023, consider the following statements:",
+     "1. It reserves seats for women in the Lok Sabha, the Rajya Sabha and the State Legislative Assemblies.",
+     "2. It reserves one-third of the seats already set apart for the Scheduled Castes and the Scheduled Tribes for women of those groups.",
+     "3. Seats reserved for women are to be rotated after each delimitation.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 only",
+     "1 and 2 only",
+     "1 and 3 only",
+     "2 and 3 only"
+    ],
+    "a": "D",
+    "why": [
+     "1 is wrong. The Rajya Sabha and the Legislative Councils are not covered. The Act covers the Lok Sabha, the State Assemblies and the Assembly of Delhi.",
+     "2 and 3 are right."
+    ]
+   }
   }
  ],
  "mains": [

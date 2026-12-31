@@ -38,7 +38,28 @@
     "Recoveries from written-off loans rose from ₹32,909 crore to **₹54,200 crore**, about 40% of the year's write-offs.",
     "A loan becomes a non-performing asset when it is overdue for **90 days** (background)."
    ],
-   "kind": "Banking terms"
+   "kind": "Banking terms",
+   "fyq": {
+    "s": [
+     "A bank writes off a loan for which it had already set aside money in full. Consider the following statements:",
+     "1. The borrower is no longer legally bound to repay the loan.",
+     "2. The gross non-performing assets of the bank fall.",
+     "3. Any amount recovered later from the borrower adds to the bank's income.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "1 and 3 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is wrong. A write-off is a change in the bank's books. Recovery goes on. Only a waiver ends the debt.",
+     "2 is right, because the loan leaves the balance sheet. This is why falling bad loans do not always mean better lending.",
+     "3 is right."
+    ]
+   }
   },
   {
    "sec": "Geography",
@@ -58,7 +79,28 @@
      "id": "2017-66",
      "why": "The dipole compares the western and eastern Indian Ocean, not the Pacific, so 1 is wrong."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to El Niño, consider the following statements:",
+     "1. The trade winds over the tropical Pacific become weaker than normal.",
+     "2. Fish catches off the coast of Peru usually fall.",
+     "3. Every El Niño year has been a drought year in India.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right. Weaker trade winds let warm water spread to the central and eastern Pacific.",
+     "2 is right. The rise of cold, nutrient-rich water off Peru is cut down.",
+     "3 is wrong. In 1997, one of the strongest, India's rain was near normal. The Indian Ocean Dipole and other factors also matter."
+    ]
+   }
   },
   {
    "sec": "Environment",

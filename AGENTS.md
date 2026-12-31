@@ -106,3 +106,13 @@ The user's correction: "asked before" does not make a topic important now. A top
 
 - **31 Dec 2026 page.** New notes: 'Reservation in public jobs' (3 days, constitutional hook, asked in 2023) and 'US strikes on Cuba' (3 days, UN Charter). Mahanadi went into the Mekedatu note and the India-US trade deal into the Canada CEPA note (a table of all trade deals), because the US deal is not signed. The GI Amendment Bill has passed only the Rajya Sabha; the 30 Dec card was corrected. The Constitution (132nd Amendment) Bill became the 107th Amendment Act.
 - Facts taken from outside the paper that day: bad-loan and capital ratios in the RBI report, CAFE-3 notification details, composition of the National Sports Tribunal and committees, and the Forest Rights Act ruling. Each was checked on the web.
+
+## Future questions (31 Dec 2026, the user's request: "FYQ, future year question")
+
+- For each Prelims card you believe UPSC could ask from (usually the `top` ones, 4-7 a day, not every card), write one predicted question in the item's `fyq`: `{"s": [stem lines], "o": [4 options], "a": "B", "why": [one line per statement]}`. The card then shows a 'Future question' button; the answer appears only after an attempt.
+- **Ask the fixed concept beside the news, not the news.** No question on a figure, date or name that only this week's paper would give. Test: could it be asked in 2027 or 2028 by someone who never saw this paper?
+- **UPSC's form (measured on the 2024-26 papers).** 2026: 65 of 100 were 'choose the correct combination of statements', 20 direct, 11 pairs or matching, 3 Statement I/II, and stems averaged 67 words. So most should be 3-4 statements with 'only' combinations; mix in applied cases ('X says..., Y says...', 'other things remaining the same, which would lower...'), pairs and 'how many of the above'.
+- **Traps UPSC uses:** one word swapped (Concurrent for State List), a true body with a wrong parent, 'automatically', 'necessarily', a practice stated as law, a cause and effect reversed. Every wrong statement must be plainly wrong and every right one plainly right; check anything doubtful on the web.
+- It must not copy a past question, and must not be answerable just by reading the card's bold words. Spread the right answers evenly over (a) to (d).
+- It is labelled 'Predicted, not a past question'. Never present it as real.
+- 18-31 Dec have 55 of them. After Prelims 2027, score them with the pages.

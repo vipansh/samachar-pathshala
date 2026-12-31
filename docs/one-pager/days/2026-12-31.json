@@ -49,7 +49,28 @@
      "id": "2012-4",
      "why": "Both are right. The orders have the force of law. They are only laid before the House, which cannot change them."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to delimitation of constituencies in India, consider the following statements:",
+     "1. The composition of the Delimitation Commission is laid down in the Constitution of India.",
+     "2. The validity of a law on delimitation made under the Constitution cannot be called in question in any court.",
+     "3. Members of the Lok Sabha and of the State Legislative Assembly who are associated with the Commission have no right to vote in it.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 only",
+     "1 and 2 only",
+     "1 and 3 only",
+     "2 and 3 only"
+    ],
+    "a": "D",
+    "why": [
+     "1 is wrong. The Constitution only asks for readjustment after a census (Articles 82 and 170). Who sits on the Commission is decided by an Act of Parliament.",
+     "2 is right: Article 329(a).",
+     "3 is right. Associate members can speak, but they cannot vote or sign a decision."
+    ]
+   }
   },
   {
    "sec": "Polity",
@@ -79,7 +100,28 @@
     "- Federations finish their present four-year terms; the Act does not work backwards.",
     "## For Mains",
     "Keywords: autonomy versus accountability, athlete representation, statutory regulator, conflict of interest, Olympic Charter."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the governance of sports in India, consider the following statements:",
+     "1. 'Sports' is a subject in the Concurrent List of the Seventh Schedule.",
+     "2. An appeal against an order of the National Sports Tribunal ordinarily lies to the High Court of the State concerned.",
+     "3. The law requires the executive committee of a national sports body to include women and outstanding sportspersons.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 only",
+     "1 and 3 only",
+     "3 only"
+    ],
+    "a": "D",
+    "why": [
+     "1 is wrong. Sports is in the State List (Entry 33).",
+     "2 is wrong. The appeal goes to the Supreme Court.",
+     "3 is right: at least four women and two sportspersons of merit in a committee of up to 15."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -121,7 +163,29 @@
      "id": "2018-16",
      "why": "1 describes the ratio correctly. 2 is wrong: the RBI fixes the minimum, not each bank."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Other things remaining the same, which of the following would lower a bank's Capital to Risk-weighted Assets Ratio (CRAR)?",
+     "1. The bank moves money out of Government securities and into unsecured personal loans.",
+     "2. The bank suffers a large loss that is met out of its reserves.",
+     "3. The bank issues new equity shares.",
+     "Select the correct answer using the code given below:"
+    ],
+    "o": [
+     "1 only",
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "B",
+    "why": [
+     "The ratio is capital divided by risk-weighted assets.",
+     "1 lowers it. Government securities carry almost no risk weight; unsecured loans carry a high one, so the lower part of the fraction grows.",
+     "2 lowers it, because reserves are part of capital.",
+     "3 raises it, because new shares add capital."
+    ]
+   }
   },
   {
    "sec": "Environment",
@@ -152,7 +216,24 @@
     "- A car can emit more than the limit if the company's average stays within it.",
     "## For Mains",
     "Keywords: fleet average, technology neutrality, compliance loophole, battery supply chain, food versus fuel."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "A car company in India sells a large SUV that emits more carbon dioxide per kilometre than the CAFE target set for the company. 'X' says that the SUV can still be sold, provided the average for all the cars the company sells in the year is within its target. 'Y' says that since the SUV already meets Bharat Stage VI norms, the company automatically meets the CAFE target as well.",
+     "Based on the above, select the correct conclusion:"
+    ],
+    "o": [
+     "The views of both 'X' and 'Y' are correct.",
+     "Only the view of 'Y' is correct.",
+     "Only the view of 'X' is correct.",
+     "The view of neither 'X' nor 'Y' is correct."
+    ],
+    "a": "C",
+    "why": [
+     "'X' is right. CAFE is a limit on the company's average, not on each model.",
+     "'Y' is wrong. Bharat Stage norms limit harmful pollutants such as nitrogen oxides and particles. CAFE limits fuel use and so carbon dioxide. Meeting one says nothing about the other."
+    ]
+   }
   },
   {
    "sec": "IR",
@@ -183,7 +264,30 @@
     "- Having weapons is not the same as an imminent attack.",
     "## For Mains",
     "Keywords: sovereign equality, anticipatory self-defence, imminence, burden of proof, precedent, India's own response to cross-border terror."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the use of force under the Charter of the United Nations, consider the following statements:",
+     "1. A state may act in self-defence only after the Security Council has authorised it.",
+     "2. Measures taken in self-defence must be reported immediately to the Security Council.",
+     "3. The Charter expressly permits a state to strike first against a weapon that may be used against it in future.",
+     "4. The International Court of Justice can decide a dispute between two states only if both have accepted its jurisdiction.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 3",
+     "2 and 4",
+     "2, 3 and 4",
+     "1, 2 and 4"
+    ],
+    "a": "B",
+    "why": [
+     "1 is wrong. Article 51 calls self-defence an inherent right; no prior approval is needed.",
+     "2 is right: Article 51.",
+     "3 is wrong. The Charter speaks of self-defence 'if an armed attack occurs'. A strike against a possible future threat is not mentioned.",
+     "4 is right. The Court works on consent, given case by case, by treaty or by a general declaration."
+    ]
+   }
   },
   {
    "sec": "Environment",
@@ -224,7 +328,28 @@
      "id": "2021-84",
      "why": "The nodal ministry for the Forest Rights Act is Tribal Affairs."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the Forest Rights Act, 2006, consider the following statements:",
+     "1. The condition of living in the forest for three generations applies to other traditional forest dwellers but not to forest-dwelling Scheduled Tribes.",
+     "2. Land rights given under the Act can be inherited but cannot be sold.",
+     "3. Rights under the Act can be recognised even inside National Parks and Sanctuaries.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "D",
+    "why": [
+     "1 is right. Both groups need occupation before 13 December 2005. Only non-tribal dwellers must also show 75 years.",
+     "2 is right: heritable, but not transferable.",
+     "3 is right. The Act's 'forest land' includes Sanctuaries and National Parks. This is the statement most people reject."
+    ]
+   }
   },
   {
    "sec": "IR",
@@ -253,7 +378,29 @@
     "- The EU deal has no investment promise of this kind.",
     "## For Mains",
     "Keywords: enforceable commitments, rebalancing, managed trade, strategic autonomy, supply-chain resilience."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following countries:",
+     "I. Austria",
+     "II. Iceland",
+     "III. Liechtenstein",
+     "IV. Norway",
+     "V. Sweden",
+     "How many of the above are members of the European Free Trade Association (EFTA)?"
+    ],
+    "o": [
+     "Only two",
+     "Only three",
+     "Only four",
+     "All the five"
+    ],
+    "a": "B",
+    "why": [
+     "Iceland, Liechtenstein and Norway are members. The fourth member, Switzerland, is not in the list.",
+     "Austria and Sweden were once members but left when they joined the European Union in 1995."
+    ]
+   }
   },
   {
    "sec": "S&T",

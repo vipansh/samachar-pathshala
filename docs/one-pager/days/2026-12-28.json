@@ -35,7 +35,26 @@
     "## Traps",
     "- Titan belongs to Saturn, not Jupiter.",
     "- Ganymede, not Callisto, is the largest moon."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following statements:",
+     "Statement I: Spacecraft sent beyond Jupiter have generally carried radioisotope generators for electricity instead of solar panels.",
+     "Statement II: The strength of sunlight falls with the square of the distance from the Sun.",
+     "Which one of the following is correct in respect of the above statements?"
+    ],
+    "o": [
+     "Both Statement I and Statement II are correct and Statement II explains Statement I",
+     "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+     "Statement I is correct but Statement II is not correct",
+     "Statement I is not correct but Statement II is correct"
+    ],
+    "a": "A",
+    "why": [
+     "Both are right, and II explains I. Saturn is almost ten times as far from the Sun as the Earth, so it gets only about one-hundredth of the sunlight.",
+     "Juno shows the limit: it runs on solar power at Jupiter, but needs very large panels."
+    ]
+   }
   },
   {
    "sec": "Environment",
@@ -100,7 +119,28 @@
     "- The Asiatic cheetah was declared extinct in India in 1952.",
     "## Vibrant Villages Programme",
     "Development of villages along the northern border in Arunachal Pradesh, Sikkim, Uttarakhand, Himachal Pradesh and Ladakh."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to wetlands, consider the following statements:",
+     "1. The Montreux Record lists Ramsar sites whose ecological character has changed or is likely to change because of human activity.",
+     "2. Chilika Lake is at present on the Montreux Record.",
+     "3. Once a wetland is designated as a Ramsar site, it automatically becomes a protected area under the Wild Life (Protection) Act, 1972.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 only",
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right.",
+     "2 is wrong. Chilika was taken off the Record in 2002 after it was restored. The Indian sites on it are Keoladeo and Loktak.",
+     "3 is wrong. Ramsar status is an international listing. Legal protection in India needs a separate notification."
+    ]
+   }
   },
   {
    "sec": "Polity",
@@ -140,7 +180,28 @@
     "- Religion alone cannot be the basis of backward-class status.",
     "## For Mains",
     "Keywords: substantive equality, quantifiable data, creamy layer, sub-classification, adequate representation."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to reservation in public employment under Article 16 of the Constitution of India, consider the following statements:",
+     "1. Reservation for a backward class of citizens depends on its not being adequately represented in the services under the State.",
+     "2. Reservation for economically weaker sections depends on the same condition.",
+     "3. The Article provides for reservation in promotion for the Scheduled Castes and the Scheduled Tribes, but not for other backward classes.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is right: Article 16(4).",
+     "2 is wrong. Article 16(6), added by the 103rd Amendment, has no condition of inadequate representation.",
+     "3 is right: Article 16(4A)."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -173,7 +234,28 @@
     "- The WTO's Appellate Body has not functioned since 2019.",
     "## For Mains",
     "Keywords: rules-based trade, power-based bargaining, strategic autonomy, non-tariff barriers, export diversification."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Which of the following would normally be consistent with the rules of the World Trade Organization?",
+     "1. India charges no duty on most goods from a country with which it has a trade agreement covering substantially all trade.",
+     "2. India cuts its duty on almonds only for one country, in return for a promise by that country to buy more Indian goods, without any wider trade agreement.",
+     "3. A developed country charges lower duties on goods from developing countries under a general scheme of preferences.",
+     "Select the correct answer using the code given below:"
+    ],
+    "o": [
+     "1 only",
+     "1 and 3 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "B",
+    "why": [
+     "The basic rule is most-favoured-nation: a cut given to one member must go to all.",
+     "1 is allowed as a free trade agreement. 3 is allowed as a preference for developing countries.",
+     "2 breaks the rule. A one-product favour to one country fits neither exception."
+    ]
+   }
   },
   {
    "sec": "S&T",
@@ -229,7 +311,28 @@
     "Tenth Schedule (52nd Amendment, 1985): a member who votes against the party's direction without permission can be disqualified. The Speaker or Chairman decides. The 91st Amendment (2003) removed the 'split' exception.",
     "## For Mains",
     "Keywords: deliberation against party discipline, accountability of the executive, role of the Chair."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the Parliament of India, consider the following statements:",
+     "1. An adjournment motion can be moved in either House.",
+     "2. A short-duration discussion takes place without a formal motion and without voting.",
+     "3. 'Zero Hour' is not mentioned in the Rules of Procedure.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "1 and 3 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is wrong. An adjournment motion carries an element of censure against the government, so it can be moved only in the Lok Sabha.",
+     "2 is right: Rule 193 in the Lok Sabha.",
+     "3 is right. Zero Hour is an informal Indian practice that began in the 1960s."
+    ]
+   }
   },
   {
    "sec": "Geography",
@@ -264,7 +367,28 @@
     "- Leatherback turtle (the largest turtle), Nicobar megapode, saltwater crocodile.",
     "## For Mains",
     "Keywords: strategic location, ecological fragility, consent under the Forest Rights Act, seismic risk, protection of vulnerable tribes."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following pairs (Water passage : Lies between):",
+     "1. Duncan Passage : South Andaman and Little Andaman",
+     "2. Ten Degree Channel : Little Andaman and Car Nicobar",
+     "3. Six Degree Channel : Great Nicobar and Sumatra",
+     "4. Eight Degree Channel : Minicoy and the Maldives",
+     "How many of the above pairs are correctly matched?"
+    ],
+    "o": [
+     "Only one",
+     "Only two",
+     "Only three",
+     "All four"
+    ],
+    "a": "D",
+    "why": [
+     "All four are right.",
+     "From north to south in the Bay of Bengal: Duncan Passage, Ten Degree Channel, Six Degree Channel. The Eight Degree Channel is on the other side of India, in the Arabian Sea."
+    ]
+   }
   },
   {
    "sec": "Geography",

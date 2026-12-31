@@ -26,7 +26,28 @@
      "id": "2018-33",
      "why": "The Additional Protocol covers civilian reactors only. It does not open military sites or give membership of the Nuclear Suppliers Group."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to nuclear power, consider the following statements:",
+     "1. A pressurised heavy water reactor uses heavy water both to slow down neutrons and to carry away heat.",
+     "2. A fast breeder reactor does not need a moderator.",
+     "3. Thorium can be used directly as a fissile fuel in the way that uranium-235 is.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right. Heavy water absorbs few neutrons, so these reactors can run on natural uranium.",
+     "2 is right. It uses fast neutrons, so nothing is needed to slow them.",
+     "3 is wrong. Thorium-232 is fertile, not fissile. It must first absorb a neutron and turn into uranium-233. This is why thorium is the third stage of India's programme."
+    ]
+   }
   },
   {
    "sec": "IR",
@@ -50,7 +71,26 @@
      "id": "2025-81",
      "why": "Screens use rare earths because some of them glow (phosphorescence), so II explains I."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following statements:",
+     "1. Monazite, found in the beach sands of India, is a source of both rare earth elements and thorium.",
+     "2. Gallium and germanium are rare earth elements.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right. The thorium makes monazite an atomic mineral, so its mining is tightly controlled.",
+     "2 is wrong. The rare earths are the 15 lanthanides with scandium and yttrium. Gallium and germanium are critical minerals, which is a wider group."
+    ]
+   }
   },
   {
    "sec": "IR",
@@ -63,7 +103,28 @@
     "The five-year term is custom, not in the Charter.",
     "António Guterres (Portugal) served from 2017."
    ],
-   "kind": "Global body"
+   "kind": "Global body",
+   "fyq": {
+    "s": [
+     "With reference to the appointment of the Secretary-General of the United Nations, consider the following statements:",
+     "1. The Charter of the United Nations fixes the term of office at five years.",
+     "2. A permanent member of the Security Council can block a candidate.",
+     "3. The General Assembly can appoint a person whom the Security Council has not recommended.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 only",
+     "2 and 3 only",
+     "1 and 3 only"
+    ],
+    "a": "B",
+    "why": [
+     "1 is wrong. The Charter is silent on the term; five years is a practice.",
+     "2 is right. The recommendation is not a procedural matter, so the veto applies.",
+     "3 is wrong. Article 97 says the Assembly appoints 'upon the recommendation of the Security Council'."
+    ]
+   }
   },
   {
    "sec": "Economy",

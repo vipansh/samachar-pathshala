@@ -113,6 +113,7 @@ details.rc details .tag{margin-right:6px}
 
 <script src="gloss.js"></script>
 <script>
+document.addEventListener('click',e=>{const b=e.target.closest('.fy');if(b&&window.__day){const it=__day.prelims[+b.dataset.i];Gloss.quiz(it.fyq,it.sec)}});
 document.addEventListener('click',e=>{const b=e.target.closest('.mo');if(!b||!window.__day)return;const it=(b.dataset.k==='p'?__day.prelims:__day.mains)[+b.dataset.i];Gloss.open({title:it.title,html:Gloss.fmt(it.more)})});
 document.addEventListener('DOMContentLoaded',()=>Gloss.watch(document.getElementById('page')));
 </script>
@@ -151,7 +152,7 @@ function render(day,old){
   const fig=i=>i.fig?`<figure class="fig"><img src="${esc(i.fig.src)}" alt="${esc(i.fig.caption||'')}" loading="lazy"><figcaption>${esc(i.fig.caption||'')}</figcaption></figure>`:'';
   const ul=p=>`<ul>${(p||[]).map(x=>`<li>${hl(x)}</li>`).join('')}</ul>`;
   window.__day=day;
-  const pre=(day.prelims||[]).map((i,ix)=>`<article class="it ${i.top?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.top?'hi':''}">${esc(i.kind||i.sec)}</span>${esc(i.title)}${i.pyq?(i.pyqs&&i.pyqs.length?`<button class="pq" data-q="${esc(i.pyqs.map(p=>p.id).join(','))}" data-w="${esc(JSON.stringify(Object.fromEntries(i.pyqs.map(p=>[p.id,p.why||'']))))}">${esc(i.pyq)}</button>`:`<span class="pq">${esc(i.pyq)}</span>`):''}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${ul(i.pts)}${fig(i)}${i.more?`<button class="mo" data-k="p" data-i="${ix}">Revise the full concept</button>`:''}</article>`).join('');
+  const pre=(day.prelims||[]).map((i,ix)=>`<article class="it ${i.top?'imp':''}" data-sec="${esc(i.sec)}"><h3><span class="tag ${i.top?'hi':''}">${esc(i.kind||i.sec)}</span>${esc(i.title)}${i.pyq?(i.pyqs&&i.pyqs.length?`<button class="pq" data-q="${esc(i.pyqs.map(p=>p.id).join(','))}" data-w="${esc(JSON.stringify(Object.fromEntries(i.pyqs.map(p=>[p.id,p.why||'']))))}">${esc(i.pyq)}</button>`:`<span class="pq">${esc(i.pyq)}</span>`):''}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${ul(i.pts)}${fig(i)}${i.more?`<button class="mo" data-k="p" data-i="${ix}">Revise the full concept</button>`:''}${i.fyq?`<button class="fy" data-i="${ix}">Future question</button>`:''}</article>`).join('');
   const mn=(day.mains||[]).map(i=>`<article class="it mn"><h3><span class="tag">${esc(i.gs)}</span>${esc(i.title)}</h3>${i.why?`<p class="why">${esc(i.why)}</p>`:''}${i.kw&&i.kw.length?`<p class="kw">${i.kw.map(k=>`<span>${esc(k)}</span>`).join('')}</p>`:''}${ul(i.pts)}</article>`).join('');
   $('#page').innerHTML=`
   <div class="meta"><span><b>${esc(nice(day.date))}</b></span><span>${esc(day.paper)}</span><span>Revise on: <b>${esc(nice(plus(day.date,3)))}</b> (day 4)</span></div>

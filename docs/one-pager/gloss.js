@@ -10,7 +10,7 @@
   const css = `
 .g{border-bottom:1.5px dotted #1d2bd8;cursor:help;position:relative}
 @media(hover:hover){.g:hover::after{content:attr(data-tip);position:absolute;left:0;top:1.55em;z-index:50;width:max-content;max-width:290px;background:#111;color:#fff;font:400 12.5px/1.45 Inter,system-ui,sans-serif;padding:7px 10px;border-radius:6px;white-space:normal;text-transform:none;letter-spacing:0;box-shadow:0 4px 14px rgba(0,0,0,.25)}}
-.mo{display:inline-block;font:600 12.5px/1 Inter,system-ui,sans-serif;color:#1d2bd8;background:none;border:0;border-bottom:1px solid #1d2bd8;padding:0 0 2px;margin:8px 0 2px;cursor:pointer}
+.fy{font:600 12px/1.3 Inter,system-ui,sans-serif;color:#7a3300;background:#fff1e3;border:1px solid #efc59c;border-radius:5px;padding:4px 9px;margin:6px 0 0 14px;cursor:pointer}.fy:hover{background:#ffe4c8}@media print{.fy{display:none}}.mo{display:inline-block;font:600 12.5px/1 Inter,system-ui,sans-serif;color:#1d2bd8;background:none;border:0;border-bottom:1px solid #1d2bd8;padding:0 0 2px;margin:8px 0 2px;cursor:pointer}
 #gp[hidden]{display:none}
 #gp .gb{position:fixed;inset:0;background:rgba(0,0,0,.28);z-index:90}
 #gp aside{position:fixed;top:0;right:0;bottom:0;width:min(420px,94vw);background:#fff;color:#111;z-index:91;overflow:auto;padding:22px 22px 30px;box-shadow:-10px 0 34px rgba(0,0,0,.2);font:400 15px/1.55 Inter,system-ui,sans-serif}
@@ -124,39 +124,41 @@ button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:
   const L = 'abcd';
   let whyAll = null;
   const loadWhy = () => whyAll || (whyAll = fetch(here + '../pyq/why.json').then(r => r.json()).catch(() => { whyAll = null; return {}; }));
-  function openPyq(ids, why) {
-    why = why || {};
-    Promise.all([loadWhy(), ...ids.map(id => year(id.split('-')[0]))]).then(([W, ...all]) => {
-      const html = ids.map((id, i) => {
-        const [y, n] = id.split('-'), q = all[i][n], head = '<h5>Prelims ' + esc(y) + ' · Question ' + esc(n);
-        if (!q) return '<div class="qb"><h5>' + head.slice(4) + '</h5><p>This question could not be loaded. Close this and try again.</p></div>';
-        const o = q.o.length ? q.o : ['', '', '', ''];
-        return '<div class="qb" data-id="' + esc(id) + '">' + head + (q.subj ? ' · ' + esc(q.subj) : '') + '</h5>' +
-          q.s.map(x => '<p>' + esc(x) + '</p>').join('') +
-          '<ul class="qo">' + o.map((t, j) => '<li><button type="button" data-o="' + j + '">(' + L[j] + ') ' + esc(t) + '</button></li>').join('') + '</ul>' +
-          '<button type="button" class="qs">I don\'t know. Show the answer</button><div class="qr" tabindex="-1" hidden></div></div>';
-      }).join('');
-      open({ title: ids.length > 1 ? 'Try these questions' : 'Try this question', html });
-      ids.forEach((id, i) => {
-        const [y, n] = id.split('-'), q = all[i][n], box = panel.querySelector('.qb[data-id="' + id + '"]'); if (!q || !box) return;
-        const k = 'ABCD'.indexOf(q.a), reason = why[id] || W[id];
-        const reveal = pick => {
-          if (box.classList.contains('done')) return;
-          box.classList.add('done');
-          const li = box.querySelectorAll('.qo li'); li.forEach(x => { x.firstChild.disabled = true; });
-          if (li[k]) li[k].classList.add('ok'); if (pick >= 0 && pick !== k && li[pick]) li[pick].classList.add('no');
-          box.querySelector('.qs').hidden = true;
-          const r = box.querySelector('.qr');
-          r.innerHTML = '<p class="qa">' + (pick < 0 ? '' : pick === k ? '<b class="y">Correct.</b> ' : '<b class="x">Not correct.</b> You chose (' + L[pick] + '). ') +
-            '<b>Answer: (' + (L[k] || '?') + ')</b>' + (q.o[k] ? ' ' + esc(q.o[k]) : '') + '</p>' + (reason ? '<p class="qw">' + esc(reason) + '</p>' : '') +
-            (y === '2026' ? '<p class="gk">Not yet checked against UPSC\'s final key for 2026.</p>' : '');
-          r.hidden = false; apply(box); r.focus({ preventScroll: true }); r.scrollIntoView({ block: 'nearest' });
-        };
-        box.querySelectorAll('.qo button').forEach(b => { b.onclick = () => reveal(+b.dataset.o); });
-        box.querySelector('.qs').onclick = () => reveal(-1);
-      });
+  // list: [{ head, q: {s, o, a}, reason (text or list of lines), foot }]
+  function ask(title, list) {
+    const html = list.map(({ head, q }, i) => '<div class="qb" data-n="' + i + '"><h5>' + esc(head) + '</h5>' + (!q ? '<p>This question could not be loaded. Close this and try again.</p>' :
+      q.s.map(x => '<p>' + esc(x) + '</p>').join('') +
+      '<ul class="qo">' + (q.o.length ? q.o : ['', '', '', '']).map((t, j) => '<li><button type="button" data-o="' + j + '">(' + L[j] + ') ' + esc(t) + '</button></li>').join('') + '</ul>' +
+      '<button type="button" class="qs">I don\'t know. Show the answer</button><div class="qr" tabindex="-1" hidden></div>') + '</div>').join('');
+    open({ title, html });
+    list.forEach(({ q, reason, foot }, i) => {
+      const box = panel.querySelector('.qb[data-n="' + i + '"]'); if (!q || !box) return;
+      const k = 'ABCD'.indexOf(q.a), lines = Array.isArray(reason) ? reason : reason ? [reason] : [];
+      const reveal = pick => {
+        if (box.classList.contains('done')) return;
+        box.classList.add('done');
+        const li = box.querySelectorAll('.qo li'); li.forEach(x => { x.firstChild.disabled = true; });
+        if (li[k]) li[k].classList.add('ok'); if (pick >= 0 && pick !== k && li[pick]) li[pick].classList.add('no');
+        box.querySelector('.qs').hidden = true;
+        const r = box.querySelector('.qr');
+        r.innerHTML = '<p class="qa">' + (pick < 0 ? '' : pick === k ? '<b class="y">Correct.</b> ' : '<b class="x">Not correct.</b> You chose (' + L[pick] + '). ') +
+          '<b>Answer: (' + (L[k] || '?') + ')</b>' + (q.o[k] ? ' ' + esc(q.o[k]) : '') + '</p>' + lines.map(x => '<p class="qw">' + esc(x) + '</p>').join('') +
+          (foot ? '<p class="gk">' + esc(foot) + '</p>' : '');
+        r.hidden = false; apply(box); r.focus({ preventScroll: true }); r.scrollIntoView({ block: 'nearest' });
+      };
+      box.querySelectorAll('.qo button').forEach(b => { b.onclick = () => reveal(+b.dataset.o); });
+      box.querySelector('.qs').onclick = () => reveal(-1);
     });
   }
+  function openPyq(ids, why) {
+    why = why || {};
+    Promise.all([loadWhy(), ...ids.map(id => year(id.split('-')[0]))]).then(([W, ...all]) => ask(ids.length > 1 ? 'Try these questions' : 'Try this question', ids.map((id, i) => {
+      const [y, n] = id.split('-'), q = all[i][n];
+      return { q, head: 'Prelims ' + y + ' · Question ' + n + (q && q.subj ? ' · ' + q.subj : ''), reason: why[id] || W[id], foot: y === '2026' ? 'Not yet checked against UPSC\'s final key for 2026.' : '' };
+    })));
+  }
+  // A predicted question written for this card (item.fyq).
+  const quiz = (q, sec) => ask('Future question', [{ q, head: 'Predicted, not a past question' + (sec ? ' · ' + sec : ''), reason: q.why }]);
   document.addEventListener('click', e => {
     const t = e.target.closest && e.target.closest('.g,button.pq'); if (!t) return;
     e.preventDefault(); e.stopPropagation();
@@ -166,6 +168,6 @@ button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); if (e.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('g')) document.activeElement.click(); });
 
   function watch(el) { if (!el) return; const run = () => ready.then(() => apply(el)); new MutationObserver(run).observe(el, { childList: true }); run(); }
-  window.Gloss = { ready, apply, open, close, fmt, watch, openPyq };
+  window.Gloss = { ready, apply, open, close, fmt, watch, openPyq, quiz };
   if (auto) document.addEventListener('DOMContentLoaded', () => ready.then(() => apply(document.body)));
 })();

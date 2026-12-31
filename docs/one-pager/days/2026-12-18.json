@@ -13,7 +13,27 @@
     "Shares the lean-season flow (Jan 1–May 31) at Farakka Barrage.",
     "Farakka diverts water into the Bhagirathi–Hooghly to keep Kolkata port navigable."
    ],
-   "kind": "Treaty"
+   "kind": "Treaty",
+   "fyq": {
+    "s": [
+     "With reference to the Ganga Waters Treaty of 1996 between India and Bangladesh, consider the following statements:",
+     "1. It shared the flow of the river at Farakka from January to May.",
+     "2. When the flow was 70,000 cusecs or less, the two countries were to share it equally.",
+     "3. The barrage at Farakka was built to send water into the Bhagirathi-Hooghly.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "D",
+    "why": [
+     "All three are right.",
+     "The treaty covered only the lean season, in ten-day periods. The barrage was meant to flush silt and keep Kolkata port open to ships."
+    ]
+   }
   },
   {
    "sec": "IR",
@@ -94,7 +114,28 @@
      "id": "2014-29",
      "why": "Anti-defection is the Tenth Schedule, added by the 52nd Amendment in 1985."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the Tenth Schedule to the Constitution of India, consider the following statements:",
+     "1. A member elected as an independent is disqualified on joining a political party after the election.",
+     "2. One-third of the members of a legislature party can break away without being disqualified.",
+     "3. The decision of the Speaker on disqualification cannot be reviewed by any court.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 only",
+     "1 and 3 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right. A nominated member, by contrast, gets six months to join a party.",
+     "2 is wrong. The 91st Amendment (2003) removed this 'split' rule. Only a merger backed by two-thirds is protected.",
+     "3 is wrong. In Kihoto Hollohan (1992) the Supreme Court held that the decision can be reviewed."
+    ]
+   }
   },
   {
    "sec": "Polity",
@@ -119,7 +160,28 @@
     "The River Ganga Authorities Order, 2016 (under the EP Act, 1986) had made the floodplain 'construction-free'.",
     "Its Aug 2026 amendment dropped that line, but the SC says it does not permit construction."
    ],
-   "kind": "Rivers"
+   "kind": "Rivers",
+   "fyq": {
+    "s": [
+     "A stretch of a river is described as lying in the '100-year flood' zone. Consider the following statements:",
+     "1. A flood of that size will come once in every 100 years, at regular gaps.",
+     "2. There is a one per cent chance of a flood of that size in any year.",
+     "3. Two floods of that size can come in two successive years.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 only",
+     "2 only",
+     "3 only",
+     "2 and 3 only"
+    ],
+    "a": "D",
+    "why": [
+     "1 is wrong. The term is a probability, not a timetable.",
+     "2 is right: 1 in 100.",
+     "3 is right. Each year carries the same one per cent chance, whatever happened the year before. Climate change can also make the old estimate too low."
+    ]
+   }
   },
   {
    "sec": "Environment",

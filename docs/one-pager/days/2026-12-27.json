@@ -47,7 +47,28 @@
     "- Most reefs are in tropical waters, but cold-water corals exist in the deep sea.",
     "## For Mains",
     "Keywords: marine heatwave, blue economy, fishers' livelihoods, natural coastal defence, reef restoration."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to coral reefs, consider the following statements:",
+     "1. A bleached coral is a dead coral.",
+     "2. Reef-building corals get most of their food from algae that live inside their tissues.",
+     "3. More carbon dioxide dissolved in sea water makes it harder for corals to build their skeletons.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 only",
+     "1 and 2 only",
+     "1 and 3 only",
+     "2 and 3 only"
+    ],
+    "a": "D",
+    "why": [
+     "1 is wrong. Bleaching means the coral has expelled its algae. It is starving but can recover if the water cools soon.",
+     "2 is right. The algae (zooxanthellae) make food from sunlight, which is why reefs grow in clear, shallow water.",
+     "3 is right. Dissolved carbon dioxide makes the sea more acidic and leaves less carbonate for the skeleton."
+    ]
+   }
   },
   {
    "sec": "S&T",
@@ -88,7 +109,23 @@
     "- Taiwan leads advanced fabrication; the 2026 question asked plant-and-place pairs.",
     "## For Mains",
     "Keywords: supply-chain resilience, strategic autonomy, water and power needs, skilled talent, design-led growth."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "In the making of semiconductor chips, which one of the following is done in an assembly, testing and packaging unit, and not in a wafer fabrication plant?"
+    ],
+    "o": [
+     "Printing circuit patterns on silicon with ultraviolet light",
+     "Adding impurities to silicon to change how it conducts",
+     "Growing a thin layer of oxide on the silicon surface",
+     "Cutting the finished wafer into chips and sealing each in a protective case"
+    ],
+    "a": "D",
+    "why": [
+     "Patterning, adding impurities (doping) and growing oxide layers are steps of fabrication.",
+     "Cutting, connecting, sealing and testing come after it. Most of the units producing in India today do only this later stage."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -119,7 +156,28 @@
     "- A compulsory licence is legal under TRIPS.",
     "## For Mains",
     "Keywords: TRIPS-plus, access to medicines, pharmacy of the Global South, evergreening, balance of innovation and affordability."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to medicines and intellectual property, consider the following statements:",
+     "1. Data exclusivity can delay a generic medicine even when no patent on it is in force.",
+     "2. The TRIPS Agreement lays down a minimum number of years of data exclusivity that every member must give.",
+     "3. A compulsory licence allows a patented medicine to be made without the consent of the patent holder.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is right. The regulator cannot rely on the first company's trial data during that period, so the generic waits.",
+     "2 is wrong. Article 39.3 asks members to protect trial data against unfair commercial use. It fixes no number of years.",
+     "3 is right."
+    ]
+   }
   },
   {
    "sec": "S&T",
@@ -162,7 +220,27 @@
     "- Rare earths are not radioactive themselves; monazite is, because of thorium.",
     "## For Mains",
     "Keywords: waste to wealth, circular economy, urban mining, supply-chain diversification."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to 'red mud', consider the following statements:",
+     "1. It is a waste produced when alumina is extracted from bauxite.",
+     "2. It is strongly alkaline.",
+     "3. Its colour is mainly due to iron oxides.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "D",
+    "why": [
+     "All three are right. The Bayer process dissolves bauxite in caustic soda. What does not dissolve, mostly iron oxides, is left as an alkaline red waste.",
+     "It also holds nearly all the rare earths of the bauxite, which is why it is in the news."
+    ]
+   }
   },
   {
    "sec": "Environment",

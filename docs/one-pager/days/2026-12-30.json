@@ -46,7 +46,28 @@
      "id": "2024-46",
      "why": "All four qualify. Farm residue, wood waste and sewage sludge are waste feedstock; corn grain counts through the alcohol-to-jet route."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA), consider the following statements:",
+     "1. It was adopted by a specialised agency of the United Nations.",
+     "2. It requires an airline to offset the emissions of its domestic as well as its international flights.",
+     "3. An airline can lower its offsetting requirement by using eligible sustainable aviation fuel.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is right: the International Civil Aviation Organization.",
+     "2 is wrong. As its name says, it covers international flights only.",
+     "3 is right. Eligible fuel reduces the amount to be offset; the rest is met with approved carbon credits."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -90,7 +111,25 @@
      "id": "2015-99",
      "why": "Banaras brocades and the Tirupati laddu are registered GIs; daal-bati-churma is not."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following statements:",
+     "Statement I: In India, a registered Geographical Indication cannot be sold, licensed or mortgaged by a producer.",
+     "Statement II: A Geographical Indication identifies goods with a place of origin and is held for all the genuine producers of that place, not for a single owner.",
+     "Which one of the following is correct in respect of the above statements?"
+    ],
+    "o": [
+     "Both Statement I and Statement II are correct and Statement II explains Statement I",
+     "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+     "Statement I is correct but Statement II is not correct",
+     "Statement I is not correct but Statement II is correct"
+    ],
+    "a": "A",
+    "why": [
+     "Both are right, and II is the reason for I. A trademark is one owner's property and can be sold. A Geographical Indication belongs to a community of producers, so the 1999 Act bars its transfer."
+    ]
+   }
   },
   {
    "sec": "Geography",
@@ -126,7 +165,23 @@
      "id": "2026-40",
      "why": "Bahrain and Qatar lie inside the Persian Gulf, so their ships must pass Hormuz. Syria is on the Mediterranean and Egypt on the Mediterranean and the Red Sea."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "A ship sails directly from the Gulf of Mexico into the Caribbean Sea, keeping Cuba to its east. Through which one of the following does it pass?"
+    ],
+    "o": [
+     "Windward Passage",
+     "Strait of Florida",
+     "Mona Passage",
+     "Yucatán Channel"
+    ],
+    "a": "D",
+    "why": [
+     "The Yucatán Channel lies between Mexico and the western tip of Cuba.",
+     "The Strait of Florida leads from the Gulf to the Atlantic. The Windward Passage is between Cuba and Haiti. The Mona Passage is between the Dominican Republic and Puerto Rico."
+    ]
+   }
   },
   {
    "sec": "Polity",
@@ -162,7 +217,28 @@
      "id": "2024-84",
      "why": "The President notifies the list and only Parliament can change it, so statement 1 is wrong. The lists are State-wise, so statement 2 is right."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the Scheduled Tribes in India, consider the following statements:",
+     "1. A community listed as a Scheduled Tribe in one State is treated as a Scheduled Tribe in every other State.",
+     "2. Once the list for a State has been notified, a community can be added to it only by a law made by Parliament.",
+     "3. Unlike the Scheduled Castes, a person's religion is not a condition for being a member of a Scheduled Tribe.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "1 and 3 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is wrong. The lists are drawn up State by State.",
+     "2 is right: Article 342(2). The President issues the first list; after that only Parliament can change it.",
+     "3 is right. The Scheduled Castes order is limited to Hindus, Sikhs and Buddhists. The Scheduled Tribes order has no such condition."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -207,7 +283,27 @@
      "id": "2019-62",
      "why": "Sand is a minor mineral and States make the rules against illegal mining, so 1 and 3 are right. 2 is wrong because the States, not the Centre, make the rules for granting leases."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to minerals in India, consider the following statements:",
+     "1. The power to declare a mineral as a 'minor mineral' rests with the State Governments.",
+     "2. The Supreme Court has held that royalty paid on minerals is not a tax.",
+     "3. State Legislatures have the power to tax mineral rights.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "1 and 3 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is wrong. The Centre notifies minor minerals. The States make the rules for them.",
+     "2 and 3 are right. A nine-judge Bench said so in 2024: royalty is a payment under the lease, and States can tax mineral rights under Entry 50 of the State List, subject to limits set by Parliament."
+    ]
+   }
   },
   {
    "sec": "Economy",

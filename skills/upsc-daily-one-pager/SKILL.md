@@ -132,3 +132,13 @@ The user's correction: "asked before" does not make a topic important now. A top
 - **Do not leak the answer** in the `pyq` label or a topic label ("Asked 2019: foreign investors", not "participatory notes"). Topic labels that leak are replaced in `pyq-analysis/data/safe_topics.json`; old papers with lost statement numbers are fixed in `stem_fixes.json`. Run `tools/build_pyq.py` after changing either.
 - **Topic notes:** in `<div class="pyq">` start each bullet with `**2024 Q81.**`. The page shows only the year, number and topic as a button; the text after it stays in the Markdown.
 - **Practice questions and recall:** the answer stays closed until opened, and must include the reason, not only the letter.
+
+## Future questions (31 Dec 2026, the user's request: "FYQ, future year question")
+
+- For each Prelims card you believe UPSC could ask from (usually the `top` ones, 4-7 a day, not every card), write one predicted question in the item's `fyq`: `{"s": [stem lines], "o": [4 options], "a": "B", "why": [one line per statement]}`. The card then shows a 'Future question' button; the answer appears only after an attempt.
+- **Ask the fixed concept beside the news, not the news.** No question on a figure, date or name that only this week's paper would give. Test: could it be asked in 2027 or 2028 by someone who never saw this paper?
+- **UPSC's form (measured on the 2024-26 papers).** 2026: 65 of 100 were 'choose the correct combination of statements', 20 direct, 11 pairs or matching, 3 Statement I/II, and stems averaged 67 words. So most should be 3-4 statements with 'only' combinations; mix in applied cases ('X says..., Y says...', 'other things remaining the same, which would lower...'), pairs and 'how many of the above'.
+- **Traps UPSC uses:** one word swapped (Concurrent for State List), a true body with a wrong parent, 'automatically', 'necessarily', a practice stated as law, a cause and effect reversed. Every wrong statement must be plainly wrong and every right one plainly right; check anything doubtful on the web.
+- It must not copy a past question, and must not be answerable just by reading the card's bold words. Spread the right answers evenly over (a) to (d).
+- It is labelled 'Predicted, not a past question'. Never present it as real.
+- 18-31 Dec have 55 of them. After Prelims 2027, score them with the pages.

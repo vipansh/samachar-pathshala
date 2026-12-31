@@ -17,7 +17,27 @@
     "It wants a **permanent statutory body** for the Aravalli and a management plan by **ICFRE**, an autonomous body of the Environment Ministry.",
     "The Aravalli is among the oldest mountain systems on Earth, about two billion years old."
    ],
-   "kind": "Places"
+   "kind": "Places",
+   "fyq": {
+    "s": [
+     "With reference to the Aravalli Range, consider the following statements:",
+     "1. It is an old fold mountain range that has been worn down by erosion.",
+     "2. Guru Shikhar is its highest peak.",
+     "3. The Luni river rises in it and ends in the Rann of Kachchh.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "D",
+    "why": [
+     "All three are right.",
+     "The Luni rises near Ajmer, turns salty on its way and never reaches the sea. The range also slows the spread of the Thar Desert and feeds groundwater, which is why the way a 'hill' is defined matters."
+    ]
+   }
   },
   {
    "sec": "Environment",
@@ -30,7 +50,27 @@
     "Telangana offered the most land (3,897.65 ha) but none was selected. Rajasthan has the most selected (56.15 ha).",
     "Concerns: how a credit is defined, **monoculture** plantations, and indirect diversion of forest land."
    ],
-   "kind": "Scheme"
+   "kind": "Scheme",
+   "fyq": {
+    "s": [
+     "With reference to the Green Credit Programme, consider the following statements:",
+     "1. It was notified under the Environment (Protection) Act, 1986.",
+     "2. The Indian Council of Forestry Research and Education is its administrator.",
+     "3. One green credit stands for one tonne of carbon dioxide removed from the air.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "A",
+    "why": [
+     "1 and 2 are right.",
+     "3 is wrong. That describes a carbon credit. A green credit rewards a voluntary environmental action, such as restoring degraded land."
+    ]
+   }
   },
   {
    "sec": "Environment",
@@ -45,7 +85,27 @@
     "The **Uttarakhand High Court** declared the Ganga and Yamuna living entities in 2017; the Supreme Court stayed it.",
     "Constitution: **Art. 48A** (State to protect the environment) and **Art. 51A(g)** (citizen's duty)."
    ],
-   "kind": "Term"
+   "kind": "Term",
+   "fyq": {
+    "s": [
+     "Consider the following pairs (Natural feature given legal rights : Country):",
+     "1. Whanganui river : New Zealand",
+     "2. Atrato river : Colombia",
+     "3. Mar Menor lagoon : Ecuador",
+     "How many of the above pairs are correctly matched?"
+    ],
+    "o": [
+     "Only one",
+     "Only two",
+     "All three",
+     "None"
+    ],
+    "a": "B",
+    "why": [
+     "1 and 2 are right.",
+     "3 is wrong. The Mar Menor is in Spain. Ecuador is known for being the first country to put the rights of Nature in its Constitution, in 2008."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -66,7 +126,28 @@
      "id": "2025-45",
      "why": "UPSC's key says two. Ethanol and urea can both be made from syngas."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to coal gasification, consider the following statements:",
+     "1. Coal is burnt completely in plenty of air to get the most heat.",
+     "2. The gas obtained is mainly a mixture of carbon monoxide and hydrogen.",
+     "3. Hydrogen obtained in this way is called 'green hydrogen'.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 only",
+     "2 only",
+     "2 and 3 only",
+     "1 and 3 only"
+    ],
+    "a": "B",
+    "why": [
+     "1 is wrong. Gasification uses limited oxygen and steam so that the coal does not burn fully.",
+     "2 is right. This gas (syngas) is turned into methanol, ammonia and fertilizers.",
+     "3 is wrong. Green hydrogen comes from splitting water with renewable electricity."
+    ]
+   }
   },
   {
    "sec": "Economy",

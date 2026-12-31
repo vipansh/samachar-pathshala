@@ -52,7 +52,23 @@
      "id": "2023-57",
      "why": "Japan has its own system, QZSS. Australia, Canada and Israel do not."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "A satellite navigation receiver on the ground normally needs signals from at least four satellites at the same time. Which one of the following best explains why four are needed and not three?"
+    ],
+    "o": [
+     "The fourth satellite measures the speed at which the receiver is moving.",
+     "One of the four is always kept as a spare in case a signal is lost.",
+     "The receiver must work out the error in its own clock in addition to its three position coordinates.",
+     "Three satellites can cover only one half of the sky."
+    ],
+    "a": "C",
+    "why": [
+     "Position has three unknowns: latitude, longitude and height. The receiver's cheap clock adds a fourth unknown, its time error. Four unknowns need four signals.",
+     "This is why NavIC, with only three working satellites, could not give a position on its own."
+    ]
+   }
   },
   {
    "sec": "Geography",
@@ -95,7 +111,28 @@
      "id": "2015-66",
      "why": "Statement 2 is right: the winter rain comes with the westerlies. Statement 1 is wrong because the westerlies blow between about 30° and 60° in each hemisphere, not from 30° N to 60° S."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to western disturbances, consider the following statements:",
+     "1. They are extratropical systems carried towards India by westerly winds of the upper air.",
+     "2. They bring most of the winter rain received by the Coromandel Coast.",
+     "3. They get their energy mainly from the heat released by a warm tropical sea, as cyclones do.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 only",
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right. They come from the Mediterranean region with the subtropical westerly jet stream.",
+     "2 is wrong. That rain comes from the northeast monsoon.",
+     "3 is wrong. They grow where cold and warm air meet. Tropical cyclones draw energy from warm seas."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -136,7 +173,22 @@
      "id": "2012-89",
      "why": "Cement, fertilizers, natural gas and refinery products are core industries. Textiles are not."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Suppose that in a given year every factory in India produces exactly the same quantity of goods as in the previous year, but the prices of these goods double. Other things remaining the same, the Index of Industrial Production (IIP) would"
+    ],
+    "o": [
+     "double",
+     "rise, but by less than half",
+     "stay almost unchanged",
+     "fall sharply"
+    ],
+    "a": "C",
+    "why": [
+     "The IIP measures the volume of output, not its value. Items reported in rupees are first corrected for the change in prices. So a price rise alone does not move the index."
+    ]
+   }
   },
   {
    "sec": "Polity",
@@ -171,7 +223,27 @@
     "- 'Road Accidents in India' is published by the Road Transport Ministry, not by the National Crime Records Bureau.",
     "## For Mains",
     "Keywords: enforcement gap, safe-system approach, graded penalties, cooperative federalism, black spots, behaviour change."
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following pairs (Subject : List in the Seventh Schedule):",
+     "1. National highways : Union List",
+     "2. Mechanically propelled vehicles : Concurrent List",
+     "3. Taxes on vehicles for use on roads : Union List",
+     "How many of the above pairs are correctly matched?"
+    ],
+    "o": [
+     "Only one",
+     "Only two",
+     "All three",
+     "None"
+    ],
+    "a": "B",
+    "why": [
+     "1 is right (Union List, Entry 23) and 2 is right (Concurrent List, Entry 35).",
+     "3 is wrong. Taxes on vehicles are in the State List (Entry 57). This is why road tax differs from State to State."
+    ]
+   }
   },
   {
    "sec": "Geography",
@@ -221,7 +293,29 @@
      "id": "2022-88",
      "why": "Anatolia is in Turkey and Amhara in Ethiopia. Cabo Delgado is in Mozambique and Catalonia in Spain."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following countries:",
+     "I. Chad",
+     "II. Eritrea",
+     "III. Ethiopia",
+     "IV. Libya",
+     "V. South Sudan",
+     "How many of the above are landlocked and also share a border with Sudan?"
+    ],
+    "o": [
+     "Only two",
+     "Only three",
+     "Only four",
+     "All the five"
+    ],
+    "a": "B",
+    "why": [
+     "All five border Sudan. Chad, Ethiopia and South Sudan are landlocked.",
+     "Eritrea has a Red Sea coast and Libya a Mediterranean coast. Ethiopia lost its coast when Eritrea became independent in 1993."
+    ]
+   }
   },
   {
    "sec": "S&T",

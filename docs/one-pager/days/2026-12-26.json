@@ -23,7 +23,28 @@
      "id": "2026-41",
      "why": "Silver: assets. Blue: information about a person. Black: unidentified bodies. Green: warning about a likely offender."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to Interpol, consider the following statements:",
+     "1. A Red Notice is an international arrest warrant that every member country must carry out.",
+     "2. In India, the Central Bureau of Investigation acts as the National Central Bureau for Interpol.",
+     "3. Its Constitution forbids it from taking up matters of a political, military, religious or racial character.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "B",
+    "why": [
+     "1 is wrong. It is a request to locate and provisionally arrest a person. Each country decides what force to give it.",
+     "2 is right.",
+     "3 is right: Article 3 of its Constitution. Countries often cite it when a Red Notice against a politician is refused."
+    ]
+   }
   },
   {
    "sec": "Environment",
@@ -45,7 +66,26 @@
      "id": "2025-34",
      "why": "Article 6 covers both: trading of emission cuts between countries (6.2 and 6.4) and non-market cooperation (6.8)."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following statements:",
+     "Statement I: Under India's Carbon Credit Trading Scheme, a factory can meet its target even in a year in which its total emissions rise.",
+     "Statement II: The targets under the scheme are fixed as emissions per unit of output and not as an absolute limit.",
+     "Which one of the following is correct in respect of the above statements?"
+    ],
+    "o": [
+     "Both Statement I and Statement II are correct and Statement II explains Statement I",
+     "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+     "Statement I is correct but Statement II is not correct",
+     "Statement I is not correct but Statement II is correct"
+    ],
+    "a": "A",
+    "why": [
+     "Both are right, and II explains I. If output grows faster than emissions, emissions per tonne fall although the total rises.",
+     "The European and British systems instead put a falling cap on total emissions. This difference is at the centre of the dispute over carbon border taxes."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -87,7 +127,28 @@
     "**Shaksgam Valley**: in Pakistan-occupied Jammu and Kashmir, where China has built roads.",
     "The **Border Roads Organisation** is under the Defence Ministry. It uses the New Austrian Tunnelling Method in the Himalayas."
    ],
-   "kind": "Places"
+   "kind": "Places",
+   "fyq": {
+    "s": [
+     "Consider the following pairs (Mountain pass : What it connects):",
+     "1. Zoji La : Kashmir Valley and Ladakh",
+     "2. Se La : Tawang and the rest of Arunachal Pradesh",
+     "3. Nathu La : Uttarakhand and Tibet",
+     "4. Shipki La : Himachal Pradesh and Tibet",
+     "How many of the above pairs are correctly matched?"
+    ],
+    "o": [
+     "Only one",
+     "Only two",
+     "Only three",
+     "All four"
+    ],
+    "a": "C",
+    "why": [
+     "1, 2 and 4 are right.",
+     "3 is wrong. Nathu La connects Sikkim and Tibet. The passes of Uttarakhand include Lipulekh, Mana and Niti."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -99,7 +160,28 @@
     "The new model aims at stronger investor protection and **faster dispute resolution**.",
     "It gives foreign investors certain guarantees when disputes arise."
    ],
-   "kind": "Treaty"
+   "kind": "Treaty",
+   "fyq": {
+    "s": [
+     "With reference to India's Model Bilateral Investment Treaty of 2016, consider the following statements:",
+     "1. A foreign investor had to try the remedies available in India for at least five years before going to international arbitration.",
+     "2. Taxation measures were kept outside its scope.",
+     "3. It gave foreign investors most-favoured-nation treatment.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "A",
+    "why": [
+     "1 and 2 are right. India wanted fewer arbitration cases after losing or facing several, including over tax demands.",
+     "3 is wrong. The model left out a most-favoured-nation clause, because investors had used it to borrow better terms from other treaties.",
+     "A new, friendlier model is now being prepared."
+    ]
+   }
   },
   {
    "sec": "S&T",

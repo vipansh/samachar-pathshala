@@ -27,7 +27,27 @@
      "id": "2017-35",
      "why": "All three are in Schedule I, so they cannot be hunted except as the Act allows."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the crocodilians of India, consider the following statements:",
+     "1. The long, thin snout of the gharial is suited to catching fish.",
+     "2. The saltwater crocodile is found in the Bhitarkanika mangroves.",
+     "3. All three species found in India are in the 'Critically Endangered' category of the IUCN Red List.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "A",
+    "why": [
+     "1 and 2 are right.",
+     "3 is wrong. Only the gharial is Critically Endangered. The mugger is Vulnerable and the saltwater crocodile is Least Concern."
+    ]
+   }
   },
   {
    "sec": "Polity",
@@ -40,7 +60,29 @@
     "OCI cardholders may do only what **Sec 7B of the Citizenship Act, 1955** allows.",
     "An OCI card is a lifelong visa, **not citizenship**: no vote, no public office, no farmland (background)."
    ],
-   "kind": "Law"
+   "kind": "Law",
+   "fyq": {
+    "s": [
+     "With reference to an Overseas Citizen of India (OCI) cardholder, consider the following statements:",
+     "1. The person can vote in elections to the Lok Sabha if ordinarily resident in India.",
+     "2. The person cannot buy agricultural land in India.",
+     "3. The person can be appointed a Judge of a High Court.",
+     "4. The person has a lifelong visa to visit India.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 3",
+     "2 and 4",
+     "1, 2 and 4",
+     "2, 3 and 4"
+    ],
+    "a": "B",
+    "why": [
+     "An OCI card is not citizenship.",
+     "1 is wrong: no right to vote. 3 is wrong: the holder is barred from constitutional posts such as President and Judge.",
+     "2 and 4 are right. On most other economic matters the holder is treated like a Non-Resident Indian."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -66,7 +108,28 @@
      "id": "2018-50",
      "why": "A high capital-output ratio means more investment is needed for each unit of output."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "In a certain year, India's nominal GDP grows by 10 per cent and its gross tax revenue grows by 5 per cent. Which of the following conclusions can be drawn?",
+     "1. Tax buoyancy for the year is 2.",
+     "2. The ratio of tax to GDP has fallen.",
+     "3. The fiscal deficit has necessarily increased.",
+     "Select the correct answer using the code given below:"
+    ],
+    "o": [
+     "1 only",
+     "2 only",
+     "1 and 3 only",
+     "2 and 3 only"
+    ],
+    "a": "B",
+    "why": [
+     "1 is wrong. Buoyancy is growth in tax divided by growth in GDP: 5 ÷ 10 = 0.5.",
+     "2 is right. Tax grew more slowly than GDP, so its share fell.",
+     "3 is wrong. The deficit also depends on spending and on non-tax receipts, about which nothing is said."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -90,7 +153,29 @@
      "id": "2021-7",
      "why": "Non-resident deposits are money owed by banks, so they are debt, not FDI."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Under a change made to India's foreign direct investment policy in 2020, investment from a country sharing a land border with India needs prior Government approval in every sector. Consider the following countries:",
+     "I. Bhutan",
+     "II. Maldives",
+     "III. Myanmar",
+     "IV. Nepal",
+     "V. Sri Lanka",
+     "To how many of the above does the rule apply?"
+    ],
+    "o": [
+     "Only two",
+     "Only three",
+     "Only four",
+     "All the five"
+    ],
+    "a": "B",
+    "why": [
+     "Bhutan, Myanmar and Nepal share a land border with India. The Maldives and Sri Lanka are separated by sea.",
+     "The rule covers every land-border country, not only China. In March 2026 it was eased for foreign firms in which such investors hold up to 10% without control. A direct investor from these countries still needs approval."
+    ]
+   }
   },
   {
    "sec": "S&T",
@@ -111,7 +196,26 @@
      "id": "2019-35",
      "why": "All four: carbon monoxide, methane, sulphur dioxide, and ozone formed from the gases released."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following statements:",
+     "Statement I: A satellite in a sun-synchronous polar orbit may fail to record farm fires that are lit in the evening.",
+     "Statement II: A geostationary satellite sees finer detail on the ground than a satellite in a low polar orbit.",
+     "Which one of the following is correct in respect of the above statements?"
+    ],
+    "o": [
+     "Both Statement I and Statement II are correct and Statement II explains Statement I",
+     "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+     "Statement I is correct but Statement II is not correct",
+     "Statement I is not correct but Statement II is correct"
+    ],
+    "a": "C",
+    "why": [
+     "I is right. A sun-synchronous satellite passes over a place at the same local time each day, so a fire lit after it has gone is missed.",
+     "II is wrong. A geostationary satellite watches the same region all day, but from about 36,000 km, so its detail is usually coarser. That is the trade-off."
+    ]
+   }
   },
   {
    "sec": "S&T",

@@ -14,7 +14,28 @@
     "Methane explodes at 5 to 15% of air; limits are 19% oxygen and 1.25% methane.",
     "The 1958 blast (about 175 dead) led to the first National Conference on Safety in Mines."
    ],
-   "kind": "Term"
+   "kind": "Term",
+   "fyq": {
+    "s": [
+     "With reference to gases in underground coal mines, consider the following statements:",
+     "1. 'Firedamp' is mainly methane.",
+     "2. Being heavier than air, methane collects near the floor of a mine.",
+     "3. Carbon monoxide is a common cause of death after an explosion.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is right.",
+     "2 is wrong. Methane is lighter than air and gathers near the roof.",
+     "3 is right. The mixture left after an explosion, called afterdamp, contains carbon monoxide, which stops the blood from carrying oxygen."
+    ]
+   }
   },
   {
    "sec": "Society",
@@ -26,7 +47,29 @@
     "By ILO estimates India ranks 31st of 148 on youth NEET share but 5th on the gender gap.",
     "The rate is U-shaped: highest for the unschooled and for graduates."
    ],
-   "kind": "Survey"
+   "kind": "Survey",
+   "fyq": {
+    "s": [
+     "With reference to labour statistics, consider the following statements:",
+     "1. A young person who has given up looking for work is counted as 'not in employment, education or training' but not as unemployed.",
+     "2. A full-time student who is not looking for work adds to the unemployment rate.",
+     "3. The unemployment rate can fall even when no new jobs are created.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "Unemployed means not working but looking or available for work.",
+     "1 is right. Someone who has given up is outside the labour force.",
+     "2 is wrong. Such a student is also outside the labour force.",
+     "3 is right. If people stop looking for work, the rate falls without a single new job."
+    ]
+   }
   },
   {
    "sec": "S&T",

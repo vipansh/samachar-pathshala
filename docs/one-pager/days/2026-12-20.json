@@ -24,7 +24,28 @@
      "id": "2023-100",
      "why": "The G20 began in 1999 as a forum of finance ministers and central bank governors. Digital public infrastructure was a priority of India's presidency."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the G20, consider the following statements:",
+     "1. It has a permanent secretariat in Paris.",
+     "2. The decisions in its Leaders' Declaration are legally binding on the members.",
+     "3. The African Union is a permanent member.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "3 only",
+     "2 and 3 only",
+     "1 and 3 only"
+    ],
+    "a": "B",
+    "why": [
+     "1 is wrong. It has no permanent secretariat. The country holding the presidency runs it with the previous and next presidencies (the Troika).",
+     "2 is wrong. The declarations are political promises.",
+     "3 is right, since the New Delhi summit of 2023."
+    ]
+   }
   },
   {
    "sec": "Economy",
@@ -63,7 +84,28 @@
      "id": "2020-57",
      "why": "An expansionist policy makes money cheaper. Raising the Marginal Standing Facility rate does the opposite."
     }
-   ]
+   ],
+   "fyq": {
+    "s": [
+     "The Reserve Bank of India raises the repo rate by 50 basis points. Which of the following are likely to follow?",
+     "1. The market price of existing Government bonds falls.",
+     "2. Home loans linked to an external benchmark become costlier.",
+     "3. Banks find it cheaper to borrow from the Reserve Bank.",
+     "Select the correct answer using the code given below:"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right. New bonds offer higher interest, so old ones with lower interest sell for less.",
+     "2 is right. Such loans move with the repo rate.",
+     "3 is wrong. The repo rate is the very rate at which banks borrow from the Reserve Bank."
+    ]
+   }
   },
   {
    "sec": "Environment",
@@ -76,7 +118,27 @@
     "The **National Board for Wildlife** is chaired by the Prime Minister; its **Standing Committee** by the Environment Minister (background).",
     "Any project inside a sanctuary or national park needs the Standing Committee's nod (background)."
    ],
-   "kind": "Body"
+   "kind": "Body",
+   "fyq": {
+    "s": [
+     "With reference to the National Board for Wildlife, consider the following statements:",
+     "1. It is a statutory body under the Wild Life (Protection) Act, 1972.",
+     "2. It is chaired by the Prime Minister.",
+     "3. Its Standing Committee is chaired by the Union Minister in charge of the environment.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "D",
+    "why": [
+     "All three are right. The Board was given statutory status by the 2002 amendment.",
+     "The Standing Committee does the routine work, including clearing projects in and around protected areas."
+    ]
+   }
   },
   {
    "sec": "S&T",
