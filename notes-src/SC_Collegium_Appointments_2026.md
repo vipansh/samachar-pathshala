@@ -74,6 +74,8 @@ In the news 19–25 Dec 2026 (two new SC judges; 23 judges superseded; a Delhi H
 
 <div class="upd">
 
+**01 Jan 2027.** The President appointed Chief Justices to five High Courts: Gujarat, Delhi, Telangana, Uttarakhand and Tripura, after consulting the Chief Justice of India.
+
 **29 Dec 2026.** A news analysis recalls Justice Dipankar Datta's September opinion that 'judges appointing judges' is a myth: the government controls appointments by clearing names selectively, leaving the Collegium a Hobson's choice. He still called the Collegium the most viable option for independence. The remark came in the challenge to the 2023 law on appointing Election Commissioners. Former Chief Justice Gavai criticised the Collegium in November on merit and inclusion.
 
 **25 Dec 2026.** Justice Kathpalia, retiring on Dec 31, says he was superseded in 2019 by judges 12 places junior. Parley debate on publishing reasons. Seven High Courts are unrepresented in the SC; five judges come from Allahabad.

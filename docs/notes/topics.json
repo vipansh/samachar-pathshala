@@ -10,7 +10,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-25",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "India_EU_FTA_2026.md"
   },
@@ -47,7 +48,8 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "Chinakuri_Mine_Disaster_2026.md"
   },
@@ -62,7 +64,8 @@
     "2026-12-27",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "Delimitation_and_Womens_Reservation_2026.md"
   },
@@ -118,7 +121,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "Winter_Session_2026.md"
   },
@@ -142,7 +146,8 @@
     "2026-12-25",
     "2026-12-27",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "El_Nino_Drought_2026.md"
   },
@@ -193,7 +198,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "note": "SC_Collegium_Appointments_2026.md"
   },
@@ -334,7 +340,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "India_Bangladesh_2026.md"
   },
@@ -361,7 +368,8 @@
     "2026-12-27",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "Police_Custody_Deaths_2026.md"
   },
@@ -382,10 +390,12 @@
   {
    "topic": "Uniform Civil Code",
    "days": [
+    "2026-12-18",
     "2026-12-26",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-01"
    ],
-   "note": null
+   "note": "Uniform_Civil_Code_2026.md"
   },
   {
    "topic": "Places of Worship Act",
@@ -410,7 +420,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-01"
    ],
    "note": "Chinakuri_Mine_Disaster_2026.md"
   },
@@ -453,7 +464,8 @@
   {
    "topic": "Great Nicobar project",
    "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2027-01-01"
    ],
    "note": null
   },
@@ -461,7 +473,8 @@
    "topic": "India-US trade deal",
    "days": [
     "2026-12-28",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "India_Canada_CEPA_2026.md"
   },
@@ -536,7 +549,8 @@
    "days": [
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "Mekedatu_Project_2026.md"
   },
@@ -545,7 +559,8 @@
    "days": [
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": "US_Strikes_Cuba_Use_of_Force_2026.md"
   },
@@ -574,7 +589,8 @@
    "topic": "Western disturbances and Kashmir snow",
    "days": [
     "2026-12-29",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "note": null
   },
@@ -666,6 +682,83 @@
    "topic": "Climate and the economy",
    "days": [
     "2026-12-31"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Removal of Governors",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "GDP back series",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "EU Deforestation Regulation",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Party splits and election symbols",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Tick-borne diseases",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Oil, LNG and Hormuz",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Snow leopard",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Domain names and site blocking",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "AI in courts",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Medical AI and patient data",
+   "days": [
+    "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Insurance reforms",
+   "days": [
+    "2027-01-01"
    ],
    "note": null
   }

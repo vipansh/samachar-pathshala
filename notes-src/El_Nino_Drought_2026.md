@@ -18,6 +18,7 @@ In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; 
 - **Indian Ocean Dipole:** the temperature difference between the **western** and **eastern Indian Ocean**. A *positive* IOD (warm west) can offset El Niño.
 - **Not every El Niño means drought:** 1997 was a strong El Niño, yet India's monsoon was near normal, helped by a positive IOD.
 - **Who publishes what:** the monsoon forecast by the **IMD** (Ministry of Earth Sciences); reservoir levels by the **Central Water Commission** (Jal Shakti); the global update by the **WMO** (Geneva).
+- **The two funds:** the Centre pays 75% of the SDRF (90% for north-eastern and Himalayan States). The NDRF is fully the Centre's and comes in only for a severe disaster. Part of the balance in the SDRF is cut from NDRF aid. Since 2026 **heatwave and lightning** are on the national list, which now has 14 calamities.
 - **Declaring drought:** the **State** declares it, using the Centre's drought manual (rainfall, crop area, satellite indices such as NDVI, soil moisture, water levels). Relief comes from the **SDRF** first and then the **NDRF**, under the Disaster Management Act, 2005.
 - **Northeast monsoon (October to December):** the main rainy season for coastal Tamil Nadu. Chennai gets about 70% of its rain then.
 
@@ -73,6 +74,8 @@ In the news 18–25 Dec 2026 (strongest El Niño since 1950; monsoon 13% short; 
 ## Updates (newest first)
 
 <div class="upd">
+
+**01 Jan 2027.** **Who got what.** Karnataka sought ₹22,400.58 crore from the national fund. The Centre worked out ₹3,957.83 crore, cut ₹1,195.56 crore lying in the State fund, and will pay ₹2,762.28 crore. With the second State-fund instalment the total is ₹3,226.90 crore, or 14.4% of the demand. Maharashtra got 23.5% of its demand. Karnataka will go to the Supreme Court. Maharashtra has 316 of 358 talukas under drought. Tamil Nadu farmers get a 12-month pause on loan repayment, then up to five years in severe districts and three in moderate ones, on the advice of the State Level Bankers' Committee.
 
 **31 Dec 2026.** Tamil Nadu's order: 30 districts severely and 8 moderately drought-hit for six months; northeast monsoon rain 310.4 mm against 437.8 mm (29% short). The Drought Manual, 2020 uses rainfall, dry spells, the Vegetation Condition Index, the Moisture Adequacy Index, groundwater, reservoir storage and sown area. Year in review: driest February since 1901; June rain 40% short; the monsoon ended at 87% of the long-period average, the fourth lowest since 2001. In Kashmir a scientist links the heavy December snow and rain to El Niño acting with a western disturbance; glaciers there lost nearly 29% of their area between 1980 and 2018.
 

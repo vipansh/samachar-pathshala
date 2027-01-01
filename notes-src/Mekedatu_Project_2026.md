@@ -70,6 +70,8 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 
 <div class="upd">
 
+**01 Jan 2027.** **Mahanadi:** the Chief Ministers of Odisha and Chhattisgarh reached an agreement on December 28 on the basis of a Central Water Commission report, and the Odisha Cabinet approved it. Naveen Patnaik says it gives Odisha 1 million acre-feet in the non-monsoon months instead of 1.74 and makes Chhattisgarh's barrages legal.
+
 **31 Dec 2026.** The Cauvery Water Management Authority upheld the regulation committee's direction: Karnataka must ensure the fixed flow at **Biligundlu**, the inter-State gauge, till January 19. Karnataka says its reservoirs hold 34.95 tmc ft against a need of 42; Tamil Nadu claims a backlog of 12.61 tmc ft. **Mahanadi:** the Union Home Minister met the Odisha and Chhattisgarh Chief Ministers; Naveen Patnaik wants the Central Water Commission's report made public, 1.74 million acre-feet of non-monsoon flow, and a halt to Chhattisgarh's barrages.
 
 **29 Dec 2026.** Tamil Nadu's all-party meeting asked the Centre not to clear any project without the consent of all Cauvery States, and to cancel the wildlife board's permission for 20 borewells. A delegation led by the Chief Minister will meet the Prime Minister. Karnataka's Chief Minister said he is ready to talk and that the State releases its 177 tmcft share every year.

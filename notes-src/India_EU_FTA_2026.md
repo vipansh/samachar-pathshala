@@ -73,6 +73,8 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 
 <div class="upd">
 
+**01 Jan 2027.** The EU Deforestation Regulation now applies. It covers coffee and rubber, which matter to India: 45% of coffee exports and 28% of rubber exports go to the EU. Large and medium firms come under it from December 30, 2026 and most small ones from June 30, 2027. India is rated low risk.
+
 **31 Dec 2026.** A year-end review says the EU's CBAM entered its charging phase in January 2026. The EU takes about 11.5% of India's goods trade, and Indian iron and steel exporters face the largest bills because India's carbon price is far lower.
 
 **26 Dec 2026.** CBAM comparison: the UK's own CBAM starts January 1, 2027. It deducts what exporters pay under India's Carbon Credit Trading Scheme but does not treat the scheme as equivalent. India's CBAM-covered exports to the UK were $761 million in 2025.

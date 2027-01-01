@@ -1,0 +1,695 @@
+{
+ "date": "2027-01-01",
+ "paper": "The Hindu, Delhi edition",
+ "takeaway": "Read first: how a Governor can be removed, when the 24-hour clock starts after arrest, what a GDP back series changes, and who pays for disaster relief.",
+ "recall_from": "2026-12-29",
+ "prelims": [
+  {
+   "sec": "Polity",
+   "kind": "Office",
+   "pyq": "Asked 2013, 2018, 2019",
+   "top": true,
+   "title": "Removing a Governor",
+   "why": "New: the President removed Haryana Governor Ashim Kumar Ghosh on December 31, without giving a reason. Punjab's Governor holds both charges.",
+   "pts": [
+    "**Article 156**: a Governor holds office during the **pleasure of the President**. Five years is the normal term, not a guarantee.",
+    "The Constitution gives **no grounds and no procedure** for removal. There is no impeachment as for the President.",
+    "**B.P. Singhal case (2010)**: no reason need be given, but the power cannot be used in an **arbitrary or mala fide** way. A change of government at the Centre is not a ground.",
+    "**Article 153**: one person can be Governor of **two or more States** (7th Amendment, 1956)."
+   ],
+   "more": [
+    "## The Articles",
+    "- 153: a Governor for each State.",
+    "- 155: appointed by the President by warrant. Not elected.",
+    "- 156: term and the President's pleasure; resigns to the President.",
+    "- 157: must be a citizen of 35 years. Nothing more is required.",
+    "- 158: cannot be an MP or MLA. If one person serves two States, the President decides how they share his pay.",
+    "- 159: oath before the Chief Justice of the High Court.",
+    "- 160: the President can arrange for any contingency.",
+    "- 361: no criminal case during the term.",
+    "## What commissions said",
+    "- **Sarkaria Commission (1983)**: an eminent person from outside the State, not active in politics lately; the Chief Minister should be consulted.",
+    "- **Punchhi Commission (2007)**: a fixed five-year term, and removal only by impeachment in the Assembly. Not accepted.",
+    "## What the court checks",
+    "The Governor is not an employee of the Centre and need not share its views. A court will not ask for reasons at once. If a removed Governor shows a strong first case of bad faith, it can call for the record.",
+    "## Traps",
+    "- 'Pleasure of the President' in practice means the advice of the Union Cabinet.",
+    "- A Governor stays in office after five years until the successor takes charge.",
+    "- The last removal before this was Arunachal Pradesh's Governor in 2016.",
+    "## For Mains",
+    "Keywords: agent of the Centre, constitutional head, security of tenure, cooperative federalism, doctrine of pleasure."
+   ],
+   "pyqs": [
+    {
+     "id": "2013-2",
+     "why": "The Constitution lays down no procedure to remove a Governor. That is exactly today's news. One person can also be Governor of two States."
+    },
+    {
+     "id": "2019-66",
+     "why": "The Sarkaria Commission said this. It also wanted the Chief Minister consulted and an assured term."
+    },
+    {
+     "id": "2018-41",
+     "why": "Both are right: Article 361(2) bars criminal cases during the term, and Article 158(4) protects the Governor's pay."
+    }
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the Governor of a State in India, consider the following statements:",
+     "1. The Constitution requires the President to record and communicate the reasons for removing a Governor before the completion of five years.",
+     "2. When one person is Governor of two or more States, the pay and allowances are shared among those States as the President determines by order.",
+     "3. A Governor continues to hold office after the expiry of five years until the successor enters upon the office.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "2 and 3 only",
+     "1 and 2 only",
+     "3 only",
+     "1, 2 and 3"
+    ],
+    "a": "A",
+    "why": [
+     "1 is wrong. Article 156(1) speaks only of the President's pleasure. The duty not to act arbitrarily comes from a 2010 judgment, and even that does not ask for reasons in advance.",
+     "2 is right: Article 158(3A), added in 1956.",
+     "3 is right: the proviso to Article 156(3)."
+    ]
+   }
+  },
+  {
+   "sec": "Polity",
+   "kind": "Court ruling",
+   "pyq": "Asked 2023",
+   "top": true,
+   "title": "The 24-hour rule after arrest",
+   "why": "New: an explainer on Sujit Das v. Union of India (Supreme Court, November 2026).",
+   "pts": [
+    "**Article 22(2)**: an arrested person must be produced before the nearest **magistrate** within **24 hours**. Only the **travel time** to the court is left out.",
+    "Ruling: the clock starts when **liberty is curtailed**, not when the arrest memo is signed. Calling it 'detention' or 'search' does not stop the clock.",
+    "If the limit is crossed, the person must be **released at once**. Strict bail rules of a special law cannot cure the breach.",
+    "Same rule in the **BNSS**: Section **58** (24 hours) and Section **187** (remand)."
+   ],
+   "more": [
+    "## The case",
+    "Officers stopped four people at 2 pm on September 29, 2025 under the drugs law (NDPS Act). They showed the arrest as later and produced them at 4.45 pm the next day. High Courts in Orissa, Madras and Kerala had allowed such gaps; those rulings no longer stand.",
+    "## Article 22 in two halves",
+    "- **Ordinary arrest** (22(1), 22(2)): told the grounds, a lawyer of choice, a magistrate within 24 hours.",
+    "- **Preventive detention** (22(4) to 22(7)): none of these three. The person must be told the grounds as soon as may be and given a chance to object. Beyond three months an Advisory Board must agree.",
+    "- **Enemy aliens** do not get the ordinary-arrest rights either (22(3)).",
+    "## What the magistrate must do",
+    "- Write down the actual time of detention.",
+    "- Refuse remand if 24 hours were crossed.",
+    "## Traps",
+    "- The right is to be produced before a magistrate, not to get bail in 24 hours.",
+    "- It covers citizens and foreigners alike, except enemy aliens.",
+    "- 24 hours is the outer limit. A shorter detention can also be unreasonable.",
+    "## For Mains",
+    "Keywords: personal liberty, custodial violence, procedure established by law, judicial oversight, D.K. Basu guidelines."
+   ],
+   "pyqs": [
+    {
+     "id": "2023-77",
+     "why": "Statement 2 is Article 22(3): the right to a lawyer does not extend to preventive detention. Statement 1 is Article 355."
+    }
+   ],
+   "fyq": {
+    "s": [
+     "With reference to Article 22 of the Constitution of India, consider the following statements:",
+     "1. A person arrested under an ordinary criminal law must be released on bail if the investigation is not completed within twenty-four hours.",
+     "2. A person held under a law of preventive detention need not be told the grounds of the detention.",
+     "3. The time needed for the journey from the place of arrest to the magistrate's court is not counted in the period of twenty-four hours.",
+     "4. An enemy alien cannot claim the right to be produced before a magistrate under this Article.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 3 and 4 only",
+     "3 and 4 only"
+    ],
+    "a": "D",
+    "why": [
+     "1 is wrong. The person must be produced before a magistrate, who may allow further custody. The Article says nothing of bail.",
+     "2 is wrong. Article 22(5) requires the grounds to be told as soon as may be. Only facts against the public interest may be held back.",
+     "3 is right: Article 22(2).",
+     "4 is right: Article 22(3)(a)."
+    ]
+   }
+  },
+  {
+   "sec": "Economy",
+   "kind": "Data",
+   "pyq": "Asked 2015",
+   "top": true,
+   "title": "GDP back series: base year 2022-23",
+   "why": "New: the Statistics Ministry recast GDP back to 1950-51 on December 31.",
+   "pts": [
+    "A **back series** recalculates old years with the new **base year** and method, so that decades can be compared.",
+    "The Covid fall in 2020-21 is now **4.1%**, not 5.8%. The rebound is **11.9%** and then **10.6%**.",
+    "**Double deflation** is now used for manufacturing: output is adjusted by output prices and **inputs by input prices**, separately.",
+    "**GDP at constant prices** is real growth. **GDP deflator** = nominal GDP ÷ real GDP × 100."
+   ],
+   "more": [
+    "## Why double deflation matters",
+    "Value added = output minus inputs. The old way used one price index for both. If input prices fall faster than output prices, one index makes real growth look too high. If input prices rise faster, it looks too low. Using two indices removes this error.",
+    "## The terms",
+    "- **GVA at basic prices** + taxes on products - subsidies on products = **GDP at market prices**.",
+    "- **Nominal GDP**: today's prices. **Real GDP**: base-year prices.",
+    "- **Base year**: a normal year, with no big shock, and with good data.",
+    "## Base years so far",
+    "1948-49, 1960-61, 1970-71, 1980-81, 1993-94, 1999-2000, 2004-05, 2011-12 and now 2022-23.",
+    "## GDP deflator and CPI",
+    "- The deflator covers all goods and services produced at home; its basket changes every year. It leaves out imports.",
+    "- The CPI has a fixed basket of what households buy, including imports.",
+    "## Average growth by term in the new series",
+    "1999-2004: 5.8%. 2004-09: 6.9%. 2009-14: 7%. 2014-19: 5.7%. 2019-24: 5.8%.",
+    "## Traps",
+    "- A new base year does not by itself raise the growth rate. The method and the data do.",
+    "- GDP is released by the National Statistics Office, not by the RBI or NITI Aayog."
+   ],
+   "pyqs": [
+    {
+     "id": "2015-81",
+     "why": "Real GDP growth goes up and down, so 1 is wrong. GDP in rupees at current prices rose every year, so 2 is right. The gap between the two is the price change."
+    }
+   ],
+   "fig": {
+    "src": "figs/2027-01-01-gdp-back-series.png",
+    "caption": "GDP growth at constant prices, new series (The Hindu, 1 Jan 2027; source: Ministry of Statistics)"
+   },
+   "fyq": {
+    "s": [
+     "With reference to the measurement of national income, consider the following statements:",
+     "1. Under double deflation, the output of an industry and its intermediate inputs are converted to constant prices separately.",
+     "2. If input prices fall faster than output prices, adjusting value added by the output price index alone tends to overstate real growth.",
+     "3. The GDP deflator, like the Consumer Price Index, is calculated from a fixed basket of goods and services.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 3 only",
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "B",
+    "why": [
+     "1 is right. That is what 'double' means: two price adjustments, one for output and one for inputs.",
+     "2 is right. The fall in input cost is wrongly counted as extra production.",
+     "3 is wrong. The deflator covers everything produced in the country that year, so its basket changes each year."
+    ]
+   }
+  },
+  {
+   "sec": "Environment",
+   "kind": "Global rule",
+   "pyq": "",
+   "top": true,
+   "title": "EU Deforestation Regulation (EUDR)",
+   "why": "New: it now applies. Indian rubber and coffee exporters are collecting plot-level proof.",
+   "pts": [
+    "**Seven commodities**: cattle, cocoa, **coffee**, oil palm, **rubber**, soya and wood, with many products made from them.",
+    "They must not come from land **deforested after December 31, 2020**. The exporter must show **where each plot is** (geolocation).",
+    "Dates: **December 30, 2026** for large and medium firms; **June 30, 2027** for most small ones.",
+    "India is rated **low risk**, so checks are simpler, but plot details are still needed.",
+    "The EU buys **45%** of India's coffee exports and 28% of its rubber exports."
+   ],
+   "more": [
+    "## How it works",
+    "- The EU importer files a **due diligence statement**. Without it the goods cannot enter.",
+    "- Three tests: free of deforestation, legal where it was grown, covered by the statement.",
+    "- Countries are rated low, standard or high risk. The rating changes how deeply goods are checked.",
+    "## India's response",
+    "- The **Rubber Board** has data for 75,000 hectares and has issued 175 certificates.",
+    "- The **Coffee Board** added a module to its India Coffee app where growers upload locations.",
+    "## EUDR and CBAM",
+    "- **EUDR**: about land. A product from cleared forest is shut out.",
+    "- **CBAM**: about carbon. Steel, cement, aluminium, fertiliser, hydrogen and electricity pay for their emissions.",
+    "## Traps",
+    "- Tea, cotton, sugarcane and rice are not covered.",
+    "- It also bars legal clearing of forest after the cut-off date. Legal is not enough.",
+    "- It applies to goods made inside the EU too.",
+    "## For Mains",
+    "Keywords: non-tariff barrier, green protectionism, smallholder cost, traceability, common but differentiated responsibilities."
+   ],
+   "pyqs": [],
+   "fyq": {
+    "s": [
+     "Consider the following agricultural products:",
+     "1. Coffee",
+     "2. Tea",
+     "3. Natural rubber",
+     "4. Cotton",
+     "5. Oil palm",
+     "6. Soya",
+     "How many of the above are among the commodities covered by the European Union Deforestation Regulation?"
+    ],
+    "o": [
+     "Only two",
+     "Only three",
+     "Only four",
+     "All six"
+    ],
+    "a": "C",
+    "why": [
+     "Coffee, natural rubber, oil palm and soya are covered.",
+     "Cattle, cocoa and wood complete the list of seven.",
+     "Tea and cotton are not on it, though India exports both to Europe."
+    ]
+   }
+  },
+  {
+   "sec": "Economy",
+   "kind": "Fund",
+   "pyq": "",
+   "top": true,
+   "title": "Who pays for a disaster: SDRF and NDRF",
+   "why": "New: Karnataka sought ₹22,400 crore for drought and got ₹3,227 crore. It plans to go to the Supreme Court.",
+   "pts": [
+    "**SDRF** is the State's first fund. The Centre pays **75%**, and **90%** for north-eastern and Himalayan States.",
+    "**NDRF** is the Centre's fund. It adds money only when a disaster is **severe** and the SDRF is not enough.",
+    "Both are **statutory**, under the **Disaster Management Act, 2005**. The **Finance Commission** fixes the SDRF's size.",
+    "A part of the balance lying in the SDRF is **cut** from NDRF aid. Here ₹1,196 crore was cut from ₹3,958 crore.",
+    "**Heatwave and lightning** joined the national list in 2026, which now has 14 calamities. Aid follows **fixed relief norms**, not the full loss."
+   ],
+   "more": [
+    "## Same letters, two bodies",
+    "- National Disaster Response **Fund**: Section 46.",
+    "- National Disaster Response **Force**: Section 44, a rescue force under the Home Ministry.",
+    "## The path of a request",
+    "- The State declares drought and sends a memorandum.",
+    "- A central team visits and reports.",
+    "- A High-Level Committee under the Home Minister approves.",
+    "## What is covered",
+    "14 calamities: cyclone, drought, earthquake, fire, flood, tsunami, hailstorm, landslide, avalanche, cloudburst, pest attack, frost and cold wave, and since 2026 **heatwave** and **lightning**. The last two came in through the Home Ministry's guidelines for 2026-31, on the advice of the 16th Finance Commission. A State may also spend up to 10% of its SDRF on a local disaster of its own.",
+    "## Response and mitigation",
+    "- **Response funds** (NDRF, SDRF): relief after the event.",
+    "- **Mitigation funds** (NDMF, SDMF): work done before it, such as embankments.",
+    "## Drought this year",
+    "- Maharashtra: 316 of 358 talukas hit; it got 23.5% of what it asked.",
+    "- Tamil Nadu: 12-month pause on farm loan repayment, then up to 5 years in severe districts and 3 in moderate ones.",
+    "## For Mains",
+    "Keywords: fiscal federalism, relief norms and real cost, transparency of formula, crop insurance, drought proofing. Question: should the norms follow actual loss?"
+   ],
+   "pyqs": [],
+   "fyq": {
+    "s": [
+     "With reference to financing of disaster response in India, consider the following statements:",
+     "1. The National Disaster Response Fund and the National Disaster Response Force are both constituted under the Disaster Management Act, 2005.",
+     "2. The share of the Union Government in the State Disaster Response Fund is higher for Himalayan States than for other States.",
+     "3. Every State contributes a fixed share of its revenue to the National Disaster Response Fund.",
+     "4. Heatwave and lightning are among the calamities for which relief can be given from these funds.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1, 2 and 4 only",
+     "1, 2 and 3 only",
+     "2 and 4 only",
+     "1 and 3 only"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right: Section 46 for the Fund and Section 44 for the Force.",
+     "2 is right: 90% against 75%.",
+     "3 is wrong. The national fund is entirely the Centre's. States share only in their own State fund.",
+     "4 is right since 2026. Before that they were only local disasters, with a cap of 10% of the State fund."
+    ]
+   }
+  },
+  {
+   "sec": "Polity",
+   "kind": "Law",
+   "pyq": "Asked 2012",
+   "top": false,
+   "title": "Uniform Civil Code, State by State",
+   "why": "New: Delhi plans one in 2027. Madhya Pradesh's Bill has the President's assent.",
+   "pts": [
+    "**Article 44** (Directive Principle): the State shall **endeavour** to secure a uniform civil code. No court can enforce it.",
+    "Marriage, divorce, adoption and succession are in the **Concurrent List** (Entry 5), so States can legislate.",
+    "In force in **Uttarakhand, Gujarat and Assam**. **Rajasthan** is the fifth State to pass a Bill. All five leave out **Scheduled Tribes**.",
+    "**Article 254(2)**: with the **President's assent**, a State law beats an earlier central law in that State. Parliament can still override it later."
+   ],
+   "more": [
+    "## What these codes cover",
+    "Marriage, divorce, maintenance, inheritance and live-in relationships. They ban polygamy and ask couples to register.",
+    "## Cases",
+    "- **Shah Bano (1985)**: the court regretted that Article 44 had stayed a dead letter.",
+    "- **Sarla Mudgal (1995)**: a man cannot convert only to marry a second time.",
+    "## Two views",
+    "- For: equality of women, one law for all citizens.",
+    "- Against: Articles 25 and 29, and loss of diversity. The 21st Law Commission (2018) called a uniform code 'neither necessary nor desirable at this stage' and preferred reform inside each personal law.",
+    "## Traps",
+    "- **Goa** already follows a common civil code, from Portuguese times (1867).",
+    "- The Constituent Assembly placed it in the Directive Principles, not in the Fundamental Rights.",
+    "- Crime is already uniform; this is about family law."
+   ],
+   "pyqs": [
+    {
+     "id": "2012-56",
+     "why": "Panchayats and cottage industries are Gandhian ideas. The uniform civil code is a liberal one, and workers' leisure is a socialist one."
+    }
+   ],
+   "fyq": {
+    "s": [
+     "A State Legislature passes a law on succession that conflicts with an earlier Act of Parliament. The Bill was reserved for the President and received assent. In this context, which of the following statements is/are correct?",
+     "1. The State law prevails over the Act of Parliament in that State.",
+     "2. Parliament cannot later make a law that amends or repeals the State law.",
+     "3. The assent of the President protects the State law from being challenged as a violation of Fundamental Rights.",
+     "Select the correct answer using the code given below."
+    ],
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is right: Article 254(2), because succession is in the Concurrent List.",
+     "2 is wrong. The proviso to Article 254(2) lets Parliament amend, vary or repeal it at any time.",
+     "3 is wrong. Assent cures only the conflict with the central law."
+    ]
+   }
+  },
+  {
+   "sec": "Polity",
+   "kind": "Institution",
+   "pyq": "Asked 2017",
+   "top": false,
+   "title": "Who owns a party's symbol after a split?",
+   "why": "New: both Trinamool factions renewed their claim to the 'twin flowers', frozen since September. Hearing on January 19.",
+   "pts": [
+    "The **Election Commission** decides, under **paragraph 15** of the **Election Symbols Order, 1968**. Its decision binds all groups.",
+    "**Sadiq Ali case (1971)** upheld this power. Tests: the party's aims, its constitution, and **majority** in the organisation and among legislators.",
+    "Till it decides, it can **freeze** the symbol and give each side a new name and symbol.",
+    "This is separate from **disqualification** of MLAs, which the **Speaker** decides under the Tenth Schedule."
+   ],
+   "more": [
+    "## Where the power comes from",
+    "Article 324 and the Conduct of Elections Rules, 1961. Parties are registered under Section 29A of the Representation of the People Act, 1951.",
+    "## Terms",
+    "- **Reserved symbol**: only for a recognised national or State party.",
+    "- **Free symbol**: open to others.",
+    "- **Paragraph 16**: mergers of parties.",
+    "## The anti-defection law",
+    "- The one-third 'split' defence was removed by the 91st Amendment, 2003.",
+    "- Only a **merger** backed by two-thirds of the legislators is protected.",
+    "## Traps",
+    "- Paragraph 15 covers only recognised parties.",
+    "- The Commission can register a party but has no general power to cancel the registration.",
+    "- A group can win the symbol and its members can still be disqualified."
+   ],
+   "pyqs": [
+    {
+     "id": "2017-90",
+     "why": "Statement 3 is this power: the Commission settles splits and mergers of recognised parties. It has three members and fixes the schedule itself."
+    }
+   ],
+   "fyq": {
+    "s": [
+     "With reference to a split in a recognised political party in India, consider the following statements:",
+     "1. The Tenth Schedule to the Constitution empowers the Election Commission of India to decide which group is the real party.",
+     "2. The decision of the Election Commission on the party's symbol binds all the rival groups.",
+     "3. Members of the legislature who belong to the group that gets the symbol are automatically protected from disqualification.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 only",
+     "1 and 3 only",
+     "2 and 3 only",
+     "2 only"
+    ],
+    "a": "D",
+    "why": [
+     "1 is wrong. The power is in the Election Symbols Order, 1968, made under Article 324.",
+     "2 is right: paragraph 15 says so.",
+     "3 is wrong. The Speaker or Chairman decides disqualification separately, on the members' own conduct."
+    ]
+   }
+  },
+  {
+   "sec": "S&T",
+   "kind": "Health",
+   "pyq": "",
+   "top": false,
+   "title": "Diseases spread by ticks and mites",
+   "why": "New: TickMapKB, India's first open database of ticks. Scrub typhus cases in Malkangiri, Odisha.",
+   "pts": [
+    "**Ticks** are second only to mosquitoes in spreading disease. Ticks and mites are **arachnids** (eight legs), not insects.",
+    "**Kyasanur Forest Disease**: a **virus**; first found in **Karnataka** in 1957, now in five States.",
+    "**Crimean-Congo haemorrhagic fever**: a **virus**; Hyalomma ticks; seen in **Gujarat and Rajasthan**; also spreads by contact with blood.",
+    "**Scrub typhus**: a **bacterium**, spread by **mites**."
+   ],
+   "more": [
+    "## Who spreads what",
+    "- Mosquito: malaria (parasite), dengue and chikungunya (virus), Japanese encephalitis (virus).",
+    "- Sandfly: kala-azar (parasite).",
+    "- Tick: Kyasanur Forest Disease (virus), Crimean-Congo fever (virus), Lyme disease (bacterium), Indian tick typhus (bacterium).",
+    "- Mite: scrub typhus (bacterium).",
+    "- Louse: epidemic typhus (bacterium).",
+    "- Flea: plague (bacterium).",
+    "## TickMapKB",
+    "By the Institute of Mathematical Sciences, Chennai and an ICMR institute in Puducherry. 72 tick species, 53 germs, 647 places. It collects published studies; it does not track outbreaks live.",
+    "## Why it matters",
+    "- These fevers look like dengue, malaria or typhoid, so many go undetected.",
+    "- Needless antibiotics add to **antimicrobial resistance**.",
+    "- Ticks are becoming resistant to **acaricides**, the chemicals used on cattle.",
+    "## Traps",
+    "- Antibiotics work on scrub typhus. They do not work on the two viral fevers.",
+    "- Kyasanur Forest Disease kills monkeys too; dead monkeys are an early warning."
+   ],
+   "pyqs": [],
+   "fyq": {
+    "s": [
+     "Consider the following information:",
+     "1. Kyasanur Forest Disease — Virus — Tick",
+     "2. Crimean-Congo haemorrhagic fever — Bacterium — Tick",
+     "3. Scrub typhus — Bacterium — Mite",
+     "4. Kala-azar — Protozoan — Mosquito",
+     "In how many of the above rows are the disease, its cause and its carrier correctly matched?"
+    ],
+    "o": [
+     "Only one",
+     "Only two",
+     "Only three",
+     "All four"
+    ],
+    "a": "B",
+    "why": [
+     "Row 1 is right.",
+     "Row 2 is wrong: the cause is a virus.",
+     "Row 3 is right.",
+     "Row 4 is wrong: the carrier is the sandfly."
+    ]
+   }
+  },
+  {
+   "sec": "Economy",
+   "kind": "Energy",
+   "pyq": "Asked 2026",
+   "top": false,
+   "title": "India's oil and gas after Hormuz",
+   "why": "New: a year-end review. The import bill rose 48% between March and November with almost the same volume.",
+   "pts": [
+    "Before the war **45%** of India's crude and **90%** of its LPG imports came through the **Strait of Hormuz**. Crude through it is now 30%.",
+    "India imports about **90%** of its crude and 60% of its LPG. **Russia** now supplies 43% of the crude; **OPEC's** share fell to 28.8%.",
+    "**Samudra Manthan**: ₹84,084 crore scheme to 2030-31. The government shares the risk of **deep-sea** oil and gas wells.",
+    "**Force majeure**: a contract clause that excuses supply after an event no one controls. Petronet LNG used it when Qatar cut LNG."
+   ],
+   "more": [
+    "## LNG and LPG",
+    "- **LNG**: methane, cooled to about -162°C. Arrives by ship, turned back into gas at a terminal, sent by pipe as PNG or CNG.",
+    "- **LPG**: propane and butane, kept liquid by pressure. Sold in cylinders.",
+    "## Hormuz",
+    "Links the Persian Gulf to the Gulf of Oman. Iran is to the north, Oman's Musandam and the UAE to the south. Kuwait, Qatar and Bahrain have no other sea route.",
+    "## Samudra Manthan",
+    "Cabinet approved it on July 31, 2026. A Central Sector Scheme of the Petroleum Ministry: surveys, up to half the cost of deep-water wells, shared offshore facilities.",
+    "## Traps",
+    "- OPEC is a group of producers; Russia is not a member. It works with OPEC in OPEC+.",
+    "- Samudra Manthan is about oil and gas. The **Deep Ocean Mission** (Earth Sciences Ministry) is about minerals and the Matsya 6000 submersible.",
+    "## For Mains",
+    "Keywords: energy security, source diversification, strategic reserves, import bill and current account, piped gas shift."
+   ],
+   "pyqs": [
+    {
+     "id": "2026-40",
+     "why": "Bahrain and Qatar lie inside the Persian Gulf. That is why Qatar's LNG is hit when Hormuz is blocked."
+    }
+   ]
+  },
+  {
+   "sec": "Environment",
+   "kind": "Species",
+   "pyq": "Asked 2012",
+   "top": false,
+   "title": "Snow leopard",
+   "why": "New: Ladakh's high-altitude wildlife safari on the Rumbak, Shang and Uley routes.",
+   "pts": [
+    "**IUCN: Vulnerable** (earlier Endangered). **Schedule I** of the Wild Life (Protection) Act; CITES **Appendix I**.",
+    "India has **718** (first national count, 2024). **Ladakh has 477**, then Uttarakhand, Himachal Pradesh, Arunachal Pradesh, Sikkim and Jammu and Kashmir.",
+    "Food: **blue sheep** (bharal), ibex and urial, and livestock. So herders' losses are the main conflict.",
+    "**Hemis National Park** (Ladakh) is its best-known home."
+   ],
+   "more": [
+    "## Programmes",
+    "- **Project Snow Leopard**: India, 2009.",
+    "- **Global programme (GSLEP)**: 12 range countries, Bishkek Declaration of 2013.",
+    "- **SECURE Himalaya**: with the UNDP and the Global Environment Facility.",
+    "## The count",
+    "Led by the Wildlife Institute of India with camera traps, 2019 to 2023. India has roughly a tenth of the world's snow leopards.",
+    "## Threats",
+    "Roads, free-ranging dogs, loss of prey, revenge killing, and a warming climate that pushes the tree line up.",
+    "## Traps",
+    "- More than half live **outside** protected areas.",
+    "- It is found in the Himalaya and the high mountains of Central Asia, not in the Western Ghats.",
+    "- It cannot roar."
+   ],
+   "pyqs": [
+    {
+     "id": "2012-47",
+     "why": "The snow leopard, black-necked crane and flying squirrel live wild in India. The cheetah did not in 2012; it was brought back in 2022."
+    },
+    {
+     "id": "2012-42",
+     "why": "The list the key accepts has the Great Indian bustard, musk deer, red panda and Asiatic wild ass. The snow leopard's own list fails because the rhesus monkey is common."
+    }
+   ]
+  },
+  {
+   "sec": "S&T",
+   "kind": "Internet",
+   "pyq": "",
+   "top": false,
+   "title": "Who runs .in, and who can block a site?",
+   "why": "New: an article on the suspension of a '.in' website. The Delhi High Court hears it on January 27.",
+   "pts": [
+    "**.in** is India's **country-code top-level domain**. **NIXI**, a non-profit under the IT Ministry, runs it.",
+    "The world's domain names are coordinated by **ICANN**, a **non-profit** based in California. It is not a UN body.",
+    "**Section 69A, IT Act**: the Centre can block content for listed reasons such as security, sovereignty and public order. Reasons must be in **writing**.",
+    "Suspending a domain name removes the whole site everywhere, without the Section 69A steps."
+   ],
+   "more": [
+    "## How a website opens",
+    "The **domain name system** turns a name into a numerical IP address. If the registry removes the name, the site still exists but cannot be reached by it.",
+    "## The IT Act sections",
+    "- **69A**: blocking. Upheld in **Shreya Singhal (2015)** because it has safeguards.",
+    "- **66A**: offensive messages. Struck down in the same case.",
+    "- **79**: platforms are not liable for users' posts if they act on a court or government order.",
+    "## Also on the page",
+    "The Emblems and Names (Prevention of Improper Use) Act, 1950 stops the use of certain national names and symbols for trade without permission.",
+    "## For Mains",
+    "Keywords: prior restraint, natural justice, proportionality, regulator and censor, digital rights."
+   ],
+   "pyqs": []
+  }
+ ],
+ "mains": [
+  {
+   "gs": "GS-II",
+   "title": "AI in the courtroom",
+   "why": "The Delhi High Court set aside an order drafted with AI that cited law which does not exist.",
+   "kw": [
+    "hallucination",
+    "human in the loop",
+    "disclosure duty",
+    "confidentiality",
+    "judicial accountability"
+   ],
+   "pts": [
+    "Use: research, translation, transcription, listing of cases. India has over 5 crore pending cases.",
+    "Risk: invented judgments, hidden bias, and case papers fed to public AI tools.",
+    "The Supreme Court's **draft Regulations for Use of AI in Courts, 2026** (June) ask parties to **disclose** AI use.",
+    "Line to use: AI may assist the judge, but the **reasoning must be the judge's own**. Reasoned orders are part of natural justice.",
+    "Way ahead: in-house tools, checks of every citation, training, and penalties for unverified filings."
+   ]
+  },
+  {
+   "gs": "GS-III",
+   "title": "Mine safety: what China did, what Talcher shows",
+   "why": "Chinakuri has killed 42. A sinkhole opened over old mines at Talcher, Odisha.",
+   "kw": [
+    "independent regulator",
+    "mine closure plan",
+    "sand stowing",
+    "outsourced labour",
+    "coal-mine methane"
+   ],
+   "pts": [
+    "India: **44 fatal accidents and 54 deaths** in coal mines in 2025.",
+    "**China** set up a separate safety agency (1999), shut thousands of small mines and drains **methane for use as fuel**. Deaths fell sharply, yet a blast killed 82 in May 2026.",
+    "**Talcher**: about 40,000 people live over unfilled voids of 3.23 lakh cubic metres. The CAG had warned in 2019.",
+    "Way ahead: fill voids with sand, publish inspection reports, same safety duty for contractors, and a just transition for mining towns."
+   ]
+  },
+  {
+   "gs": "GS-III",
+   "title": "Who gains when AI learns from patients?",
+   "why": "A US model trained on 5.24 million scans beat general AI at reading brain scans.",
+   "kw": [
+    "informed consent",
+    "anonymisation",
+    "algorithmic bias",
+    "data sovereignty",
+    "benefit sharing"
+   ],
+   "pts": [
+    "Hospital scans hold knowledge that is not on the internet. India's government hospitals have a huge store.",
+    "Removing a name is not enough: a face can be rebuilt from a brain scan.",
+    "Consent for a test is **not consent to train AI**. The **DPDP Act, 2023** exempts research under conditions, from May 2027.",
+    "India's starts: **MIDAS** (ICMR and IISc, datasets) and **BODH** (IIT Kanpur and the National Health Authority, testing of models)."
+   ]
+  }
+ ],
+ "quick": [
+  "**Delimitation**: Justice S.C. Sharma took charge of the fifth Commission on December 31. The fourth (2002) took six years; this one has two.",
+  "**Section 232** of the US Trade Expansion Act, 1962 lets the President tax imports for national security. Refined copper: 15% from January 1, 30% from 2028.",
+  "**Railways (Amendment) Act, 2026**: in force. It covers high-speed rail and lets the NIA probe track sabotage.",
+  "**Mahanadi**: Odisha and Chhattisgarh reached a deal on December 28 on a Central Water Commission report. Odisha's opposition says its dry-season share falls from 1.74 to 1 million acre-feet.",
+  "**Lakhpati Didi**: 4.19 crore women in self-help groups earn ₹1 lakh or more a year. Target 6 crore, under the National Rural Livelihoods Mission.",
+  "**Insurance**: 100% foreign investment is now allowed. **Bima Sugam** is the online market for policies, under the IRDAI.",
+  "**Polar Silk Road**: China's plan for Arctic shipping, from its 2018 White Paper.",
+  "**Sree Narayana Guru**: 'One caste, one religion, one God for mankind'. The Sivagiri pilgrimage is at Varkala, Kerala.",
+  "**Türkiye** gave up its Russian S-400 missiles and wants US F-35 jets.",
+  "Places: **Gurez** (Bandipora, Kashmir: avalanches, 31 dead); **Noshki** (Balochistan, attack on a post); **Galathea Bay** (Great Nicobar, port cost now ₹1.06 lakh crore)."
+ ],
+ "recall": [
+  {
+   "q": "How many working satellites does NavIC need to fix a position, and which rocket launched NVS-03?",
+   "a": "Four. GSLV-F18, on October 30, 2026."
+  },
+  {
+   "q": "Where does a western disturbance begin, and which wind carries it to India?",
+   "a": "In the Mediterranean region. The subtropical westerly jet stream."
+  },
+  {
+   "q": "True or false: electricity has the largest weight in the Index of Industrial Production.",
+   "a": "False. Manufacturing has 76.1%. Electricity and gas supply has 10.9%."
+  },
+  {
+   "q": "Who releases the IIP, and what is its new base year?",
+   "a": "The National Statistics Office. 2022-23."
+  },
+  {
+   "q": "True or false: Ethiopia has a coast on the Red Sea.",
+   "a": "False. It is landlocked. Sudan and Eritrea have Red Sea coasts."
+  },
+  {
+   "q": "Where do the Blue Nile and the White Nile meet, and where does the Blue Nile start?",
+   "a": "At Khartoum. At Lake Tana in Ethiopia."
+  },
+  {
+   "q": "What does a geomagnetic storm do to satellites in very low orbit?",
+   "a": "It heats and swells the upper air, so drag rises and satellites fall. 38 of 49 Starlink satellites fell in 2022."
+  },
+  {
+   "q": "Who publishes the SDG India Index, and how many goals and targets are there?",
+   "a": "NITI Aayog. 17 goals and 169 targets."
+  },
+  {
+   "q": "True or false: the Rajya Sabha can reject a Money Bill.",
+   "a": "False. It can only suggest changes and must return the Bill within 14 days."
+  },
+  {
+   "q": "Under Article 171, what share of a Legislative Council do graduates elect, and what share do MLAs elect?",
+   "a": "One-twelfth and one-third."
+  }
+ ]
+}

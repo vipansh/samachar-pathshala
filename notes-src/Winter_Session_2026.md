@@ -73,6 +73,8 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 
 <div class="upd">
 
+**01 Jan 2027.** The Railways (Amendment) Act, 2026 got the President's assent on December 31 and is in force. It amends the Railways Act, 1989 and the National Investigation Agency Act, 2008.
+
 **31 Dec 2026.** The session ended on December 30 after seven sittings (seven Bills passed by the Lok Sabha, eight by the Rajya Sabha). A record 154 private members' Bills came in on December 24. The Railways (Amendment) Bill was passed hours after the Minister said it would only be introduced; an editorial says important Bills need committee scrutiny. The GI Amendment Bill is still pending in the Lok Sabha. The Trinamool Congress wants an open, manual ballot for Zero Hour notices.
 
 **30 Dec 2026.** Passed: Railways (Amendment) Bill, National Anti-Doping (Amendment) Bill; the Rajya Sabha passed the Geographical Indications Amendment Bill. Sent to a Standing Committee: Motor Vehicles (Amendment) Bill (points system for traffic offences) and National Highways (Amendment) Bill.

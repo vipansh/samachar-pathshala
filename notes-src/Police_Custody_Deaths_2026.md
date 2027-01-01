@@ -16,6 +16,7 @@ In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in 
 
 - **Who controls the police:** 'Public order' and 'Police' are **Entries 1 and 2 of the State List**.
 - **Constitutional safeguards:** **Article 21** (life and liberty; applies to an accused and a convict); **Article 22(1)-(2)**: grounds of arrest, a lawyer of choice, and production before a magistrate **within 24 hours**; **Article 20(3)**: no one can be forced to be a witness against himself.
+- **When the 24 hours begin:** from actual detention, whatever the officers call it (*Sujit Das*, 2026). Same rule in Sections 58 and 187 of the BNSS.
 - **Death in custody:** **Sec 196 of the BNSS** requires an inquiry by a **magistrate** when a person dies or disappears in police custody (it replaced Sec 176 of the old Code). A High Court can enforce this under **Article 226**.
 - **Confession to police:** not admissible as evidence (Sec 23, Bharatiya Sakshya Adhiniyam; earlier Sec 25 of the Evidence Act).
 - **Key cases:**
@@ -68,6 +69,8 @@ In the news 23–26 Dec 2026 (DGP conference and police reform; seven deaths in 
 ## Updates (newest first)
 
 <div class="upd">
+
+**01 Jan 2027.** **The 24-hour clock.** An explainer on *Sujit Das v. Union of India* (Supreme Court, November 5, 2026): the 24 hours of Article 22(2) run from the moment liberty is curtailed, not from the formal arrest. Only travel time to the magistrate is left out. If the limit is crossed the person must be released at once, and the magistrate must record the real time of detention. **Gujarat:** police have shot at 26 people accused of drug offences since late November.
 
 **31 Dec 2026.** The Calcutta High Court called the post-mortem report on Rubel Sheikh inadequate and set up a team of three forensic experts to report by January 4. It ordered the police to preserve CCTV footage and to state whether the weapon was seized and tested.
 

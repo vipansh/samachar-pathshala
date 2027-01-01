@@ -73,6 +73,8 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 
 <div class="upd">
 
+**01 Jan 2027.** Toll 42, seventeenth day of rescue. **Meghalaya:** toll 13 in the illegal mine in East Jaintia Hills. **China's lessons:** a separate mine-safety agency (1999), three levels of supervision, closing of thousands of small mines, and use of mine methane as fuel (6 billion cubic metres in 2024). Yet a blast at Liushenyu in Shanxi killed 82 in May 2026. India had 44 fatal coal-mine accidents and 54 deaths in 2025 (Coal Ministry). **Talcher, Odisha:** a sinkhole opened on December 12 over closed underground mines of Mahanadi Coalfields. Over 3.23 lakh cubic metres of voids are unfilled below about 40,000 people; the CAG had warned in 2019. Voids are filled by pumping in sand with water (**hydro-pneumatic stowing**).
+
 **31 Dec 2026.** Toll at least 42; 36 bodies recovered and more than 20 workers feared trapped behind flooded sections. An article says Coal India had outsourced about 63% of raw coal mining and 89% of overburden removal in 2024-25 (CRISIL), and that the mine regulator had recorded a complaint about gas and ventilation on December 9, four days before the blast. Coal mine deaths could cross 100 in 2026, against 54 in 2025. It asks for a safety audit of outsourced underground mines and public disclosure of violations.
 
 **30 Dec 2026.** Meghalaya rat-hole blast: police confirm eight dead, families say 12. A Parliamentary Standing Committee reported 62,960 illegal-mining cases in 12 States in 2025-26, 99.6% of them in minor minerals (sand, stone, gravel), and said enforcement is mainly the States' job; 422 of 1,157 satellite alerts of the Mining Surveillance System await checking.

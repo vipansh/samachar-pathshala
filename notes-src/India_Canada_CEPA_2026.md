@@ -79,6 +79,8 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 
 <div class="upd">
 
+**01 Jan 2027.** **US tariff on copper.** Under Section 232 of the Trade Expansion Act, 1962 (national security), refined copper pays 15% from January 1, 2027 and 30% from 2028. Refined copper is under 0.5% of India's copper exports to the US, so the direct effect is small. A wider list could hurt electrical and engineering goods.
+
 **31 Dec 2026.** **Clawback.** A Commerce Ministry official said India can withdraw tariff cuts if Canada, the EFTA states or New Zealand miss their investment promises. The interim US deal has no such clause: India only 'intends to purchase' $500 billion of US goods in five years, subject to availability and price.
 
 **25 Dec 2026.** Textile exporters: Canadian duties of 16-18% go to zero, which the Cotton Textiles Export Promotion Council calls a 'tipping point'.

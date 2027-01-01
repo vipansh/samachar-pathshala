@@ -472,7 +472,7 @@
 },
 "Article 22": {
 "f": "Constitution of India",
-"t": "Safeguards on arrest: to be told the grounds, to consult a lawyer, and to be produced before a magistrate within 24 hours.\nThese do not apply to preventive detention, which needs an Advisory Board's approval beyond three months."
+"t": "Safeguards on arrest: to be told the grounds, to consult a lawyer, and to be produced before a magistrate within 24 hours. The clock starts when liberty is curtailed (Sujit Das, 2026).\nThese do not apply to preventive detention, which needs an Advisory Board's approval beyond three months."
 },
 "Article 25": {
 "f": "Constitution of India",
@@ -821,5 +821,97 @@
 "a": [
 "safe harbour"
 ]
+},
+"Article 153": {
+"f": "Constitution of India",
+"t": "There shall be a Governor for each State. Since 1956 one person can be Governor of two or more States."
+},
+"Article 156": {
+"f": "Constitution of India",
+"t": "A Governor holds office during the pleasure of the President, for a normal term of five years, and can resign to the President."
+},
+"Article 254": {
+"f": "Constitution of India",
+"t": "When a State law and a central law on a Concurrent List subject conflict, the central law wins.\nException, clause (2): a State law that has the President's assent wins in that State, but Parliament can still override it later."
+},
+"EUDR": {
+"f": "European Union Deforestation Regulation",
+"t": "EU law that bars seven commodities and their products if they come from land deforested after December 31, 2020. In force since 2023, applied from December 30, 2026."
+},
+"NIXI": {
+"f": "National Internet Exchange of India",
+"t": "A non-profit under the IT Ministry, set up in 2003. It runs the .in domain registry, the exchange points where internet companies swap Indian traffic, and the registry of IP addresses."
+},
+"ICANN": {
+"f": "Internet Corporation for Assigned Names and Numbers",
+"t": "A non-profit in California, founded in 1998, that coordinates domain names and IP addresses worldwide. It is not part of the United Nations."
+},
+"Section 69A": {
+"f": "Information Technology Act, 2000",
+"t": "Lets the Centre order online content blocked for listed reasons: sovereignty and integrity, defence, security of the State, friendly relations, public order, or to prevent incitement to such offences.\nUpheld in Shreya Singhal (2015)."
+},
+"DPDP Act": {
+"f": "Digital Personal Data Protection Act, 2023",
+"t": "India's law on personal data. It needs consent for most uses, sets duties for those who hold data, and creates the Data Protection Board. The main duties start in May 2027."
+},
+"IRDAI": {
+"f": "Insurance Regulatory and Development Authority of India",
+"t": "Statutory regulator of insurance, under the IRDA Act, 1999. Head office: Hyderabad."
+},
+"OPEC": {
+"f": "Organization of the Petroleum Exporting Countries",
+"t": "Group of oil producers founded in Baghdad in 1960, with its office in Vienna. OPEC+ adds others such as Russia."
+},
+"LNG": {
+"f": "Liquefied natural gas",
+"t": "Natural gas, mostly methane, cooled to about -162°C so that it can travel by ship."
+},
+"LPG": {
+"f": "Liquefied petroleum gas",
+"t": "Propane and butane, kept liquid under pressure. It is cooking gas in cylinders."
+},
+"GDP deflator": {
+"f": "Price index",
+"t": "Nominal GDP divided by real GDP, times 100. It covers everything produced at home, so its basket changes each year. Imports are left out."
+},
+"GVA": {
+"f": "Gross value added",
+"t": "Value of output minus value of inputs. GDP at market prices = GVA at basic prices + taxes on products - subsidies on products."
+},
+"CITES": {
+"f": "Convention on International Trade in Endangered Species of Wild Fauna and Flora",
+"t": "Treaty of 1973 that controls trade in wild species. Appendix I: trade nearly banned. Appendix II: trade with permits. Appendix III: listed at one country's request."
+},
+"Schedule I": {
+"f": "Wild Life (Protection) Act, 1972",
+"t": "The list of species with the highest protection and the heaviest punishment for hunting or trade."
+},
+"Tenth Schedule": {
+"f": "Constitution of India",
+"t": "The anti-defection law, added by the 52nd Amendment in 1985. The Speaker or Chairman decides whether a member is disqualified. Courts can review the decision."
+},
+"NDPS Act": {
+"f": "Narcotic Drugs and Psychotropic Substances Act, 1985",
+"t": "India's drugs law. Section 37 makes bail very hard to get for large quantities."
+},
+"Sarkaria Commission": {
+"f": "Commission on Centre-State Relations",
+"t": "Set up in 1983, report in 1988. It advised on the Governor's choice and term, on rare use of Article 356, and on a permanent Inter-State Council."
+},
+"Force majeure": {
+"f": "Contract term",
+"t": "A clause that excuses a party from its duty when an event beyond its control, such as war or a natural disaster, makes performance impossible."
+},
+"Section 232": {
+"f": "US Trade Expansion Act, 1962",
+"t": "Lets the US President restrict imports that threaten national security, after a Commerce Department inquiry. Used for steel, aluminium and copper."
+},
+"ICMR": {
+"f": "Indian Council of Medical Research",
+"t": "The apex body for medical research, under the Department of Health Research. It also issues ethics guidelines, including those on medical AI (2023)."
+},
+"Finance Commission": {
+"f": "Article 280",
+"t": "A constitutional body set up every five years to advise on sharing taxes and grants with the States. The 16th covers 2026-31, chaired by Arvind Panagariya."
 }
 }
