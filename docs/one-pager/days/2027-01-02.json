@@ -1,0 +1,671 @@
+{
+ "date": "2027-01-02",
+ "paper": "The Hindu, Delhi edition",
+ "takeaway": "Read first: the India-Pakistan nuclear lists, how avalanches form and who warns, the rules of UN peacekeeping, the new broadcasting rules, and GST on imports and exports.",
+ "recall_from": "2026-12-30",
+ "prelims": [
+  {
+   "sec": "IR",
+   "kind": "Agreement",
+   "pyq": "",
+   "top": true,
+   "title": "India and Pakistan swap nuclear lists",
+   "why": "New: done on January 1 for the 36th year in a row, though ties have been frozen since May 2025.",
+   "pts": [
+    "The **1988 agreement** bars each side from **attacking the other's nuclear installations**. In force since January **1991**.",
+    "Each side must send its **list of installations every January 1**. The first exchange was in 1992.",
+    "A separate **2008 Agreement on Consular Access** covers **prisoners**: lists go out **twice a year**, on January 1 and July 1.",
+    "The lists are only declared. The pact gives **no right to inspect**."
+   ],
+   "more": [
+    "## What counts as an installation",
+    "Power and research reactors, fuel fabrication, uranium enrichment, isotope separation and reprocessing plants, and stores of fresh or used nuclear material. Each side gives the location of every site.",
+    "## Other India-Pakistan confidence steps",
+    "- **1991**: advance notice of large military exercises, and a pact on airspace violations.",
+    "- **2005**: advance notice of **ballistic missile** tests. Cruise missiles are not covered.",
+    "- **2007**: early word of a nuclear accident.",
+    "## India's nuclear position",
+    "- No first use; massive retaliation if attacked.",
+    "- Not a member of the Non-Proliferation Treaty or of the Nuclear Suppliers Group.",
+    "- India keeps its civilian reactors apart from its military ones. Only the civilian ones it chose are under **IAEA** safeguards.",
+    "## Traps",
+    "- The pact does not ban nuclear weapons or tests.",
+    "- It is bilateral. The IAEA is not a party.",
+    "- Nuclear lists once a year; prisoner lists twice a year.",
+    "## For Mains",
+    "Keywords: confidence-building measures, strategic stability, escalation control, nuclear risk reduction."
+   ],
+   "pyqs": [],
+   "fyq": {
+    "s": [
+     "With reference to the 1988 Agreement between India and Pakistan on nuclear installations, consider the following statements:",
+     "1. It prohibits either country from attacking the nuclear installations of the other.",
+     "2. It allows inspectors of each country to verify the list given by the other.",
+     "3. It requires both countries to exchange the lists twice every year.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "1 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": "B",
+    "why": [
+     "1 is right. That is the whole purpose of the pact.",
+     "2 is wrong. The lists are declared, not checked.",
+     "3 is wrong. These lists go out once a year, on January 1. It is the prisoner lists, under the 2008 pact, that go out twice."
+    ]
+   }
+  },
+  {
+   "sec": "Geography",
+   "kind": "Disaster",
+   "pyq": "",
+   "top": true,
+   "title": "Avalanches: why Gurez, and who warns",
+   "why": "New: 72 dead in Kashmir and Ladakh. One village was buried for three days before officials knew.",
+   "pts": [
+    "Gurez got **302 cm of fresh snow in four days**. New snow loads the older layers faster than they can **bond**, and a slab breaks loose.",
+    "Most avalanches start on slopes of about **30 to 45 degrees**. Gentle slopes do not slide; very steep ones do not hold snow.",
+    "**DGRE** (Defence Geoinformatics Research Establishment), a **DRDO** laboratory, gives avalanche warnings. **IMD** forecasts the snow.",
+    "**SACHET** is the national alert platform. **Cell broadcast** (May 2026) sends an alert to every phone in an area, without needing numbers.",
+    "Avalanche is a **notified disaster**, so relief can come from the SDRF and NDRF."
+   ],
+   "more": [
+    "## Two kinds",
+    "- **Loose snow**: starts at a point and fans out. Usually small.",
+    "- **Slab**: a whole sheet breaks off along a weak layer. It causes most deaths.",
+    "## What sets one off",
+    "Heavy new snow, strong wind, sudden warming, rain on snow, an earthquake, or a person crossing the slope.",
+    "## Why so much snow this time",
+    "A run of western disturbances carried more moisture than usual from the Arabian Sea. El Niño may have added to it. A cyclonic circulation over north Pakistan kept it going.",
+    "## Protection",
+    "- **Snow fences and pit plates** on the slope hold the snow back. J&K has ordered an inquiry into why Gund Gul Sheikh did not get them.",
+    "- Forests on the slope, hazard maps, no building in avalanche paths, and early evacuation.",
+    "## The place",
+    "**Gurez** lies in Bandipora district, along the Line of Control. **Tulail** is its upper valley. The **Kishanganga** (Neelum) flows through it. The Razdan Pass links it to Kashmir.",
+    "## Traps",
+    "- DGRE is under the Defence Ministry, not under the Earth Sciences Ministry.",
+    "- Cell broadcast is not bulk SMS: it works even when the network is crowded, but it still needs a live tower.",
+    "## For Mains",
+    "Keywords: last-mile warning, hazard zonation, critical infrastructure, community first responders, Sendai Framework."
+   ],
+   "pyqs": [],
+   "fyq": {
+    "s": [
+     "With reference to snow avalanches in the Himalaya, consider the following statements:",
+     "1. Heavy snowfall in a short time raises the risk because the new load comes before the older layers can bond.",
+     "2. Slopes of less than 20 degrees are the most likely to release large avalanches.",
+     "3. The Defence Geoinformatics Research Establishment, which issues avalanche warnings, works under the Ministry of Earth Sciences.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 only",
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right. The weak layer gives way under the sudden weight.",
+     "2 is wrong. Most start on slopes of about 30 to 45 degrees.",
+     "3 is wrong. It is a laboratory of the DRDO, in the Ministry of Defence."
+    ]
+   }
+  },
+  {
+   "sec": "IR",
+   "kind": "UN body",
+   "pyq": "Asked 2026",
+   "top": true,
+   "title": "UN peacekeeping: the Lebanon force ends",
+   "why": "New: UNIFIL's mandate ended on December 31 after 48 years. It has one year to leave.",
+   "pts": [
+    "**UNIFIL** was created in **1978** to confirm Israel's withdrawal from south Lebanon. **Resolution 1701** (2006) widened its role.",
+    "The **Blue Line** is the UN-drawn **line of withdrawal** between Israel and Lebanon. It is not a border.",
+    "Only the **Security Council** sets up, extends or ends a peacekeeping mission, so a **veto** can block it.",
+    "Three rules: **consent** of the parties, **impartiality**, and **force only in self-defence** or to defend the mandate.",
+    "The **UN Charter never mentions** peacekeeping."
+   ],
+   "more": [
+    "## How it works",
+    "- The UN has no army. Member states lend troops, who wear blue helmets.",
+    "- Every member pays by a fixed scale. The five permanent members pay a higher share.",
+    "- It is called 'Chapter six and a half': between peaceful settlement (Chapter VI) and force (Chapter VII).",
+    "## Missions worth knowing",
+    "- **UNTSO** (1948): the first, in West Asia. Still running.",
+    "- **UNMOGIP** (1949): India and Pakistan, Kashmir ceasefire line.",
+    "- **UNDOF** (1974): **Golan Heights**, Israel and Syria.",
+    "- **UNMISS**: South Sudan. **MONUSCO**: Democratic Republic of Congo.",
+    "## The 2026 question",
+    "- UNMIL: Liberia, 2003-2018.",
+    "- MINURCAT: Central African Republic and Chad, 2007-2010.",
+    "- MINUSTAH: Haiti, 2004-2017.",
+    "- UNMISET: East Timor, 2002-2005.",
+    "## India",
+    "One of the largest contributors of troops since the 1950s. It sent the first all-women police unit, to **Liberia** in 2007.",
+    "## Traps",
+    "- Peacekeeping is not peace enforcement. The Korean War force of 1950 was not a peacekeeping mission.",
+    "- The General Assembly does not control these missions, though it approves their budget.",
+    "## For Mains",
+    "Keywords: mandate and resources gap, troop-contributing countries, Security Council reform, protection of civilians."
+   ],
+   "pyqs": [
+    {
+     "id": "2026-96",
+     "why": "UNMIL (Liberia) ran from 2003 to 2018, MINURCAT from 2007 to 2010, MINUSTAH (Haiti) from 2004 to 2017 and UNMISET (East Timor) from 2002 to 2005."
+    }
+   ],
+   "fyq": {
+    "s": [
+     "With reference to United Nations peacekeeping operations, consider the following statements:",
+     "1. The Charter of the United Nations has a separate chapter on peacekeeping operations.",
+     "2. A peacekeeping operation is normally deployed with the consent of the main parties to the conflict.",
+     "3. The mandate of an operation is decided by the General Assembly by a two-thirds majority.",
+     "4. The 'Blue Line' monitored by such a force lies between Israel and Lebanon.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "2, 3 and 4 only",
+     "1, 3 and 4 only",
+     "2 and 4 only"
+    ],
+    "a": "D",
+    "why": [
+     "1 is wrong. The Charter does not mention peacekeeping at all.",
+     "2 is right. Consent is the first of the three principles.",
+     "3 is wrong. The Security Council decides the mandate. The General Assembly approves the budget.",
+     "4 is right. The UN drew it in 2000 to confirm Israel's withdrawal."
+    ]
+   }
+  },
+  {
+   "sec": "Polity",
+   "kind": "Rules",
+   "pyq": "",
+   "top": true,
+   "title": "TV and radio move to the Telecom Act",
+   "why": "New: the Telecommunications (Television, Radio and Associated Services) Rules, 2026, notified on January 1.",
+   "pts": [
+    "The **Telecommunications Act, 2023** replaces the **Indian Telegraph Act, 1885** and the Wireless Telegraphy Act, 1933.",
+    "Under the new Rules TV and radio need an **authorisation**, not a licence contract. One set of rules replaces many guidelines.",
+    "They cover TV channels, **DTH**, **HITS**, **IPTV**, teleports, TV news agencies, private FM and **community radio**.",
+    "The **Information and Broadcasting Ministry** runs them. Telecom itself stays with the Department of Telecommunications."
+   ],
+   "more": [
+    "## The Telecommunications Act in short",
+    "- **Spectrum** is given by **auction**. A listed few uses, such as satellite services, defence and public broadcasting, can get it without auction.",
+    "- The government can take over or suspend services in an emergency or for public safety.",
+    "- **Digital Bharat Nidhi** replaced the Universal Service Obligation Fund for rural networks.",
+    "## The words",
+    "- **DTH**: signal from satellite straight to a dish at home.",
+    "- **HITS**: signal from satellite to cable operators, who pass it on.",
+    "- **IPTV**: television over a private internet network.",
+    "- **Teleport**: the earth station that sends channels up to the satellite.",
+    "## Who regulates what",
+    "- Channels and DTH: these Rules.",
+    "- Cable operators: Cable Television Networks (Regulation) Act, 1995.",
+    "- Streaming platforms and digital news: IT Rules, 2021.",
+    "- Tariffs and interconnection: **TRAI**. Disputes go to **TDSAT**.",
+    "## The constitutional idea",
+    "In 1995 the Supreme Court held that **airwaves are public property**, to be used for public good (Cricket Association of Bengal case). Free speech under Article 19(1)(a) includes the right to broadcast, with limits only under Article 19(2).",
+    "## In the news with it",
+    "The Centre cancelled the permission of Reporter TV, a Malayalam channel. Journalists' unions called it a threat to a free press.",
+    "## For Mains",
+    "Keywords: free speech, prior restraint, independent regulator, convergence, ease of doing business."
+   ],
+   "pyqs": [],
+   "fyq": {
+    "s": [
+     "With reference to the law on telecommunications and broadcasting in India, consider the following statements:",
+     "1. The Telecommunications Act, 2023 was enacted to replace the Indian Telegraph Act, 1885.",
+     "2. Spectrum for satellite-based services can be assigned without an auction under the Act.",
+     "3. The Rules notified in 2026 for television and radio also bring video streaming platforms under the same authorisation.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 3 only",
+     "2 and 3 only",
+     "1 and 2 only",
+     "1, 2 and 3"
+    ],
+    "a": "C",
+    "why": [
+     "1 is right. It also replaces the Wireless Telegraphy Act, 1933.",
+     "2 is right. The First Schedule lists uses that do not need an auction.",
+     "3 is wrong. Streaming platforms are under the Information Technology Rules, 2021."
+    ]
+   }
+  },
+  {
+   "sec": "Economy",
+   "kind": "Tax",
+   "pyq": "Asked 2017",
+   "top": true,
+   "title": "GST: gross, net and the import share",
+   "why": "New: December's gross GST rose 24% to ₹2.16 lakh crore. Refunds rose 44%.",
+   "pts": [
+    "**Net GST = gross GST - refunds**. Net was about **₹1.75 lakh crore**, up 20%.",
+    "GST on **imports** grew 38%, local GST 18%. Goods from abroad pay **IGST** on top of **customs duty**.",
+    "**IGST** is collected by the Centre on imports and inter-State sales, then **shared** with the State where the goods are used.",
+    "**Exports are zero-rated**: no tax on the sale, and the tax paid on inputs is **refunded**."
+   ],
+   "more": [
+    "## Three taxes",
+    "- **CGST** and **SGST**: both on a sale inside a State.",
+    "- **IGST**: on a sale between States, and on imports.",
+    "## Exempt and zero-rated",
+    "- **Exempt** (fresh milk, for example): no tax on the sale, but no refund of input tax.",
+    "- **Zero-rated** (exports and supplies to special economic zones): no tax on the sale, and input tax comes back.",
+    "## Why refunds arise",
+    "- Exports.",
+    "- **Inverted duty**: the tax on inputs is higher than the tax on the final product.",
+    "## What is outside GST",
+    "- **Alcohol for drinking**: kept out by the Constitution.",
+    "- **Crude oil, petrol, diesel, natural gas and aviation fuel**: will come in from a date the GST Council recommends.",
+    "## The GST Council",
+    "Article 279A. The Centre has one-third of the votes and the States two-thirds; a decision needs three-fourths. Its recommendations are **not binding** (Mohit Minerals, 2022).",
+    "## Reading the numbers",
+    "Fast growth from imports points to import dependence. Growth from local sales points to demand at home.",
+    "## Traps",
+    "- GST is a tax on **consumption**: the State that uses the goods gains, not the one that makes them.",
+    "- Gross figures do not show what the government keeps."
+   ],
+   "pyqs": [
+    {
+     "id": "2017-81",
+     "why": "Only 1 is right: GST merged many taxes into one and made a single market. The claims on the current account and on overtaking China are exaggerations."
+    }
+   ],
+   "fig": {
+    "src": "figs/2027-01-02-gst.png",
+    "caption": "Gross GST collections by month, 2025 and 2026 (The Hindu, 2 Jan 2027)"
+   },
+   "fyq": {
+    "s": [
+     "With reference to the Goods and Services Tax (GST) in India, consider the following statements:",
+     "1. Integrated GST is levied on goods imported into India in addition to customs duty.",
+     "2. An exporter cannot claim a refund of the tax paid on inputs because exports are exempt from GST.",
+     "3. The entire revenue from Integrated GST is retained by the Union Government.",
+     "4. Aviation turbine fuel is taxed under GST at the highest slab.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 only",
+     "1 and 3 only",
+     "2 and 4 only",
+     "1, 3 and 4 only"
+    ],
+    "a": "A",
+    "why": [
+     "1 is right. Imports are treated as inter-State supply.",
+     "2 is wrong. Exports are zero-rated, not exempt, so the input tax is refunded.",
+     "3 is wrong. It is shared with the State where the goods or services are consumed.",
+     "4 is wrong. Aviation fuel is still outside GST, along with crude oil, petrol, diesel and natural gas."
+    ]
+   }
+  },
+  {
+   "sec": "Society",
+   "kind": "Law",
+   "pyq": "Asked 2019",
+   "top": false,
+   "title": "Maternity and paternity leave: what the law gives",
+   "why": "New: a ground report. At least 10 States give paternity leave to their own staff; Tamil Nadu joined in November.",
+   "pts": [
+    "**Maternity**: **26 weeks** of paid leave for the first two children and **12 weeks** after that. Now in the **Code on Social Security, 2020**.",
+    "**Adoption**: 12 weeks. In the Nanduri case (March 2026) the Supreme Court **struck down** the rule that the child be under three months.",
+    "**Paternity**: **no law** for private workers. Central government staff get **15 days**, within six months of birth, for up to two children.",
+    "The Court **urged** the Centre to recognise paternity leave. It did **not** create a right."
+   ],
+   "more": [
+    "## Maternity benefit in detail",
+    "- At least 80 days of work in the past year.",
+    "- Up to **8 weeks** can be taken before the birth.",
+    "- A **creche** where there are 50 or more workers, with **four visits** a day.",
+    "- The **employer pays** the whole cost. Critics say this makes firms avoid hiring women.",
+    "## The adoption ruling",
+    "The age limit was held to break **Article 14** (equality) and **Article 21** (life with dignity). The court said an older child also needs time to settle.",
+    "## Ideas on the table",
+    "- Prime Minister's Economic Advisory Council: start with paid paternity leave in the private sector and share the cost through insurance.",
+    "- National Commission for Women: paid paternity leave everywhere and childcare leave for either parent.",
+    "## The constitutional link",
+    "**Article 42**: the State shall provide for just and humane conditions of work and for maternity relief. It is a Directive Principle and does not mention fathers.",
+    "## Traps",
+    "- 26 weeks is not split into equal halves before and after birth.",
+    "- Informal workers are mostly outside. They get cash under the Pradhan Mantri Matru Vandana Yojana.",
+    "## For Mains",
+    "Keywords: care economy, unpaid work, motherhood penalty, shared parenting, female labour participation."
+   ],
+   "pyqs": [
+    {
+     "id": "2019-76",
+     "why": "Only 3 is right: with two surviving children the leave is 12 weeks, not 26. At most eight weeks can come before the birth, and the creche visits are four a day."
+    }
+   ],
+   "fyq": {
+    "s": [
+     "With reference to parental leave in India, consider the following statements:",
+     "1. A woman who already has two surviving children is entitled to less paid maternity leave than one having her first child.",
+     "2. Paternity leave is a statutory right of all workers in the organised sector.",
+     "3. An adoptive mother's right to maternity benefit no longer depends on the child being below three months of age.",
+     "Which of the statements given above is/are correct?"
+    ],
+    "o": [
+     "1 only",
+     "2 and 3 only",
+     "1, 2 and 3",
+     "1 and 3 only"
+    ],
+    "a": "D",
+    "why": [
+     "1 is right: 12 weeks against 26.",
+     "2 is wrong. Only service rules, such as those for central staff, give it. No law covers private workers.",
+     "3 is right. The Supreme Court struck down the age limit in March 2026."
+    ]
+   }
+  },
+  {
+   "sec": "S&T",
+   "kind": "Institution",
+   "pyq": "Asked 2017",
+   "top": false,
+   "title": "Who handles a cyberattack?",
+   "why": "New: CERT-In is now an attached office of the IT Ministry and will triple its staff of 150.",
+   "pts": [
+    "**CERT-In**: responds to **cyber incidents**. IT Ministry; **Section 70B** of the IT Act.",
+    "**NCIIPC**: protects **critical information infrastructure** such as power, banking and telecom. Under the **NTRO**; Section 70A.",
+    "**I4C**: fights **cybercrime** against people. **Home Ministry**; helpline **1930**.",
+    "Companies must report an incident to CERT-In **within six hours** (2022 directions)."
+   ],
+   "more": [
+    "## What changed",
+    "An **attached office** helps carry out a ministry's policy and works close to it. CERT-In keeps its legal powers under the IT Act.",
+    "## The new threat",
+    "**AI agent swarms**: many AI programs that find and use weak points on their own. **Open-weight models** can be downloaded and changed, so attackers can remove the safety limits.",
+    "## How a flaw should be handled",
+    "A researcher reports it in private, the company releases a **patch**, and CERT-In then warns the public. Researchers say the last step often comes late.",
+    "## Words",
+    "- **Vulnerability**: a weak point. **Exploit**: the code that uses it. **Patch**: the repair.",
+    "- **Zero-day**: a flaw attacked before its maker knows of it.",
+    "## Traps",
+    "- CERT-In does not prosecute. Police do.",
+    "- NCIIPC is not under the IT Ministry.",
+    "## For Mains",
+    "Keywords: responsible disclosure, critical infrastructure, capacity gap, cyber hygiene, public-private partnership."
+   ],
+   "pyqs": [
+    {
+     "id": "2017-85",
+     "why": "All three must report to CERT-In. The duty comes from Section 70B and the rules under it."
+    }
+   ],
+   "fyq": {
+    "s": [
+     "Consider the following information:",
+     "1. CERT-In — Response to cyber security incidents — Ministry of Electronics and Information Technology",
+     "2. NCIIPC — Protection of critical information infrastructure — National Technical Research Organisation",
+     "3. I4C — Action against cybercrime — Ministry of Electronics and Information Technology",
+     "4. TRAI — Regulation of telecom tariffs — A statutory body",
+     "In how many of the above rows are all the entries correctly matched?"
+    ],
+    "o": [
+     "Only one",
+     "Only two",
+     "Only three",
+     "All four"
+    ],
+    "a": "C",
+    "why": [
+     "Rows 1, 2 and 4 are right.",
+     "Row 3 is wrong: the Indian Cyber Crime Coordination Centre is under the Ministry of Home Affairs.",
+     "TRAI was set up by the TRAI Act, 1997."
+    ]
+   }
+  },
+  {
+   "sec": "IR",
+   "kind": "Grouping",
+   "pyq": "Asked 2025, 2026",
+   "top": false,
+   "title": "SAARC and BIMSTEC",
+   "why": "New: Bangladesh's Prime Minister wants a reset with India and a revival of SAARC.",
+   "pts": [
+    "**SAARC**: 8 members; charter signed at **Dhaka, 1985**; secretariat at **Kathmandu**. The last summit was in **2014**.",
+    "Its charter needs **unanimity** and keeps out **bilateral and contentious issues**. So one member can stop a summit.",
+    "**BIMSTEC**: 7 members; **Bangkok Declaration, 1997**; secretariat at **Dhaka**. It leaves out Pakistan, Afghanistan and the Maldives.",
+    "India's other frames: **Neighbourhood First** and **MAHASAGAR** (2025), its wider ocean policy."
+   ],
+   "more": [
+    "## Members",
+    "- **SAARC**: Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka.",
+    "- **BIMSTEC**: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand.",
+    "- In both: Bangladesh, Bhutan, India, Nepal, Sri Lanka.",
+    "## Why SAARC stopped",
+    "The 2016 summit was due in Islamabad. After the Uri attack India and others stayed away. India wants an end to cross-border terrorism first.",
+    "## What SAARC has",
+    "**SAFTA** (free trade area, in force 2006), the South Asian University in New Delhi, and a disaster management centre. China, the US, Japan and the EU are among the observers.",
+    "## BIMSTEC centres asked in 2026",
+    "- Cultural Industries Observatory: Thimphu.",
+    "- Energy Centre: Bengaluru.",
+    "- Weather and Climate: Noida.",
+    "- Technology Transfer Facility: Colombo.",
+    "## Maldives",
+    "President Muizzu spoke of a neighbour that 'wants to cause us harm'. India replied that the Maldives has an important place in Neighbourhood First and MAHASAGAR.",
+    "## Traps",
+    "- Myanmar and Thailand are not in SAARC.",
+    "- SAARC's first summit was at Dhaka, but its office is at Kathmandu. BIMSTEC's office is at Dhaka."
+   ],
+   "pyqs": [
+    {
+     "id": "2025-92",
+     "why": "Only I is right: seven members. The founding text was the Bangkok Declaration of 1997, and Nepal joined later."
+    },
+    {
+     "id": "2026-97",
+     "why": "Culture is at Thimphu, energy at Bengaluru, weather and climate at Noida and technology transfer at Colombo."
+    }
+   ],
+   "fyq": {
+    "s": [
+     "With reference to the South Asian Association for Regional Cooperation (SAARC), consider the following statements:",
+     "1. Its decisions at all levels are taken on the basis of unanimity.",
+     "2. Its charter provides for the settlement of bilateral disputes between members.",
+     "3. China is an observer and not a member.",
+     "4. Myanmar is one of its founding members.",
+     "Which of the statements given above are correct?"
+    ],
+    "o": [
+     "1 and 2 only",
+     "1 and 3 only",
+     "2, 3 and 4 only",
+     "1, 3 and 4 only"
+    ],
+    "a": "B",
+    "why": [
+     "1 is right: Article X of the charter.",
+     "2 is wrong. The same Article keeps bilateral and contentious issues out.",
+     "3 is right.",
+     "4 is wrong. Myanmar is in BIMSTEC and ASEAN, and only an observer in SAARC."
+    ]
+   }
+  },
+  {
+   "sec": "S&T",
+   "kind": "Mission",
+   "pyq": "Asked 2016",
+   "top": false,
+   "title": "XPoSat and India's space observatories",
+   "why": "New: ISRO invited proposals to use XPoSat, three years after launch.",
+   "pts": [
+    "**XPoSat**: India's first mission to measure the **polarisation of X-rays** from black holes and neutron stars. Launched January 1, **2024**, by PSLV-C58.",
+    "Orbit: about **650 km**, tilted only **6 degrees** to the equator.",
+    "**POLIX** measures polarisation; **XSPECT** studies the spectrum and timing.",
+    "**AstroSat** (2015) sees in many wavelengths. **Aditya-L1** (2023) watches the **Sun** from the **L1 point**, 1.5 million km away."
+   ],
+   "more": [
+    "## Why from space",
+    "The atmosphere absorbs X-rays, so an X-ray telescope must be above it.",
+    "## What polarisation tells",
+    "Light waves can vibrate in one main direction. That direction shows the shape of the magnetic field and of the matter around a black hole or neutron star. Brightness alone cannot show it.",
+    "## Who built it",
+    "POLIX: Raman Research Institute, Bengaluru. XSPECT: U.R. Rao Satellite Centre. NASA's **IXPE** (2021) came first and works at lower X-ray energies.",
+    "## Traps",
+    "- XPoSat goes round the Earth. It is not at L1.",
+    "- AstroSat also orbits at about 650 km, not 1,650 km.",
+    "- XPoSat does not take pictures of the Sun."
+   ],
+   "pyqs": [
+    {
+     "id": "2016-87",
+     "why": "Both are wrong. Japan and Europe also had such observatories, and AstroSat flies at about 650 km."
+    }
+   ]
+  },
+  {
+   "sec": "Economy",
+   "kind": "Regulator",
+   "pyq": "Asked 2019",
+   "top": false,
+   "title": "City gas and the PNGRB",
+   "why": "New: city gas companies will pay ₹750 for every household connection they fall short by.",
+   "pts": [
+    "**PNGRB** is a **statutory** regulator (Act of **2006**). It authorises **city gas networks** and gas pipelines and fixes pipeline tariffs.",
+    "It does **not** regulate the production of oil and gas. That is the **Directorate General of Hydrocarbons**.",
+    "Appeals go to the **Appellate Tribunal for Electricity**.",
+    "Aim: move homes from **LPG** cylinders, mostly imported, to **piped natural gas**."
+   ],
+   "more": [
+    "## The penalty",
+    "Companies report connections to the PNGRB every quarter from January 1. The shortfall is counted over six months and carried into the next target.",
+    "## The fuels",
+    "- **PNG**: piped natural gas for kitchens. **CNG**: the same gas, compressed, for vehicles. Both are mainly **methane**.",
+    "- **LPG**: propane and butane. It is heavier than air, so a leak collects near the floor. Natural gas is lighter and rises.",
+    "## Who sets the price",
+    "The Petroleum Ministry sets the price of domestic gas from old fields by a formula. The PNGRB does not fix the price at which gas is sold.",
+    "## Traps",
+    "- The PNGRB was not the first regulator: SEBI and TRAI are older.",
+    "- It is under the Petroleum Ministry; the tribunal for appeals is under the Power Ministry."
+   ],
+   "pyqs": [
+    {
+     "id": "2019-74",
+     "why": "2 and 3 are right. 1 is wrong: TRAI, SEBI and others came before the PNGRB of 2006."
+    }
+   ]
+  }
+ ],
+ "mains": [
+  {
+   "gs": "GS-II",
+   "title": "China in 2027: calm outside, pressure on India",
+   "why": "A former ambassador to China on what India should expect.",
+   "kw": [
+    "asymmetric interdependence",
+    "buffer zones",
+    "two-front challenge",
+    "de-risking",
+    "calibrated engagement"
+   ],
+   "pts": [
+    "Border: quiet since the Kazan meeting of October 2024, but **no de-escalation**. Buffer zones in eastern Ladakh keep Indian patrols out.",
+    "Trade: China's surplus was **$116 billion** in 2025 and may cross $140 billion. Curbs on magnets, fertiliser and tunnel machines show its hold.",
+    "Pakistan: China supplies about **80%** of its weapons.",
+    "Water: India needs river data and openness on the **Medog** dam, upstream on the Brahmaputra.",
+    "Way ahead: restore patrolling, hold China to the **2005 Agreement** on border principles, use India's sea advantage, and cut dependence step by step."
+   ]
+  },
+  {
+   "gs": "GS-III",
+   "title": "Why did the warning not reach Gurez?",
+   "why": "Editorial: early warning systems are indispensable at high altitude.",
+   "kw": [
+    "last-mile connectivity",
+    "hazard zonation",
+    "preventive evacuation",
+    "community responders",
+    "resilient infrastructure"
+   ],
+   "pts": [
+    "Gap in sensing: about **72 observatories and 45 automatic stations** for the whole Himalaya (2025).",
+    "Gap in reach: power and phones failed first. A House panel had flagged Bandipora, Kupwara and Kishtwar in August.",
+    "Gap in protection: snow barriers were asked for in November and not built.",
+    "Way ahead: satellite phones in cut-off villages, evacuation when risk crosses a set level, local rules of thumb, and no building in avalanche paths."
+   ]
+  },
+  {
+   "gs": "GS-II",
+   "title": "One law for women's safety online?",
+   "why": "The House Committee on Empowerment of Women asked for a study of a new law.",
+   "kw": [
+    "intermediary accountability",
+    "victim support",
+    "deepfakes",
+    "overlapping mandates",
+    "gender-sensitive law"
+   ],
+   "pts": [
+    "Today's law is scattered: **IT Act, 2000**, Bharatiya Nyaya Sanhita, **POCSO Act, 2012**, the Indecent Representation of Women Act, 1986 and the IT Rules, 2021.",
+    "Result: unclear roles, uneven enforcement, slow removal of content.",
+    "For a new law: clear duties for platforms, quick takedown, support for victims. Against: one more statute will not help without trained police and forensic labs.",
+    "Any law must respect **Article 19(2)** and the Shreya Singhal test of clear wording."
+   ]
+  }
+ ],
+ "quick": [
+  "**Uniform Civil Code**: Assam's law has the President's assent (September 2026) but starts only after its rules come, in 2027. Delhi set up a panel under Justice Ranjana Desai.",
+  "**Delimitation**: five MPs and five MLAs from each State will be Associate Members. They cannot vote or sign; their dissent notes can be made public.",
+  "**Immigrants (Expulsion from Assam) Act, 1950**: lets the executive expel a foreigner without a tribunal. Assam used it for 379 people in 2026.",
+  "**Third-party motor insurance** is compulsory under the Motor Vehicles Act. Draft rules would link the premium to traffic violations.",
+  "**Bullet train**: the first stretch, **Surat to Bilimora**, opens in the second half of 2027. It uses Japan's Shinkansen technology.",
+  "**HTT-40 'Ankur'**: HAL's basic trainer aircraft, inducted on December 22. It joins the Swiss Pilatus PC-7.",
+  "**Vande Mataram**: by Bankim Chandra Chattopadhyay, in the novel Anandamath (1882). National song since January 24, 1950.",
+  "**Veena**: Jayanthi Kumaresh received the Music Academy's Sangita Kalanidhi. The Thanjavur veena has a GI tag.",
+  "**Canada**: US tariff on its cars rises from 25% to 35% under Section 232 (national security).",
+  "Places: **Petrapole-Benapole** (main India-Bangladesh land port); **Fujairah** (UAE port outside Hormuz); **Shaksgam Valley** (ceded by Pakistan to China in 1963)."
+ ],
+ "recall": [
+  {
+   "q": "CORSIA belongs to which body, and which flights does it cover?",
+   "a": "ICAO. International flights only; mandatory from January 2027."
+  },
+  {
+   "q": "True or false: under TRIPS, all GI products must get the same high protection as wines and spirits.",
+   "a": "False. The higher level is compulsory only for wines and spirits."
+  },
+  {
+   "q": "For how long is a GI registered, and where is the registry?",
+   "a": "10 years, renewable. Chennai."
+  },
+  {
+   "q": "Who notifies the first list of Scheduled Tribes for a State, and who can change it later?",
+   "a": "The President, after consulting the Governor. Only Parliament, by law, can change it."
+  },
+  {
+   "q": "True or false: the States decide which minerals are minor minerals.",
+   "a": "False. The Centre notifies them. The States make the rules for granting them."
+  },
+  {
+   "q": "What is the World Bank's extreme poverty line, and what was India's rate in 2023-24?",
+   "a": "$3 a day (2021 PPP). 2.6%."
+  },
+  {
+   "q": "How does cold air make winter smog worse?",
+   "a": "It lowers the boundary layer, so smoke stays near the ground."
+  },
+  {
+   "q": "Which are India's two older joint commands?",
+   "a": "Andaman and Nicobar Command (2001) and Strategic Forces Command (2003)."
+  },
+  {
+   "q": "Cuba: which strait separates it from Florida, and where is the US naval base?",
+   "a": "Strait of Florida. Guantanamo Bay, in the south-east."
+  },
+  {
+   "q": "True or false: prisons are in the Concurrent List.",
+   "a": "False. They are in the State List (Entry 4)."
+  }
+ ]
+}

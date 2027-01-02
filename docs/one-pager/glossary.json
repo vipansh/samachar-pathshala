@@ -225,7 +225,7 @@
 },
 "CERT-In": {
 "f": "Indian Computer Emergency Response Team",
-"t": "The national agency for cyber security incidents, under Section 70B of the Information Technology Act, in the Ministry of Electronics and Information Technology. Incidents must be reported to it within six hours."
+"t": "The national agency for cyber security incidents, under Section 70B of the Information Technology Act, an attached office of the Ministry of Electronics and Information Technology since 2026. Incidents must be reported to it within six hours."
 },
 "NDRF": {
 "f": "National Disaster Response Fund",
@@ -913,5 +913,100 @@
 "Finance Commission": {
 "f": "Article 280",
 "t": "A constitutional body set up every five years to advise on sharing taxes and grants with the States. The 16th covers 2026-31, chaired by Arvind Panagariya."
+},
+"DGRE": {
+"f": "Defence Geoinformatics Research Establishment",
+"t": "A DRDO laboratory in Chandigarh that studies snow and terrain and issues avalanche warnings."
+},
+"SACHET": {
+"f": "National disaster alert platform",
+"t": "Run by the National Disaster Management Authority. It sends location-based warnings from many agencies through an app, a website and phones."
+},
+"NDMA": {
+"f": "National Disaster Management Authority",
+"t": "Statutory body under the Disaster Management Act, 2005. The Prime Minister is its chairperson."
+},
+"UNIFIL": {
+"f": "United Nations Interim Force in Lebanon",
+"t": "Peacekeeping force in south Lebanon from 1978. Its mandate ended on December 31, 2026."
+},
+"SAARC": {
+"f": "South Asian Association for Regional Cooperation",
+"t": "Set up at Dhaka in 1985. Eight members: Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka. Secretariat: Kathmandu."
+},
+"BIMSTEC": {
+"f": "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation",
+"t": "Set up by the Bangkok Declaration, 1997. Seven members: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand. Secretariat: Dhaka."
+},
+"MAHASAGAR": {
+"f": "Mutual and Holistic Advancement for Security and Growth Across Regions",
+"t": "India's ocean policy for the wider Global South, announced in Mauritius in March 2025. It builds on SAGAR (2015)."
+},
+"PNGRB": {
+"f": "Petroleum and Natural Gas Regulatory Board",
+"t": "Statutory regulator under an Act of 2006 for refining, pipelines, city gas and marketing. It does not regulate production of oil and gas."
+},
+"NCIIPC": {
+"f": "National Critical Information Infrastructure Protection Centre",
+"t": "Protects computer systems whose failure would hurt the nation, such as power and banking. Under the NTRO; Section 70A of the IT Act."
+},
+"NTRO": {
+"f": "National Technical Research Organisation",
+"t": "Technical intelligence agency that reports to the National Security Adviser."
+},
+"I4C": {
+"f": "Indian Cyber Crime Coordination Centre",
+"t": "Under the Home Ministry. It runs the cybercrime portal and the helpline 1930."
+},
+"IAEA": {
+"f": "International Atomic Energy Agency",
+"t": "Vienna-based body, set up in 1957, that promotes peaceful nuclear energy and checks that material is not diverted to weapons. It reports to the UN but is not a specialised agency."
+},
+"TRAI": {
+"f": "Telecom Regulatory Authority of India",
+"t": "Statutory regulator under the TRAI Act, 1997. It fixes tariffs and quality rules and advises on spectrum."
+},
+"TDSAT": {
+"f": "Telecom Disputes Settlement and Appellate Tribunal",
+"t": "Decides disputes in telecom and broadcasting. Appeals go to the Supreme Court."
+},
+"IGST": {
+"f": "Integrated Goods and Services Tax",
+"t": "Charged on sales between States and on imports. The Centre collects it and shares it with the State where the goods are used."
+},
+"DTH": {
+"f": "Direct-to-Home",
+"t": "Television sent from a satellite straight to a dish at home."
+},
+"HITS": {
+"f": "Headend-in-the-Sky",
+"t": "Television sent by satellite to cable operators, who pass it on by cable."
+},
+"IPTV": {
+"f": "Internet Protocol Television",
+"t": "Television over a private internet network of a telecom or cable company. It is not the same as a streaming app."
+},
+"Article 42": {
+"f": "Constitution of India",
+"t": "A Directive Principle: the State shall provide for just and humane conditions of work and for maternity relief."
+},
+"Code on Social Security, 2020": {
+"f": "Labour code",
+"t": "Merges nine laws, including those on provident fund, State insurance, gratuity and maternity benefit. It also covers gig and platform workers."
+},
+"Kishanganga": {
+"f": "River",
+"t": "A tributary of the Jhelum, called the Neelum in Pakistan. It flows through Gurez."
+},
+"Medog": {
+"f": "Place in Tibet",
+"t": "Near the great bend of the Yarlung Tsangpo, which becomes the Brahmaputra. China is building the world's largest hydropower dam there."
+},
+"L1": {
+"f": "Lagrange point 1",
+"t": "A point between the Earth and the Sun, about 1.5 million km from the Earth, where a spacecraft can stay in step with the Earth with little fuel.",
+"a": [
+"L1 point"
+]
 }
 }

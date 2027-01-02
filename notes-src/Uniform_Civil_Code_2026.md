@@ -8,7 +8,7 @@ In the news 18 Dec 2026 – 1 Jan 2027 (Rajasthan's Bill; Odisha's proposal; Del
 
 <div class="box">
 
-**The news in one line:** States are writing their own civil codes. Uttarakhand, Gujarat and Assam have theirs in force, Madhya Pradesh has the President's assent, Rajasthan's Bill awaits it, and Delhi plans one in 2027.
+**The news in one line:** States are writing their own civil codes. Uttarakhand's is in force. Gujarat, Assam and Madhya Pradesh have the President's assent. Rajasthan's Bill awaits it, and Delhi has set up a panel to draft one.
 
 </div>
 
@@ -26,6 +26,7 @@ In the news 18 Dec 2026 – 1 Jan 2027 (Rajasthan's Bill; Odisha's proposal; Del
 | Point | How they compare |
 |---|---|
 | Order of passing | Uttarakhand (2024), Gujarat, Assam, Madhya Pradesh, Rajasthan (December 14, 2026) |
+| In force | Uttarakhand, since January 2025. Assam's starts in 2027, once its rules are notified |
 | Left out | **Scheduled Tribes** in all five |
 | Who is a resident | One year in Uttarakhand, Assam and Rajasthan; ten years in Gujarat and Madhya Pradesh |
 | Live-in relationships | Must be registered |
@@ -80,6 +81,8 @@ In the news 18 Dec 2026 – 1 Jan 2027 (Rajasthan's Bill; Odisha's proposal; Del
 
 <div class="upd">
 
+**02 Jan 2027.** The Delhi Cabinet approved a five-member committee under retired Supreme Court judge **Ranjana Prakash Desai**. She also headed the panel that drafted Uttarakhand's code. Assam will apply its code in 2027, after notifying the rules: the Assembly passed it in May 2026, the President gave assent in September, and it was gazetted on October 13. **Correction:** this note earlier listed Gujarat and Assam as in force. Both have the President's assent, but assent and the starting date are separate steps.
+
 **01 Jan 2027.** Delhi's government plans a Uniform Civil Code in 2027. Madhya Pradesh's Bill has the President's assent. Rajasthan's Bill awaits it.
 
 **26 Dec 2026.** The Odisha Law Commission recommended a State code: registration of all marriages and live-in relationships, equal inheritance, and exemption for tribal communities.
@@ -90,5 +93,5 @@ In the news 18 Dec 2026 – 1 Jan 2027 (Rajasthan's Bill; Odisha's proposal; Del
 
 ## Sources
 
-- The Hindu, Delhi edition, December 18 and 26, 2026 and January 1, 2027
+- The Hindu, Delhi edition, December 18 and 26, 2026 and January 1 and 2, 2027
 - PRS Legislative Research: [The Rajasthan Uniform Civil Code Bill, 2026](https://prsindia.org/bills/states/the-rajasthan-uniform-civil-code-bill-2026)

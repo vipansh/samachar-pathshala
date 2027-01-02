@@ -11,7 +11,8 @@
     "2026-12-22",
     "2026-12-25",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": "India_EU_FTA_2026.md"
   },
@@ -49,7 +50,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": "Chinakuri_Mine_Disaster_2026.md"
   },
@@ -65,7 +67,8 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": "Delimitation_and_Womens_Reservation_2026.md"
   },
@@ -147,7 +150,8 @@
     "2026-12-27",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": "El_Nino_Drought_2026.md"
   },
@@ -169,7 +173,8 @@
     "2026-12-25",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02"
    ],
    "note": "Bank_Cyber_Attacks_2026.md"
   },
@@ -274,7 +279,8 @@
    "topic": "Online safety and AI regulation",
    "days": [
     "2026-12-25",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02"
    ],
    "note": null
   },
@@ -291,7 +297,8 @@
     "2026-12-18",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02"
    ],
    "note": "VB_G_RAM_G_2026.md"
   },
@@ -314,7 +321,8 @@
    "topic": "Hezbollah and Lebanon",
    "days": [
     "2026-12-22",
-    "2026-12-25"
+    "2026-12-25",
+    "2027-01-02"
    ],
    "note": null
   },
@@ -341,7 +349,8 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": "India_Bangladesh_2026.md"
   },
@@ -393,7 +402,8 @@
     "2026-12-18",
     "2026-12-26",
     "2026-12-30",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": "Uniform_Civil_Code_2026.md"
   },
@@ -474,7 +484,8 @@
    "days": [
     "2026-12-28",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": "India_Canada_CEPA_2026.md"
   },
@@ -560,7 +571,8 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": "US_Strikes_Cuba_Use_of_Force_2026.md"
   },
@@ -590,9 +602,10 @@
    "days": [
     "2026-12-29",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "note": null
+   "note": "Avalanche_Early_Warning_2026.md"
   },
   {
    "topic": "IIP new series",
@@ -604,7 +617,8 @@
   {
    "topic": "Motor Vehicles (Amendment) Bill",
    "days": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-02"
    ],
    "note": null
   },
@@ -688,7 +702,8 @@
   {
    "topic": "Removal of Governors",
    "days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": null
   },
@@ -709,7 +724,8 @@
   {
    "topic": "Party splits and election symbols",
    "days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": null
   },
@@ -723,7 +739,8 @@
   {
    "topic": "Oil, LNG and Hormuz",
    "days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "note": null
   },
@@ -759,6 +776,76 @@
    "topic": "Insurance reforms",
    "days": [
     "2027-01-01"
+   ],
+   "note": null
+  },
+  {
+   "topic": "India-Pakistan nuclear lists and prisoners",
+   "days": [
+    "2027-01-02"
+   ],
+   "note": null
+  },
+  {
+   "topic": "UN peacekeeping",
+   "days": [
+    "2027-01-02"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Telecommunications Act and broadcasting rules",
+   "days": [
+    "2027-01-02"
+   ],
+   "note": null
+  },
+  {
+   "topic": "GST collections",
+   "days": [
+    "2027-01-02"
+   ],
+   "note": null
+  },
+  {
+   "topic": "Parental leave",
+   "days": [
+    "2027-01-02"
+   ],
+   "note": null
+  },
+  {
+   "topic": "SAARC and BIMSTEC",
+   "days": [
+    "2027-01-02"
+   ],
+   "note": null
+  },
+  {
+   "topic": "XPoSat and space observatories",
+   "days": [
+    "2027-01-02"
+   ],
+   "note": null
+  },
+  {
+   "topic": "City gas and PNGRB",
+   "days": [
+    "2027-01-02"
+   ],
+   "note": null
+  },
+  {
+   "topic": "India-China border and trade",
+   "days": [
+    "2027-01-02"
+   ],
+   "note": null
+  },
+  {
+   "topic": "India-Maldives",
+   "days": [
+    "2027-01-02"
    ],
    "note": null
   }

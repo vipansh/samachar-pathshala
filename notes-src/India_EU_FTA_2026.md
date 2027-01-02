@@ -73,6 +73,8 @@ In the news 18–24 Dec 2026 (signing in Brussels; Goyal's Rajya Sabha statement
 
 <div class="upd">
 
+**02 Jan 2027.** Sweden's trade commissioner said the EU's carbon levy (CBAM) could help Indian firms in the long run if they invest in cleaner processes with European partners. India-Sweden trade rose from $2.86 billion in 2016 to $7 billion in 2024-25.
+
 **01 Jan 2027.** The EU Deforestation Regulation now applies. It covers coffee and rubber, which matter to India: 45% of coffee exports and 28% of rubber exports go to the EU. Large and medium firms come under it from December 30, 2026 and most small ones from June 30, 2027. India is rated low risk.
 
 **31 Dec 2026.** A year-end review says the EU's CBAM entered its charging phase in January 2026. The EU takes about 11.5% of India's goods trade, and Indian iron and steel exporters face the largest bills because India's carbon price is far lower.

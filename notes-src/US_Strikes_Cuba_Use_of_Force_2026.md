@@ -75,6 +75,8 @@ In the news 29–31 Dec 2026 (strikes on Havana; Cuba cuts ties; drone claims do
 
 <div class="upd">
 
+**02 Jan 2027.** A US intelligence report says Cuba was trying to build a drone programme with foreign help, but gives no sign of an immediate threat. That weakens the claim of self-defence under Article 51. An editorial calls the strikes groundless and the fuel blockade a collective punishment, and says India did not name the aggressor. Cuba says it is open to dialogue.
+
 **01 Jan 2027.** President Trump formally told Congress of the December strikes, calling them 'limited, measured, planned' and in the US interest. Under the **War Powers Resolution, 1973** a US President must report to Congress within 48 hours of using force, and must stop after 60 days without its approval. He may also be weighing new strikes on Iran.
 
 **31 Dec 2026.** President Trump spoke of 'extremely good talks'; Cuba's President said it would not 'kneel'. Experts said the drones in US photographs were cheap, short-range types; one is a commercial model with a range of about 32 km. The incoming chairs of both intelligence committees of the US Congress had seen no sign of an imminent threat. Reuters reported that Israel had told the US in 2025 that Iran sent drones to Cuba.

@@ -69,6 +69,8 @@ In the news 18–26 Dec 2026 (Ganga Water Treaty lapses; extradition demand; Awa
 
 <div class="upd">
 
+**02 Jan 2027.** Prime Minister Tarique Rahman wished Narendra Modi and asked for a 'reset' in 2027. Sheikh Hasina had been stopped at the Petrapole crossing on December 28. Trains on the Benapole routes resumed after six days. Dhaka is also asking for a revival of **SAARC**, whose last summit was in 2014.
+
 **01 Jan 2027.** Police in Dhaka stopped a march by the Islami Andolan Bangladesh towards the Indian High Commission. The marchers accused India of sheltering Sheikh Hasina. India said it wants a relationship of mutual benefit.
 
 **31 Dec 2026.** Bangladesh began a nationwide operation by the Army, police and special forces after violence since December 26 left at least 17 dead. Prime Minister Tarique Rahman vowed to protect the country's sovereignty.

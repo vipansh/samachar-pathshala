@@ -72,6 +72,8 @@ In the news 21–25 Dec 2026 (Bank of Maharashtra's ₹92.54 crore theft; Bank o
 
 <div class="upd">
 
+**02 Jan 2027.** **CERT-In** is now an attached office of the IT Ministry, and its staff of about 150 will be tripled. The reason given is attacks by swarms of AI agents, which forced some banks to suspend services for a time. Researchers say CERT-In is slow to publish advisories after a flaw is fixed.
+
 **31 Dec 2026.** Delhi Police arrested 23 people in a network that turned fraud money into **USDT**, a stablecoin tied to the US dollar; the suspected trail is over ₹8,000 crore. Old hawala operators had moved into crypto and used wallets without customer checks. The Enforcement Directorate has 48 crypto cases under the money-laundering law. The RBI's Financial Stability Report names cyber and AI risks as threats to banks. Helpline: 1930.
 
 **30 Dec 2026.** RBI data: payment frauds rose from ₹3,923.7 crore to ₹5,022.4 crore in January-November 2026 (up 28%), and the number of fraudulent transactions rose 40.6% to 35.2 lakh; the rise began in June. The RBI issued amended directions on digital banking channels: board-approved outsourcing policy, and early reporting of fraud.
