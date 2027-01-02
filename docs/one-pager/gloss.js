@@ -13,10 +13,10 @@
 .fy{font:600 12px/1.3 Inter,system-ui,sans-serif;color:#7a3300;background:#fff1e3;border:1px solid #efc59c;border-radius:5px;padding:4px 9px;margin:6px 0 0 14px;cursor:pointer}.fy:hover{background:#ffe4c8}@media print{.fy{display:none}}.mo{display:inline-block;font:600 12.5px/1 Inter,system-ui,sans-serif;color:#1d2bd8;background:none;border:0;border-bottom:1px solid #1d2bd8;padding:0 0 2px;margin:8px 0 2px;cursor:pointer}
 #gp[hidden]{display:none}
 #gp .gb{position:fixed;inset:0;background:rgba(0,0,0,.28);z-index:90}
-#gp aside{position:fixed;top:0;right:0;bottom:0;width:min(420px,94vw);background:#fff;color:#111;z-index:91;overflow:auto;padding:22px 22px 30px;box-shadow:-10px 0 34px rgba(0,0,0,.2);font:400 15px/1.55 Inter,system-ui,sans-serif}
+#gp aside{position:fixed;top:0;right:0;bottom:0;width:min(500px,96vw);background:#fff;color:#111;z-index:91;overflow:auto;padding:22px 22px 30px;box-shadow:-10px 0 34px rgba(0,0,0,.2);font:400 15px/1.55 Inter,system-ui,sans-serif}
 #gp h4{font:700 20px/1.25 Georgia,serif;margin:0 34px 2px 0}
 #gp .gf{color:#555;margin:0 0 12px;font-size:14px}
-#gp h5{font:700 12px/1 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:#555;margin:18px 0 6px}
+#gp h5{font:700 12px/1.4 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:#555;margin:18px 0 6px}
 #gp p{margin:0 0 9px}#gp ul{margin:0 0 9px;padding-left:19px}#gp li{margin:3px 0}
 #gp .gx{position:absolute;top:12px;right:12px;width:34px;height:34px;border:0;border-radius:50%;background:#eee;font-size:20px;line-height:1;cursor:pointer}
 #gp .gl{display:inline-block;margin-top:10px;font-weight:600;color:#1d2bd8}
@@ -25,11 +25,20 @@
 button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:none;border:0;border-bottom:1.5px dotted #1d2bd8;padding:0 0 1px;cursor:pointer}
 #gp .qb+.qb{border-top:1px solid #ddd;margin-top:18px;padding-top:4px}
 #gp .qo{list-style:none;padding:0;margin:8px 0}#gp .qo li{padding:6px 9px;border:1px solid #e3e3e3;border-radius:6px;margin:5px 0}
-#gp .qo li{padding:0;overflow:hidden}#gp .qo button{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;padding:8px 10px;cursor:pointer}
+#gp .qo li{padding:0;overflow:hidden}#gp .qo button{width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;padding:8px 10px;cursor:pointer}
 #gp .qo button:hover:enabled{background:#f1f3ff}#gp .qo button:focus-visible{outline:2px solid #1d2bd8;outline-offset:-2px}#gp .qo button:disabled{cursor:default}
 #gp .qo li.ok{background:#e4f5e9;border-color:#58a36c;font-weight:600}#gp .qo li.no{background:#fdeaea;border-color:#cf6a6a}
 #gp .qs{font:500 13px/1.3 Inter,system-ui,sans-serif;color:#1d2bd8;background:none;border:0;border-bottom:1px solid #1d2bd8;padding:0 0 1px;cursor:pointer}
 #gp .qr:focus{outline:none}#gp .qr b.y{color:#1d6b35}#gp .qr b.x{color:#a32626}
+#gp .qi{font-weight:500;margin:0 0 10px}#gp .ql{list-style:none;padding:0;margin:0 0 12px;border-top:1px solid #e6e6e0}
+#gp .ql li{display:grid;grid-template-columns:2.1em 1fr;margin:0;padding:8px 0;border-bottom:1px solid #e6e6e0}#gp .ql b{color:#555;font-weight:600}
+#gp .qz{font-weight:600;margin:12px 0 10px}
+#gp .tw{overflow-x:auto;margin:0 0 12px}#gp .qt{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+#gp .qt th,#gp .qt td{border:1px solid #dcdcd4;padding:7px 9px;text-align:left;vertical-align:top}#gp .qt th{background:#f3f3ee;font-weight:600;font-size:13px}#gp .qt .n{width:1%;white-space:nowrap;color:#555;font-weight:600}
+#gp .qm{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;margin:0 0 12px}#gp .qm>div{display:grid;grid-template-rows:subgrid;grid-row:span 2}#gp .qm .ql{margin:0}#gp .qm h6{font:600 13px/1.4 Inter,system-ui,sans-serif;margin:0 0 6px;color:#333}#gp .qm h6 span{display:block;font-weight:400;color:#555}
+#gp .qm.long{grid-template-columns:1fr}#gp .qm.long>div{display:block}#gp .qm.long .ql{margin-bottom:12px}
+#gp .qo .cd{display:inline-grid;grid-template-columns:repeat(var(--c),3.6em)}
+#gp .qo button{display:grid;grid-template-columns:2em 1fr}
 #gp .qa{margin-top:10px}#gp .qw{color:#333;background:#f6f6f2;padding:8px 10px;border-radius:6px}
 @media print{.g{border:0}button.pq{border:0;color:inherit}.mo,#gp{display:none!important}}`;
   document.head.appendChild(Object.assign(document.createElement('style'), { textContent: css }));
@@ -124,11 +133,48 @@ button.pq{font:500 11px/1.2 Inter,system-ui,sans-serif;color:#1d2bd8;background:
   const L = 'abcd';
   let whyAll = null;
   const loadWhy = () => whyAll || (whyAll = fetch(here + '../pyq/why.json').then(r => r.json()).catch(() => { whyAll = null; return {}; }));
+  // Question stem -> readable blocks: intro, numbered statements, tables for pairs and rows, two lists for "Match List I".
+  const NUM = /^(\d{1,2}|[IVX]+|[A-E])\. (.*)$/;
+  function stem(s) {
+    const it = a => '<ul class="ql">' + a.map(([n, t]) => '<li><b>' + esc(n) + '.</b><span>' + esc(t) + '</span></li>').join('') + '</ul>';
+    const table = (head, rows) => '<div class="tw"><table class="qt">' + (head ? '<tr>' + head.map(x => '<th>' + esc(x) + '</th>').join('') + '</tr>' : '') +
+      rows.map(r => '<tr>' + r.map((x, i) => '<td' + (i ? '' : ' class="n"') + '>' + esc(x) + '</td>').join('') + '</tr>').join('') + '</table></div>';
+    const take = (i, test) => { const a = []; while (i < s.length && test(s[i])) a.push(s[i++]); return a; };
+    const isPair = s.some(x => !NUM.test(x) && /\bpairs?\b|\brows\b/i.test(x));
+    let h = '', intro = '';
+    const flush = () => { if (intro) h += '<p class="qi">' + esc(intro) + '</p>'; intro = ''; };
+    for (let i = 0; i < s.length;) {
+      const x = s[i];
+      if (/^List I \(/.test(x)) {
+        flush(); const A = take(i + 1, l => NUM.test(l)), t2 = s[i + 1 + A.length] || '', B = take(i + 2 + A.length, l => NUM.test(l));
+        const col = (t, a) => { const m = t.match(/^(List I+) \((.*)\)$/) || [0, t, '']; return '<div><h6>' + esc(m[1]) + '<span>' + esc(m[2]) + '</span></h6>' + it(a.map(l => l.match(NUM).slice(1))) + '</div>'; };
+        h += '<div class="qm' + (A.concat(B).some(l => l.length > 60) ? ' long' : '') + '">' + col(x, A) + col(t2, B) + '</div>'; i += 2 + A.length + B.length; continue;
+      }
+      if (x[0] === '|') {
+        flush(); const R = take(i, l => l[0] === '|').map(l => l.slice(1, -1).split('|').map(c => c.trim())); h += table(R[0], R.slice(1)); i += R.length; continue;
+      }
+      if (NUM.test(x)) {
+        const roman = /^[IVX]/.test(x), A = take(i, l => NUM.test(l) && /^[IVX]/.test(l) === roman).map(l => l.match(NUM).slice(1)); i += A.length;
+        const sep = isPair && [' — ', ' : '].find(z => { const c = A[0][1].split(z).length; return c > 1 && A.every(a => a[1].split(z).length === c); });
+        if (sep) {
+          const rows = A.map(a => [a[0] + '.', ...a[1].split(sep)]), m = intro.match(/^(.*?)\s*\(([^()]*(?:\([^()]*\)[^()]*)*)\)\s*(:?)$/), hd = m && m[2].split(sep);
+          if (hd && hd.length === rows[0].length - 1) { intro = m[1] + m[3]; flush(); h += table(['', ...hd], rows); } else { flush(); h += table(null, rows); }
+        } else { flush(); h += it(A); }
+        continue;
+      }
+      flush();
+      if (i === s.length - 1 && i) h += '<p class="qz">' + esc(x) + '</p>'; else intro = x;
+      i++;
+    }
+    flush(); return h;
+  }
+  // "A-3, B-1, C-4, D-2" lines up in columns so that the codes can be compared.
+  const opt = t => { const c = String(t).split(/,\s*/); return c.length > 2 && c.every(x => /^[A-E]-\d$/.test(x)) ? '<span class="cd" style="--c:' + c.length + '">' + c.map(x => '<span>' + esc(x) + '</span>').join(' ') + '</span>' : '<span>' + esc(t) + '</span>'; };
   // list: [{ head, q: {s, o, a}, reason (text or list of lines), foot }]
   function ask(title, list) {
     const html = list.map(({ head, q }, i) => '<div class="qb" data-n="' + i + '"><h5>' + esc(head) + '</h5>' + (!q ? '<p>This question could not be loaded. Close this and try again.</p>' :
-      q.s.map(x => '<p>' + esc(x) + '</p>').join('') +
-      '<ul class="qo">' + (q.o.length ? q.o : ['', '', '', '']).map((t, j) => '<li><button type="button" data-o="' + j + '">(' + L[j] + ') ' + esc(t) + '</button></li>').join('') + '</ul>' +
+      stem(q.s) +
+      '<ul class="qo">' + (q.o.length ? q.o : ['', '', '', '']).map((t, j) => '<li><button type="button" data-o="' + j + '"><span>(' + L[j] + ')</span> ' + opt(t) + '</button></li>').join('') + '</ul>' +
       '<button type="button" class="qs">I don\'t know. Show the answer</button><div class="qr" tabindex="-1" hidden></div>') + '</div>').join('');
     open({ title, html });
     list.forEach(({ q, reason, foot }, i) => {

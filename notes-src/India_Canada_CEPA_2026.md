@@ -58,7 +58,7 @@ In the news 19–24 Dec 2026 (conclusion in Ottawa; $250 bn pledge; Goyal's RS s
 **3.** India's 1974 nuclear test led to the suspension of nuclear cooperation by which country, whose reactor design India later developed into its PHWR line?
 <details><summary>Answer</summary>Canada (CIRUS reactor; CANDU design).</details>
 
-**4.** Which of the following groupings include both India and Canada: (1) G20 (2) Commonwealth (3) CPTPP (4) Arctic Council as members?
+**4.** Both India and Canada are members of which of the following: (1) G20 (2) Commonwealth (3) CPTPP (4) Arctic Council?
 <details><summary>Answer</summary>1 and 2 only (India is an Arctic Council observer, not in CPTPP).</details>
 
 </div>

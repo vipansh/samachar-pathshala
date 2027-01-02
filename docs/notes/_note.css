@@ -20,6 +20,6 @@ th{background:#efe8d3}
 .pyq b{color:#0f2742}
 .pyq button.pq{font-size:inherit!important;line-height:1.45!important;text-align:left}.pyq li{margin:5px 0}
 .mcq{margin:6px 0 8px}
-.mcq ol{list-style:none;margin-left:0}
+.mcq ol{list-style:none;margin:4px 0 8px}.mcq ol.ql{border-top:1px solid #e3dfd0}.mcq ol li{display:grid;grid-template-columns:2.2em 1fr;padding:5px 0;margin:0}.mcq ol.ql li{border-bottom:1px solid #e3dfd0}.mcq li b{color:#555;font-weight:600}.mcq .qz{font-weight:600;margin:6px 0}.mcq details{margin:4px 0 20px}
 details{margin:2px 0}summary{cursor:pointer;color:#1d5b2e;font-size:.95em}
 @media screen{.pyq{font-size:14px}body{font-size:15px;line-height:1.55}h1{font-size:28px}h2{font-size:19px}h3{font-size:16px}table{font-size:14px}.sub{font-size:14px}.src{font-size:12px}.kw span{font-size:13px}}

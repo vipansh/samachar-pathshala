@@ -142,3 +142,14 @@ The user's correction: "asked before" does not make a topic important now. A top
 - It must not copy a past question, and must not be answerable just by reading the card's bold words. Spread the right answers evenly over (a) to (d).
 - It is labelled 'Predicted, not a past question'. Never present it as real.
 - 18-31 Dec have 55 of them. After Prelims 2027, score them with the pages.
+
+## How questions are laid out (2 January 2027)
+
+The user found a "Match List I with List II" question unreadable because everything ran in one paragraph. Every question is now drawn in blocks by `stem()` in `docs/one-pager/gloss.js`: intro, one line per statement, a table for pairs and rows, two lists side by side for matching, then the closing question in bold.
+
+- In `fyq.s` write one array line per part: the intro, each statement starting `1. `, and the closing question last. Never put two statements in one line.
+- For pairs write `1. X : Y` (or `X — Y — Z` for rows) and name the columns in the intro: `Consider the following pairs (Tribe : State):`.
+- Match questions: `List I (heading)`, `A. ..`, `List II (heading)`, `1. ..`, each on its own line.
+- In the notes' practice questions write `(1) ..` for statements and `(a) ..; (b) ..` for options; `tools/build_note.py` turns them into lists.
+- Past questions come from `tools/build_pyq.py`. If one looks wrong, correct it in `pyq-analysis/data/stem_fixes.json` (stem), `option_fixes.json` (options) or `pair_heads.json` (column names), then rebuild. Do not edit `docs/pyq/*.json` by hand.
+- After any change to the layout, draw all 1,500 questions with `python3 tools/check_questions.py` while `docs/` is served on port 8765.

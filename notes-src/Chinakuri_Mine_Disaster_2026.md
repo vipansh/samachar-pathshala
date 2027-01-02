@@ -49,7 +49,7 @@ In the news 19–24 Dec 2026 (methane blast of Dec 13 in Chinakuri Colliery no. 
 **2.** 'Degree III' in the context of Indian coal mines refers to: (a) the grade of coking coal; (b) a seam releasing more than 10 cubic metres of methane per tonne; (c) a mine deeper than 300 m; (d) the third category of mine rescue station.
 <details><summary>Answer</summary>(b). Mines are graded I to III by how much methane the seam gives off. Degree III is the most dangerous.</details>
 
-**3.** Which of the following gases, formed by incomplete combustion, was the immediate cause of most deaths in recent Indian mine explosions: methane, carbon dioxide, carbon monoxide, hydrogen sulphide?
+**3.** Which of the following gases, formed by incomplete combustion, was the immediate cause of most deaths in recent Indian mine explosions: (a) methane; (b) carbon dioxide; (c) carbon monoxide; (d) hydrogen sulphide?
 <details><summary>Answer</summary>Carbon monoxide. It forms when methane or coal dust burns without enough air, and it stops the blood from carrying oxygen.</details>
 
 **4.** With reference to the coal sector, consider: (1) Coal mining was nationalised in 1973. (2) Commercial coal mining by private companies has been permitted since 2020. (3) The Central Electricity Authority monitors coal stocks at power plants. How many are correct?

@@ -46,7 +46,7 @@ In the news 18–24 Dec 2026 (Chhattisgarh Assembly stormed on Dec 15; Sarva Adi
 **1.** Consider the following statements about PESA, 1996: (1) It applies to Fifth Schedule areas in ten States. (2) The Gram Sabha's consent is mandatory before a major-mineral mining lease is granted. (3) State governments must frame rules to operationalise it. How many are correct?
 <details><summary>Answer</summary>Only two (1 and 3). PESA requires consultation on land acquisition and *recommendation* of the Gram Sabha for minor-mineral leases, not consent for major minerals.</details>
 
-**2.** Which one of the following is NOT a power of the Governor under the Fifth Schedule: directing that a central Act not apply to a Scheduled Area; making regulations on money-lending; notifying an area as a Scheduled Area; reporting annually to the President?
+**2.** Which one of the following is NOT a power of the Governor under the Fifth Schedule: (a) directing that a central Act not apply to a Scheduled Area; (b) making regulations on money-lending; (c) notifying an area as a Scheduled Area; (d) reporting annually to the President?
 <details><summary>Answer</summary>Notifying an area as a Scheduled Area. Only the President can do that, by order. The other three belong to the Governor.</details>
 
 **3.** The 'Tribes Advisory Council' must have: (a) only ST MLAs; (b) at least three-fourths ST MLAs; (c) members nominated by the Governor only; (d) the Chief Minister as chair by law.

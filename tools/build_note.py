@@ -35,7 +35,7 @@ th{background:#efe8d3}
 .pyq b{color:#0f2742}
 .pyq button.pq{font-size:inherit!important;line-height:1.45!important;text-align:left}.pyq li{margin:5px 0}
 .mcq{margin:6px 0 8px}
-.mcq ol{list-style:none;margin-left:0}
+.mcq ol{list-style:none;margin:4px 0 8px}.mcq ol.ql{border-top:1px solid #e3dfd0}.mcq ol li{display:grid;grid-template-columns:2.2em 1fr;padding:5px 0;margin:0}.mcq ol.ql li{border-bottom:1px solid #e3dfd0}.mcq li b{color:#555;font-weight:600}.mcq .qz{font-weight:600;margin:6px 0}.mcq details{margin:4px 0 20px}
 details{margin:2px 0}summary{cursor:pointer;color:#1d5b2e;font-size:.95em}
 @media screen{.pyq{font-size:14px}body{font-size:15px;line-height:1.55}h1{font-size:28px}h2{font-size:19px}h3{font-size:16px}table{font-size:14px}.sub{font-size:14px}.src{font-size:12px}.kw span{font-size:13px}}
 """
@@ -68,6 +68,35 @@ def questions(body):
                 + (f'<details><summary>The pattern in these questions (open after trying them)</summary>{pat[1].strip()}</details>\n' if pat else '') + '</div>')
     return re.sub(r'<div class="pyq">(.*?)</div>', block, body, flags=re.S)
 
+def practice(body):
+    """In <div class="mcq">: '(1) ... (2) ...' becomes a numbered list and '(a) ...; (b) ...' becomes four option lines."""
+    def cut(txt, labels):
+        pos, p = [], 0
+        for n in labels:
+            m = re.compile(r'(?:^|(?<=[\s:>]))\(' + n + r'\)\s').search(txt, p)
+            if not m: break
+            pos.append(m); p = m.end()
+        if len(pos) < 2: return None
+        its = [txt[m.end():pos[i + 1].start() if i + 1 < len(pos) else len(txt)].strip() for i, m in enumerate(pos)]
+        tail = ''
+        m = re.search(r'(?:(?<=[.;?!])\s+|\s+)((?:How many|Which|Select|In how many|Who|What|Identify|The correct)\b[^;]*)$', its[-1])
+        if m: tail = m[1]; its[-1] = its[-1][:m.start()].strip()
+        return txt[:pos[0].start()].strip(), its, tail
+    def para(m):
+        txt = m[1]
+        if not txt.startswith('<strong>'): return m[0]
+        for labels, cls in (('12345678', 'ql'), ('abcd', 'qo')):
+            c = cut(txt, labels)
+            if not c: continue
+            head, its, tail = c; its = [re.sub(r'(?:;(?: and| or)?|,)$', '', x) for x in its]
+            if its[-1].endswith('?') and not tail: its[-1] = its[-1][:-1]; head = re.sub(r':$', '?', head)
+            sub = ''
+            if cls == 'ql' and (o := cut(tail, 'abcd')): tail, oi, _ = o; sub = '<ol class="qo">' + ''.join(f'<li><b>({l})</b><span>{x}</span></li>' for l, x in zip('abcd', oi)) + '</ol>'
+            lab = [f'{i + 1}.' if cls == 'ql' else f'({"abcd"[i]})' for i in range(len(its))]
+            return f'<p>{head}</p>\n<ol class="{cls}">' + ''.join(f'<li><b>{l}</b><span>{x}</span></li>' for l, x in zip(lab, its)) + '</ol>\n' + (f'<p class="qz">{tail}</p>' if tail else '') + sub
+        return m[0]
+    return re.sub(r'<div class="mcq">(.*?)</div>', lambda d: '<div class="mcq">' + re.sub(r'<p>(.*?)</p>', para, d[1], flags=re.S) + '</div>', body, flags=re.S)
+
 def build(md: pathlib.Path):
     name = md.stem
     html = NOTES / f'{name}.html'
@@ -85,7 +114,7 @@ def build(md: pathlib.Path):
     head, sep, body = t.partition('<body')
     body = re.sub(r'\*\*([^*<>\n]+?)\*\*', r'<strong>\1</strong>', body)
     body = re.sub(r'(?<![\w*])\*([^*<>\n]+?)\*(?![\w*])', r'<em>\1</em>', body)
-    body = questions(body)
+    body = practice(questions(body))
     if 'gloss.js' not in body:
         body = body.replace('</body>', '<script src="../one-pager/gloss.js" data-auto></script></body>')
     (NOTES / f'{name}.html').write_text(head + sep + body)

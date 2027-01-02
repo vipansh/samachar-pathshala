@@ -47,10 +47,10 @@ In the news 20–23 Dec 2026 (NBWL survey clearance; TN objection; Karnataka CM'
 **2.** The Arkavathi, Kabini and Hemavati are tributaries of which river?
 <details><summary>Answer</summary>Cauvery. All three join it in Karnataka.</details>
 
-**3.** Consider the pairs: Mekedatu : Cauvery; Almatti : Krishna; Polavaram : Mahanadi. Which are correctly matched?
+**3.** Consider the following pairs: (1) Mekedatu : Cauvery; (2) Almatti : Krishna; (3) Polavaram : Mahanadi. Which are correctly matched?
 <details><summary>Answer</summary>1 and 2 only (Polavaram is on the Godavari).</details>
 
-**4.** Which one of the following is a statutory, not constitutional, body: Inter-State Council, Zonal Council, Finance Commission, GST Council?
+**4.** Which one of the following is a statutory, not constitutional, body: (a) Inter-State Council; (b) Zonal Council; (c) Finance Commission; (d) GST Council?
 <details><summary>Answer</summary>Zonal Council (States Reorganisation Act, 1956).</details>
 
 </div>

@@ -52,7 +52,7 @@ In the news 19–24 Dec 2026 (7-sitting session; supplementary grants; three GST
 **3.** With reference to the GST Council, consider: (1) It is a constitutional body under Art. 279A. (2) Its decisions need a three-fourths majority of weighted votes, with the Centre holding one-third. (3) Its recommendations are binding on Parliament. How many are correct?
 <details><summary>Answer</summary>Only two; the SC (Mohit Minerals, 2022) held the recommendations are not binding.</details>
 
-**4.** Which of the following is NOT listed in Art. 110(1): imposition of a tax; custody of the Contingency Fund; regulation of borrowing; fixing the salary of a Minister?
+**4.** Which of the following is NOT listed in Art. 110(1): (a) imposition of a tax; (b) custody of the Contingency Fund; (c) regulation of borrowing; (d) fixing the salary of a Minister?
 <details><summary>Answer</summary>Fixing a Minister's salary. The other three are named in Article 110(1).</details>
 
 </div>

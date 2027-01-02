@@ -40,10 +40,7 @@ In the news 19–23 Dec 2026 (SC on welfare and Art. 21; Sonia Gandhi's 1980 rol
 
 <div class="mcq">
 
-**1.** Consider the following statements about electoral rolls in India:
-1. They are prepared under the Representation of the People Act, 1951.
-2. A person can be enrolled only in the constituency where they are ordinarily resident.
-3. The Election Commission can decide a person's citizenship while revising the roll.
+**1.** Consider the following statements about electoral rolls in India: (1) They are prepared under the Representation of the People Act, 1951. (2) A person can be enrolled only in the constituency where they are ordinarily resident. (3) The Election Commission can decide a person's citizenship while revising the roll.
 How many of the statements given above are correct?
 <details><summary>Answer</summary>Only one (statement 2). Rolls fall under the RP Act, **1950**; citizenship is decided under the Citizenship Act, 1955, and the SC (2026) held the SIR is not a citizenship inquiry.</details>
 
