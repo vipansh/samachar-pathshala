@@ -44,8 +44,8 @@ In the news 19–23 Dec 2026 (SC on welfare and Art. 21; Sonia Gandhi's 1980 rol
 How many of the statements given above are correct?
 <details><summary>Answer</summary>Only one (statement 2). Rolls fall under the RP Act, **1950**; citizenship is decided under the Citizenship Act, 1955, and the SC (2026) held the SIR is not a citizenship inquiry.</details>
 
-**2.** Match: Form 6 / Form 7 / Form 8 with inclusion / deletion / correction.
-<details><summary>Answer</summary>6 inclusion, 7 objection or deletion, 8 correction or shifting.</details>
+**2.** Consider the following pairs of voter forms and their use: (1) Form 6 : adding a new name; (2) Form 7 : correcting an entry; (3) Form 8 : objecting to or deleting a name. How many are correctly matched?
+<details><summary>Answer</summary>Only one (1). Form 7 is for objection or deletion. Form 8 is for correction or shifting of residence.</details>
 
 **3.** Which Article provides that there shall be one general electoral roll for every constituency, with no exclusion on grounds of religion, race, caste or sex?
 <details><summary>Answer</summary>Art. 325.</details>
